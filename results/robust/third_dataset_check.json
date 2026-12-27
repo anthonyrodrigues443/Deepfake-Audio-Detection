@@ -1,0 +1,34 @@
+{
+  "clips": {
+    "real": 628,
+    "fake": 4425
+  },
+  "folder name against label": {
+    "FAKE, label 1": 4425,
+    "REAL, label 0": 628
+  },
+  "source recordings": [
+    "biden",
+    "linus",
+    "margot",
+    "musk",
+    "obama",
+    "ryan",
+    "taylor",
+    "trump"
+  ],
+  "seconds per clip, middle": 6.0,
+  "fakes compared with the same piece number of their source": 400,
+  "pairs that clearly hold the same words at the same pace": 34,
+  "of all compared, sound wave still close to the source (above 0.6; a plain copy gives 0.9 or more)": 3,
+  "in those pairs": {
+    "loudness match": {
+      "middle": 0.95,
+      "highest": 0.98
+    },
+    "wave match at the best shift": {
+      "middle": 0.15,
+      "highest": 0.77
+    }
+  }
+}

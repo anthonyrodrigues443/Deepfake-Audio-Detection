@@ -24,6 +24,10 @@ FILES = {
     "in-the-wild": ("unseen dataset, test only", f"{HUB}/datasets/SpeechAntiSpoofingBenchmarks/InTheWild/resolve/bc3656f5b154d2e36a9419f85396cb31902d3278", [
         ("data/test-00000-of-00008.parquet", 282098059, "fbf8ffc7966278b07b7afbaa32d6e68215c241a2f97ef7e68391aec03e3a4ce7"),
     ]),
+    "deep-voice": ("third dataset, test only", f"{HUB}/datasets/SpeechAntiSpoofingBenchmarks/DeepVoice/resolve/675de4d23e4bc9c5ff12ce6a99f3b72a9ff0d499", [
+        ("data/test-00000-of-00002.parquet", 280822155, "d626dfb8daff4ecf525062281ec5e46ade829d66cebdfa22dc62ac4e5bac94c6"),
+        ("data/test-00001-of-00002.parquet", 269593868, "e70c8242f508c530013453c014e22cc8ecc5ebdb7c409958398a1168b3d9297e"),
+    ]),
     "xls-r-300m": ("speech model", f"{HUB}/facebook/wav2vec2-xls-r-300m/resolve/1a640f32ac3e39899438a2931f9924c02f080a54", [
         ("config.json", 1568, None),
         ("preprocessor_config.json", 212, None),

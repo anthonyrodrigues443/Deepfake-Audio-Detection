@@ -2,6 +2,7 @@
 
     python -m src.robust.score second     Hemg/Deepfake-Audio-Dataset, 100 clips
     python -m src.robust.score unseen     In-the-Wild, part 1 of 8
+    python -m src.robust.score third      DEEP-VOICE, all clips: one person's recording turned into another person's voice
 
 Every new detector that is run on a dataset gets a line in results/robust/scored.csv, so it stays clear how often each
 dataset was looked at. Repeating a run with the same detector adds nothing.
@@ -42,7 +43,22 @@ def read_unseen() -> tuple[list[bytes], pd.DataFrame]:
                           "recording": [n["speaker"] for n in notes]}))
 
 
-READERS = {"second": read_second, "unseen": read_unseen}
+def read_third() -> tuple[list[bytes], pd.DataFrame]:
+    """Obama-to-Biden is Obama's recording in Biden's voice, so its ``recording`` is Obama's, like the original clips."""
+    import pyarrow.parquet as pq
+
+    blobs, clips, labels = [], [], []
+    for file in sorted((RAW / "deep-voice").glob("test-*.parquet")):
+        table = pq.read_table(file)
+        blobs += [a["bytes"] for a in table.column("audio").to_pylist()]
+        clips += table.column("path").to_pylist()
+        labels += table.column("label").to_pylist()
+    stem = pd.Series(clips).str.extract(r"/(?P<source>[^/]+?)-(?:to-(?P<voice>[^_]+)|original)_frag")
+    return blobs, pd.DataFrame({"clip": clips, "fake": labels, "recording": stem["source"].str.lower(),
+                                "turned into": stem["voice"].fillna("").str.lower()})
+
+
+READERS = {"second": read_second, "unseen": read_unseen, "third": read_third}
 
 
 def _window(job: tuple[str, int, int]) -> np.ndarray:
