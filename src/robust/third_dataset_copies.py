@@ -60,7 +60,8 @@ def main() -> None:
            "partly the same (0.6 to 0.9)": int(found["wave match"].between(0.6, 0.9).sum()),
            "where the copies are": copies["fake"].str.extract(r"/(.+)_frag")[0].value_counts().head(8).to_dict(),
            "copies the detector called fake": int((copies["score"] > 0).sum()),
-           "without the copies": {"average of both kinds %": round(right(y, s), 1), "95% range": spread(left),
+           "without the copies": {"right %": round(100 * float(((s > 0) == (y == 1)).mean()), 1),
+                                  "balanced accuracy %": round(right(y, s), 1), "95% range of balanced accuracy": spread(left),
                                   "fakes caught": f"{int((s[y == 1] > 0).sum())} of {int(y.sum())}",
                                   "real clips called fake": f"{int((s[y == 0] > 0).sum())} of {int((y == 0).sum())}"}}
     found[found["wave match"] > 0.5].drop(columns="row").round(3).to_csv(RESULTS / "third_dataset_copies.csv", index=False)

@@ -31,18 +31,22 @@ def old_signal(blob: bytes) -> float:
     return top_band_contrast(np.pad(x, (0, max(0, 4 * RATE - len(x)))))
 
 
+def both(fake: np.ndarray, called_fake: np.ndarray) -> dict[str, float]:
+    caught, flagged = 100 * called_fake[fake == 1].mean(), 100 * called_fake[fake == 0].mean()
+    return {"right %": round(100 * float((called_fake == (fake == 1)).mean()), 1), "balanced accuracy %": round((caught + 100 - flagged) / 2, 1),
+            "fakes caught %": round(caught, 1), "real clips called fake %": round(flagged, 1)}
+
+
 def main() -> None:
     blobs, _, labels = parquet_clips(RAW / "garystafford")
     signal, fake = np.array([old_signal(b) for b in blobs[::2]]), np.array(labels[::2])
     cut = float(max(np.unique(signal), key=lambda c: right(fake, -signal, -c)))
-    out = {"best cut on the first dataset": round(cut, 2), "first dataset, every second clip, right %": round(right(fake, -signal, -cut), 1)}
+    out = {"best cut on the first dataset": round(cut, 2), "first dataset, every second clip": both(fake, signal < cut)}
     for name in ("second", "unseen", "third"):
         blobs, table = READERS[name]()
         signal, fake = np.array([old_signal(b) for b in blobs]), table["fake"].to_numpy()
         out[name] = {"clips": len(fake), "stored at, Hz": sorted({stored_rate(b) for b in blobs}),
-                     "average of both kinds %": round(right(fake, -signal, -cut), 1),
-                     "real clips called fake %": round(100 * float((signal[fake == 0] < cut).mean()), 1),
-                     "fakes caught %": round(100 * float((signal[fake == 1] < cut).mean()), 1)}
+                     **both(fake, signal < cut)}
     RESULTS.mkdir(parents=True, exist_ok=True)
     (RESULTS / "old_rule.json").write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))

@@ -4,8 +4,8 @@
   "recordings or speakers": 53,
   "right": 3825,
   "right %": 96.3,
-  "average of both kinds %": 96.7,
-  "95% range": [
+  "balanced accuracy %": 96.7,
+  "95% range of balanced accuracy": [
     95.2,
     97.7
   ],

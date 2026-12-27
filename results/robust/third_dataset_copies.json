@@ -14,8 +14,9 @@
   },
   "copies the detector called fake": 12,
   "without the copies": {
-    "average of both kinds %": 85.8,
-    "95% range": [
+    "right %": 76.4,
+    "balanced accuracy %": 85.8,
+    "95% range of balanced accuracy": [
       80.4,
       90.2
     ],

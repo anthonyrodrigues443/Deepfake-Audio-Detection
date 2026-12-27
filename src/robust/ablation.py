@@ -41,7 +41,7 @@ def main(datasets: tuple[str, ...] = ("second", "unseen", "third")) -> None:
             both = {how: np.mean(totals[name, training, how], 0) for how in VIEWS}
             for how, s in (*both.items(), ("all views", np.mean(list(both.values()), 0))):
                 rows.append({"dataset": name, "training": training, "view": how, "equal error rate %": equal_error(y, s)[0],
-                             "auroc": roc_auc_score(y, s), "right % with the cut at 0": right(y, s)})
+                             "auroc": roc_auc_score(y, s), "right %": 100 * ((s > 0) == (y == 1)).mean(), "balanced accuracy %": right(y, s)})
     table = pd.DataFrame(rows).round(3)
     RESULTS.mkdir(parents=True, exist_ok=True)
     table.to_csv(RESULTS / "ablation.csv", index=False)

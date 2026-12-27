@@ -1,37 +1,37 @@
-dataset,training,view,equal error rate %,auroc,right % with the cut at 0
-second,first dataset only,alone,56.0,0.388,42.0
-second,first dataset only,against Vocos,50.0,0.441,46.0
-second,first dataset only,against HiFi-GAN,64.0,0.336,37.0
-second,first dataset only,all views,58.0,0.356,35.0
-second,and real LibriSpeech voices,alone,58.0,0.415,50.0
-second,and real LibriSpeech voices,against Vocos,50.0,0.492,50.0
-second,and real LibriSpeech voices,against HiFi-GAN,56.0,0.416,50.0
-second,and real LibriSpeech voices,all views,50.0,0.421,50.0
-second,and fake twins,alone,32.0,0.745,50.0
-second,and fake twins,against Vocos,32.0,0.736,50.0
-second,and fake twins,against HiFi-GAN,34.0,0.718,50.0
-second,and fake twins,all views,28.0,0.783,50.0
-unseen,first dataset only,alone,24.739,0.829,68.489
-unseen,first dataset only,against Vocos,20.541,0.86,68.118
-unseen,first dataset only,against HiFi-GAN,13.694,0.925,78.869
-unseen,first dataset only,all views,15.904,0.906,72.864
-unseen,and real LibriSpeech voices,alone,17.724,0.897,63.199
-unseen,and real LibriSpeech voices,against Vocos,13.768,0.932,78.514
-unseen,and real LibriSpeech voices,against HiFi-GAN,9.259,0.964,84.358
-unseen,and real LibriSpeech voices,all views,9.367,0.965,76.313
-unseen,and fake twins,alone,5.007,0.983,94.718
-unseen,and fake twins,against Vocos,4.785,0.988,95.322
-unseen,and fake twins,against HiFi-GAN,4.785,0.985,95.526
-unseen,and fake twins,all views,3.073,0.991,96.716
-third,first dataset only,alone,25.961,0.822,63.584
-third,first dataset only,against Vocos,19.748,0.889,62.054
-third,first dataset only,against HiFi-GAN,17.016,0.916,73.034
-third,first dataset only,all views,18.807,0.912,65.762
-third,and real LibriSpeech voices,alone,20.859,0.858,54.789
-third,and real LibriSpeech voices,against Vocos,15.78,0.919,60.051
-third,and real LibriSpeech voices,against HiFi-GAN,13.842,0.937,65.577
-third,and real LibriSpeech voices,all views,14.171,0.939,57.749
-third,and fake twins,alone,8.412,0.965,84.912
-third,and fake twins,against Vocos,9.398,0.951,79.128
-third,and fake twins,against HiFi-GAN,7.981,0.968,87.883
-third,and fake twins,all views,5.419,0.987,86.062
+dataset,training,view,equal error rate %,auroc,right %,balanced accuracy %
+second,first dataset only,alone,56.0,0.388,42.0,42.0
+second,first dataset only,against Vocos,50.0,0.441,46.0,46.0
+second,first dataset only,against HiFi-GAN,64.0,0.336,37.0,37.0
+second,first dataset only,all views,58.0,0.356,35.0,35.0
+second,and real LibriSpeech voices,alone,58.0,0.415,50.0,50.0
+second,and real LibriSpeech voices,against Vocos,50.0,0.492,50.0,50.0
+second,and real LibriSpeech voices,against HiFi-GAN,56.0,0.416,50.0,50.0
+second,and real LibriSpeech voices,all views,50.0,0.421,50.0,50.0
+second,and fake twins,alone,32.0,0.745,50.0,50.0
+second,and fake twins,against Vocos,32.0,0.736,50.0,50.0
+second,and fake twins,against HiFi-GAN,34.0,0.718,50.0,50.0
+second,and fake twins,all views,28.0,0.783,50.0,50.0
+unseen,first dataset only,alone,24.739,0.829,74.352,68.489
+unseen,first dataset only,against Vocos,20.541,0.86,74.553,68.118
+unseen,first dataset only,against HiFi-GAN,13.694,0.925,82.708,78.869
+unseen,first dataset only,all views,15.904,0.906,78.379,72.864
+unseen,and real LibriSpeech voices,alone,17.724,0.897,72.615,63.199
+unseen,and real LibriSpeech voices,against Vocos,13.768,0.932,82.985,78.514
+unseen,and real LibriSpeech voices,against HiFi-GAN,9.259,0.964,87.692,84.358
+unseen,and real LibriSpeech voices,all views,9.367,0.965,82.18,76.313
+unseen,and fake twins,alone,5.007,0.983,94.135,94.718
+unseen,and fake twins,against Vocos,4.785,0.988,95.117,95.322
+unseen,and fake twins,against HiFi-GAN,4.785,0.985,95.067,95.526
+unseen,and fake twins,all views,3.073,0.991,96.3,96.716
+third,first dataset only,alone,25.961,0.822,38.373,63.584
+third,first dataset only,against Vocos,19.748,0.889,34.138,62.054
+third,first dataset only,against HiFi-GAN,17.016,0.916,53.968,73.034
+third,first dataset only,all views,18.807,0.912,40.273,65.762
+third,and real LibriSpeech voices,alone,20.859,0.858,21.294,54.789
+third,and real LibriSpeech voices,against Vocos,15.78,0.919,31.348,60.051
+third,and real LibriSpeech voices,against HiFi-GAN,13.842,0.937,40.906,65.577
+third,and real LibriSpeech voices,all views,14.171,0.939,26.598,57.749
+third,and fake twins,alone,8.412,0.965,74.411,84.912
+third,and fake twins,against Vocos,9.398,0.951,66.555,79.128
+third,and fake twins,against HiFi-GAN,7.981,0.968,82.248,87.883
+third,and fake twins,all views,5.419,0.987,76.905,86.062

@@ -121,7 +121,7 @@ def report(name: str, t: pd.DataFrame) -> dict:
     y, s = t["fake"].to_numpy(), t["score"].to_numpy()
     return {"dataset": name, "clips": len(t), "recordings or speakers": int(t["recording"].nunique()),
             "right": int(((s > 0) == (y == 1)).sum()), "right %": round(100 * float(((s > 0) == (y == 1)).mean()), 1),
-            "average of both kinds %": round(right(y, s), 1), "95% range": spread(t),
+            "balanced accuracy %": round(right(y, s), 1), "95% range of balanced accuracy": spread(t),
             "fakes caught": f"{int((s[y == 1] > 0).sum())} of {int(y.sum())}",
             "real clips called fake": f"{int((s[y == 0] > 0).sum())} of {int((y == 0).sum())}",
             "equal error rate %": round(equal_error(y, s)[0], 1), "auroc": round(float(roc_auc_score(y, s)), 3)}
@@ -139,7 +139,7 @@ def main(name: str) -> None:
     seen = pd.read_csv(log) if log.exists() else pd.DataFrame(columns=["dataset", "detector"])
     if not ((seen["dataset"] == name) & (seen["detector"] == recipe)).any():
         line = pd.DataFrame([{"when": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dataset": name, "detector": recipe,
-                              "right %": out["right %"], "average of both kinds %": out["average of both kinds %"]}])
+                              "right %": out["right %"], "balanced accuracy %": out["balanced accuracy %"]}])
         line.to_csv(log, mode="a", header=not log.exists(), index=False)
     print(json.dumps(out, indent=2))
 

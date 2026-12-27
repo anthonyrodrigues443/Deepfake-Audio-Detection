@@ -1,0 +1,45 @@
+{
+  "identical to the freeze commit": {
+    "results/robust/detector.npz": true,
+    "results/robust/recipe.json": true,
+    "src/robust/sound.py": true,
+    "src/robust/generators.py": true,
+    "src/robust/exams.py": true,
+    "src/robust/features.py": false
+  },
+  "spread of the scores between clips": 0.79,
+  "clip lengths in the batches, seconds": [
+    1.2,
+    5.0
+  ],
+  "code at the freeze against today's code": {
+    "clips": 64,
+    "largest difference in the final score": 0.0,
+    "typical difference": 0.0,
+    "clips whose verdict changes": 0
+  },
+  "today's code, run twice": {
+    "clips": 64,
+    "largest difference in the final score": 0.0,
+    "typical difference": 0.0,
+    "clips whose verdict changes": 0
+  },
+  "control, padding left in on purpose": {
+    "clips": 64,
+    "largest difference in the final score": 2.3165881,
+    "typical difference": 0.3848,
+    "clips whose verdict changes": 12
+  },
+  "official scores against today's code": {
+    "clips": 64,
+    "largest difference in the final score": 0.0111603,
+    "typical difference": 0.00081,
+    "clips whose verdict changes": 0
+  },
+  "second dataset, scored at the freeze, against today's code": {
+    "clips": 100,
+    "largest difference in the final score": 0.0017144,
+    "typical difference": 0.00017,
+    "clips whose verdict changes": 0
+  }
+}
