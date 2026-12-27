@@ -1,0 +1,75 @@
+family,left_out,sound,right,error
+new generator,"encodec, part 1",clean,90.16,5.4
+new generator,"encodec, part 1",rough,88.25,9.52
+new generator,"hifigan, part 1",clean,97.3,1.9
+new generator,"hifigan, part 1",rough,91.27,5.71
+new generator,"univnet, part 1",clean,99.52,0.63
+new generator,"univnet, part 1",rough,96.35,3.49
+new generator,"vocos, part 1",clean,97.3,1.9
+new generator,"vocos, part 1",rough,93.17,6.35
+new tool,"Amazon Polly, part 1",clean,99.49,1.01
+new tool,"Amazon Polly, part 1",rough,94.18,6.08
+new tool,"ElevenLabs, part 1",clean,88.99,9.87
+new tool,"ElevenLabs, part 1",rough,80.45,15.95
+new tool,"Hume, part 1",clean,98.99,1.01
+new tool,"Hume, part 1",rough,88.68,9.12
+new tool,"Kokoro, part 1",clean,98.02,1.5
+new tool,"Kokoro, part 1",rough,86.89,11.52
+new tool,"Luvvoice, part 1",clean,99.49,1.01
+new tool,"Luvvoice, part 1",rough,91.68,9.12
+new generator,"encodec, part 2",clean,91.14,8.66
+new generator,"encodec, part 2",rough,86.81,13.39
+new generator,"hifigan, part 2",clean,95.67,4.33
+new generator,"hifigan, part 2",rough,88.98,10.63
+new generator,"univnet, part 2",clean,94.09,4.72
+new generator,"univnet, part 2",rough,88.39,9.84
+new generator,"vocos, part 2",clean,94.09,5.12
+new generator,"vocos, part 2",rough,89.37,4.72
+new tool,"Amazon Polly, part 2",clean,88.16,9.82
+new tool,"Amazon Polly, part 2",rough,79.46,19.15
+new tool,"ElevenLabs, part 2",clean,83.73,17.77
+new tool,"ElevenLabs, part 2",rough,70.65,28.97
+new tool,"Hume, part 2",clean,87.66,12.14
+new tool,"Hume, part 2",rough,72.08,28.04
+new tool,"Kokoro, part 2",clean,89.91,13.2
+new tool,"Kokoro, part 2",rough,76.28,21.99
+new tool,"Luvvoice, part 2",clean,87.28,13.08
+new tool,"Luvvoice, part 2",rough,75.02,28.04
+new generator,"encodec, part 3",clean,92.08,4.53
+new generator,"encodec, part 3",rough,87.92,9.06
+new generator,"hifigan, part 3",clean,97.55,1.51
+new generator,"hifigan, part 3",rough,87.92,6.42
+new generator,"univnet, part 3",clean,99.25,0.38
+new generator,"univnet, part 3",rough,95.28,4.91
+new generator,"vocos, part 3",clean,99.06,0.38
+new generator,"vocos, part 3",rough,96.42,3.4
+new tool,"Amazon Polly, part 3",clean,98.8,0.0
+new tool,"Amazon Polly, part 3",rough,94.9,4.9
+new tool,"ElevenLabs, part 3",clean,86.7,11.1
+new tool,"ElevenLabs, part 3",rough,77.2,18.2
+new tool,"Hume, part 3",clean,98.3,0.9
+new tool,"Hume, part 3",rough,86.8,12.0
+new tool,"Kokoro, part 3",clean,98.46,1.54
+new tool,"Kokoro, part 3",rough,88.51,10.35
+new tool,"Luvvoice, part 3",clean,98.8,0.9
+new tool,"Luvvoice, part 3",rough,91.4,10.2
+new dataset,first dataset,clean,67.57,21.4
+new dataset,first dataset,rough,59.44,33.37
+new studio,LibriSpeech,clean,81.75,9.5
+new studio,LibriSpeech,rough,80.0,13.75
+new world,youtube and encodec,clean,92.97,7.14
+new world,youtube and encodec,rough,88.25,11.75
+new world,studio and encodec,clean,81.25,9.75
+new world,studio and encodec,rough,79.75,13.75
+new world,youtube and hifigan,clean,96.89,3.0
+new world,youtube and hifigan,rough,90.55,7.6
+new world,studio and hifigan,clean,81.5,7.0
+new world,studio and hifigan,rough,81.0,13.75
+new world,youtube and univnet,clean,95.74,5.07
+new world,youtube and univnet,rough,91.36,8.99
+new world,studio and univnet,clean,79.88,3.0
+new world,studio and univnet,rough,79.0,9.0
+new world,youtube and vocos,clean,96.31,3.69
+new world,youtube and vocos,rough,92.97,5.07
+new world,studio and vocos,clean,82.25,9.0
+new world,studio and vocos,rough,80.25,14.0

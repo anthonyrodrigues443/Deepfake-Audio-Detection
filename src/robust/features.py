@@ -65,24 +65,31 @@ class Listener:
         h = (out[0] if isinstance(out, tuple) else out).float()
         self.pooled.append((h * self.frames).sum(1) / self.frames.sum(1))
 
+    def frames_in(self, samples: int) -> int:
+        for size, step in zip(self.model.config.conv_kernel, self.model.config.conv_stride):
+            samples = (samples - size) // step + 1
+        return samples
+
     def hear(self, sounds: list[np.ndarray]) -> np.ndarray:
         """(clips, layers, 1024)"""
         torch = self.torch
         size = next((b for b in BUCKETS if b >= max(map(len, sounds))), max(map(len, sounds)))
         x = np.zeros((len(sounds), size), dtype=np.float32)
-        mask = np.zeros((len(sounds), size), dtype=np.int64)
         for i, s in enumerate(sounds):
             x[i, : len(s)] = (s - s.mean()) / (s.std() + 1e-7)
-            mask[i, : len(s)] = 1
+        # Worked out here and not on the GPU, which once returned a wrong index.
+        full = np.arange(self.frames_in(size))[None] < np.array([self.frames_in(len(s)) for s in sounds])[:, None]
         with torch.no_grad():
-            length = self.model._get_feat_extract_output_lengths(size)
-            mask = torch.from_numpy(mask).to(self.device)
-            self.frames = self.model._get_feature_vector_attention_mask(int(length), mask)[:, :, None].float()
+            mask = torch.from_numpy(full).to(self.device)
+            self.frames = mask[:, :, None].float()
+            self.model._get_feature_vector_attention_mask = lambda *_, **__: mask
             self.pooled.clear()
             self.model(torch.from_numpy(x).to(self.device, self.kind), attention_mask=mask)
             out = torch.stack(self.pooled, 1).cpu().numpy()
         if self.device == "mps":
             torch.mps.empty_cache()
+        if not np.isfinite(out).all():
+            raise RuntimeError("the speech model returned a broken number")
         return out
 
     def __call__(self, sounds: list[np.ndarray]) -> np.ndarray:
