@@ -3,7 +3,8 @@
     python -m src.robust.score second     Hemg/Deepfake-Audio-Dataset, 100 clips
     python -m src.robust.score unseen     In-the-Wild, part 1 of 8
 
-Every run is written to results/robust/scored.csv, so it stays clear how often each dataset was looked at.
+Every new detector that is run on a dataset gets a line in results/robust/scored.csv, so it stays clear how often each
+dataset was looked at. Repeating a run with the same detector adds nothing.
 """
 from __future__ import annotations
 
@@ -119,9 +120,11 @@ def main(name: str) -> None:
     by_recording(t).to_csv(RESULTS / f"{name}_recordings.csv", index=False)
     (RESULTS / f"{name}.json").write_text(json.dumps(out | {"detector": recipe}, indent=2) + "\n")
     log = RESULTS / "scored.csv"
-    line = pd.DataFrame([{"when": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dataset": name, "detector": recipe,
-                          "right %": out["right %"], "average of both kinds %": out["average of both kinds %"]}])
-    line.to_csv(log, mode="a", header=not log.exists(), index=False)
+    seen = pd.read_csv(log) if log.exists() else pd.DataFrame(columns=["dataset", "detector"])
+    if not ((seen["dataset"] == name) & (seen["detector"] == recipe)).any():
+        line = pd.DataFrame([{"when": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dataset": name, "detector": recipe,
+                              "right %": out["right %"], "average of both kinds %": out["average of both kinds %"]}])
+        line.to_csv(log, mode="a", header=not log.exists(), index=False)
     print(json.dumps(out, indent=2))
 
 

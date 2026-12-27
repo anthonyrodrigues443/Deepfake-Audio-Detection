@@ -1,0 +1,31 @@
+{
+  "one simple signal, best cut, right %": {
+    "as stored": {
+      "contrast 1600-3200 Hz, average": 88.0,
+      "mel band 24, spread": 86.5,
+      "contrast 3200-6400 Hz, average": 86.3
+    },
+    "as the detector hears it": {
+      "mel band 22, spread": 75.2,
+      "mel band 2, spread": 74.0,
+      "mel band 23, spread": 73.6
+    }
+  },
+  "by person": {
+    "people with at least 10 real and 10 fake clips": 25,
+    "average over these people %": 95.8,
+    "worst five %": {
+      "Malcolm X": 70.0,
+      "Donald Trump": 87.2,
+      "Adam Driver": 90.6,
+      "Bill Clinton": 91.6,
+      "Winston Churchill": 93.9
+    },
+    "people above 90%": 23
+  },
+  "copies": {
+    "best wave match between the 300 most alike clips here and in training": 0.23,
+    "fakes here that share more than half their wave with a real clip here": 1,
+    "best wave match between a fake and a real clip here": 0.6
+  }
+}

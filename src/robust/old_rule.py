@@ -33,11 +33,9 @@ def old_signal(blob: bytes) -> float:
 
 def main() -> None:
     blobs, _, labels = parquet_clips(RAW / "garystafford")
-    fake = np.array(labels)
-    signal = np.array([old_signal(b) for b in blobs[::4]])
-    fake = fake[::4]
-    cut = float((np.median(signal[fake == 0]) + np.median(signal[fake == 1])) / 2)
-    out = {"cut": round(cut, 2), "first dataset, every fourth clip, right %": round(right(fake, -signal, -cut), 1)}
+    signal, fake = np.array([old_signal(b) for b in blobs[::2]]), np.array(labels[::2])
+    cut = float(max(np.unique(signal), key=lambda c: right(fake, -signal, -c)))
+    out = {"best cut on the first dataset": round(cut, 2), "first dataset, every second clip, right %": round(right(fake, -signal, -cut), 1)}
     for name in ("second", "unseen"):
         blobs, table = READERS[name]()
         signal, fake = np.array([old_signal(b) for b in blobs]), table["fake"].to_numpy()

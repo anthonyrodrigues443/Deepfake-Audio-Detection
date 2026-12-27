@@ -1,0 +1,3974 @@
+clip,fake,recording,score
+0.wav,1,Alec Guinness,0.4874
+1.wav,1,Alec Guinness,0.6947
+2.wav,1,Barack Obama,0.9152
+3.wav,1,Alec Guinness,0.7263
+4.wav,0,Christopher Hitchens,-0.8879
+5.wav,0,Ayn Rand,-0.2262
+6.wav,1,Barack Obama,0.6015
+7.wav,0,Donald Trump,-0.8895
+8.wav,0,Donald Trump,-0.9994
+9.wav,0,Alec Guinness,-0.7085
+10.wav,1,Bernie Sanders,0.6406
+11.wav,0,Christopher Hitchens,-0.3764
+12.wav,0,Calvin Coolidge,-0.4583
+13.wav,1,Alec Guinness,0.9737
+14.wav,0,Barack Obama,-1.0447
+15.wav,1,Bernie Sanders,0.8642
+16.wav,1,Winston Churchill,0.7129
+17.wav,1,Winston Churchill,0.8753
+18.wav,0,Donald Trump,0.0804
+19.wav,1,Bob Ross,0.8871
+20.wav,0,Donald Trump,0.1724
+21.wav,1,Richard Nixon,0.0404
+22.wav,0,2Pac,0.3937
+23.wav,0,Donald Trump,-0.7612
+24.wav,1,Ronald Reagan,1.1216
+25.wav,1,Ayn Rand,0.7973
+26.wav,0,JFK,-0.3308
+27.wav,0,Arnold Schwarzenegger,-0.8786
+28.wav,0,Nick Offerman,0.8513
+29.wav,0,Bill Clinton,-1.4925
+30.wav,0,Martin Luther King,-0.8803
+31.wav,1,Bill Burr,0.8585
+32.wav,1,Ronald Reagan,0.3736
+33.wav,0,Bill Clinton,-1.7901
+34.wav,1,Alec Guinness,0.7778
+35.wav,1,Ayn Rand,0.9341
+36.wav,0,Christopher Hitchens,-0.4352
+37.wav,0,Ronald Reagan,-0.9896
+38.wav,0,Barack Obama,-0.0689
+39.wav,0,Christopher Hitchens,-0.4499
+40.wav,1,Christopher Hitchens,0.5882
+41.wav,1,Donald Trump,0.5983
+42.wav,1,Bernie Sanders,0.9156
+43.wav,1,Ayn Rand,0.8682
+44.wav,0,Bernie Sanders,-0.7622
+45.wav,0,Mark Zuckerberg,-0.8683
+46.wav,0,Alec Guinness,-0.2989
+47.wav,1,Alec Guinness,1.1291
+48.wav,0,Richard Nixon,-0.807
+49.wav,0,Barack Obama,-0.8627
+50.wav,1,George W. Bush,0.623
+51.wav,0,Dave Chappelle,-0.5858
+52.wav,0,Bernie Sanders,-1.0625
+53.wav,0,Boris Johnson,-0.5829
+54.wav,0,Martin Luther King,-0.8211
+55.wav,0,Bill Clinton,-1.191
+56.wav,0,JFK,-0.9715
+57.wav,1,Alan Watts,0.5723
+58.wav,0,Mark Zuckerberg,-0.5762
+59.wav,1,Louis C.K.,0.9326
+60.wav,1,The Notorious B.I.G.,0.9151
+61.wav,1,Alec Guinness,1.2587
+62.wav,1,Ronald Reagan,0.6175
+63.wav,1,Ayn Rand,0.8006
+64.wav,0,Ayn Rand,-0.6069
+65.wav,1,Mark Zuckerberg,1.0509
+66.wav,0,Barack Obama,0.7277
+67.wav,0,Bernie Sanders,-1.5088
+68.wav,1,Bernie Sanders,0.6256
+69.wav,1,Bernie Sanders,1.0615
+70.wav,0,Alan Watts,-0.9803
+71.wav,0,Jimmy Carter,-1.2159
+72.wav,0,Barack Obama,-1.3467
+73.wav,0,Bill Clinton,-0.2968
+74.wav,0,Christopher Hitchens,-1.0917
+75.wav,0,Winston Churchill,-0.3664
+76.wav,1,Bill Clinton,-0.0595
+77.wav,0,Alec Guinness,0.0564
+78.wav,0,Dwight Eisenhower,0.0858
+79.wav,1,2Pac,0.9613
+80.wav,0,Donald Trump,-1.8022
+81.wav,1,Bernie Sanders,0.1725
+82.wav,0,Alec Guinness,-0.2304
+83.wav,0,Bill Clinton,-1.4677
+84.wav,0,Bernie Sanders,-1.1238
+85.wav,0,Bernie Sanders,-1.4223
+86.wav,0,Alec Guinness,0.1814
+87.wav,0,Alec Guinness,-0.4349
+88.wav,0,Ronald Reagan,-1.6234
+89.wav,0,Barack Obama,-1.5839
+90.wav,0,Donald Trump,-1.272
+91.wav,1,Bill Clinton,0.6408
+92.wav,1,Mitch Hedberg,1.1939
+93.wav,0,Ayn Rand,-0.4875
+94.wav,0,Barack Obama,-0.3718
+95.wav,0,Bill Clinton,-1.1375
+96.wav,0,Alec Guinness,-0.8659
+97.wav,0,Barack Obama,-0.7159
+98.wav,0,Bernie Sanders,-0.2871
+99.wav,0,Bill Burr,-0.3369
+100.wav,0,Alexandria Ocasio-Cortez,-0.9408
+101.wav,1,Christopher Hitchens,0.6286
+102.wav,0,Milton Friedman,-1.2007
+103.wav,1,Bernie Sanders,0.8503
+104.wav,0,Bernie Sanders,-1.035
+105.wav,0,Christopher Hitchens,-0.5874
+106.wav,0,FDR,0.1246
+107.wav,1,Alec Guinness,1.0122
+108.wav,0,Donald Trump,-0.7152
+109.wav,0,Arnold Schwarzenegger,-0.6392
+110.wav,1,Milton Friedman,0.9589
+111.wav,0,Barack Obama,-1.1697
+112.wav,0,Barack Obama,-1.1655
+113.wav,0,Donald Trump,-1.0657
+114.wav,1,Ayn Rand,0.463
+115.wav,0,Bill Clinton,-0.7503
+116.wav,1,FDR,0.5389
+117.wav,1,Alan Watts,0.5356
+118.wav,1,Bernie Sanders,0.9444
+119.wav,0,Barack Obama,-1.2157
+120.wav,0,Barack Obama,-1.1735
+121.wav,0,Ayn Rand,0.26
+122.wav,1,FDR,0.4378
+123.wav,0,Donald Trump,-0.7171
+124.wav,0,Barack Obama,-1.2455
+125.wav,0,Donald Trump,-0.5101
+126.wav,1,Mitch Hedberg,1.2293
+127.wav,1,George W. Bush,1.2077
+128.wav,1,Alan Watts,0.7245
+129.wav,0,Milton Friedman,-1.0497
+130.wav,0,Bernie Sanders,-1.2562
+131.wav,0,Bill Clinton,-1.7226
+132.wav,1,JFK,1.3323
+133.wav,0,Barack Obama,0.2681
+134.wav,0,Donald Trump,-0.9834
+135.wav,1,Bernie Sanders,1.0395
+136.wav,1,Alec Guinness,0.8562
+137.wav,0,Bill Clinton,-1.3718
+138.wav,1,Donald Trump,0.5259
+139.wav,1,Bernie Sanders,0.8165
+140.wav,0,Alec Guinness,-0.5821
+141.wav,0,Mark Zuckerberg,-0.6083
+142.wav,0,Mark Zuckerberg,-1.2022
+143.wav,0,Ayn Rand,-0.3536
+144.wav,1,Queen Elizabeth II,0.7636
+145.wav,0,Barack Obama,-1.1784
+146.wav,1,The Notorious B.I.G.,1.1334
+147.wav,0,Alec Guinness,-0.4001
+148.wav,1,Jerry Seinfeld,1.1834
+149.wav,0,Martin Luther King,-0.8745
+150.wav,1,Queen Elizabeth II,0.7847
+151.wav,0,Martin Luther King,-0.2818
+152.wav,0,Christopher Hitchens,-0.9008
+153.wav,1,2Pac,1.0838
+154.wav,0,Winston Churchill,-0.6087
+155.wav,1,Alec Guinness,0.7867
+156.wav,0,Martin Luther King,-0.4625
+157.wav,0,Bill Clinton,-1.532
+158.wav,0,Donald Trump,-1.4477
+159.wav,1,Bernie Sanders,0.8132
+160.wav,0,Martin Luther King,-1.2818
+161.wav,0,Donald Trump,-1.2756
+162.wav,0,Donald Trump,-1.4793
+163.wav,1,Alec Guinness,0.1669
+164.wav,0,Barack Obama,-1.3142
+165.wav,1,George W. Bush,0.8609
+166.wav,0,Alec Guinness,-0.4965
+167.wav,0,Ayn Rand,-0.6308
+168.wav,0,Alec Guinness,-0.5632
+169.wav,0,Ayn Rand,-0.7159
+170.wav,1,Tucker Carlson,0.3716
+171.wav,0,Donald Trump,-1.6198
+172.wav,1,Ayn Rand,0.9978
+173.wav,0,Christopher Hitchens,-0.6064
+174.wav,1,Alec Guinness,0.5546
+175.wav,1,Nelson Mandela,0.1974
+176.wav,0,Barack Obama,-0.6166
+177.wav,0,JFK,-0.5041
+178.wav,0,Ronald Reagan,-0.88
+179.wav,1,Ayn Rand,0.8963
+180.wav,0,Donald Trump,-1.7891
+181.wav,0,Christopher Hitchens,-1.1966
+182.wav,1,Ayn Rand,0.8458
+183.wav,0,Bernie Sanders,-1.0347
+184.wav,1,Barack Obama,0.4342
+185.wav,0,Winston Churchill,-0.2469
+186.wav,1,Alec Guinness,0.8767
+187.wav,0,Bernie Sanders,-0.8962
+188.wav,1,Milton Friedman,0.6857
+189.wav,0,Bernie Sanders,-0.4765
+190.wav,1,Barack Obama,0.8312
+191.wav,1,Mark Zuckerberg,0.681
+192.wav,0,Winston Churchill,-1.0032
+193.wav,1,The Notorious B.I.G.,1.1122
+194.wav,0,Bernie Sanders,-1.1236
+195.wav,0,Barack Obama,-0.1934
+196.wav,0,Bernie Sanders,-1.2485
+197.wav,0,Barack Obama,-0.9604
+198.wav,0,Bernie Sanders,-0.7056
+199.wav,0,Barack Obama,-0.2103
+200.wav,0,Donald Trump,-1.9216
+201.wav,0,Donald Trump,-1.4726
+202.wav,0,Ayn Rand,-0.0508
+203.wav,0,Barack Obama,-1.112
+204.wav,0,Donald Trump,-0.7969
+205.wav,0,Donald Trump,-1.4093
+206.wav,0,Ayn Rand,-0.54
+207.wav,1,Jerry Seinfeld,0.8109
+208.wav,0,Bernie Sanders,-1.164
+209.wav,1,Nelson Mandela,0.5988
+210.wav,0,Alec Guinness,-0.4004
+211.wav,1,Ronald Reagan,0.6993
+212.wav,0,Ronald Reagan,-0.6365
+213.wav,0,FDR,-0.5084
+214.wav,1,George W. Bush,0.9916
+215.wav,1,Alec Guinness,0.8033
+216.wav,0,Mark Zuckerberg,-0.5449
+217.wav,0,Richard Nixon,0.267
+218.wav,0,Donald Trump,-0.9689
+219.wav,0,Donald Trump,-1.2445
+220.wav,0,Ronald Reagan,-1.4461
+221.wav,0,Richard Nixon,-1.2112
+222.wav,0,Donald Trump,-1.8024
+223.wav,0,Barack Obama,-1.4615
+224.wav,1,John Cleese,0.9732
+225.wav,1,Bill Clinton,0.2771
+226.wav,1,Nelson Mandela,0.7043
+227.wav,0,Barack Obama,-1.165
+228.wav,0,Alec Guinness,-0.4653
+229.wav,1,The Notorious B.I.G.,0.216
+230.wav,0,Christopher Hitchens,-1.4055
+231.wav,1,Frank Sinatra,0.9741
+232.wav,0,Alexandria Ocasio-Cortez,-0.0249
+233.wav,0,Louis Farrakhan,-0.4443
+234.wav,0,Winston Churchill,-0.6593
+235.wav,0,Christopher Hitchens,-0.6298
+236.wav,1,Alec Guinness,0.5572
+237.wav,0,Christopher Hitchens,-1.1533
+238.wav,0,Bill Clinton,-1.5616
+239.wav,0,Louis Farrakhan,-0.2733
+240.wav,0,JFK,-0.4059
+241.wav,0,Ronald Reagan,-0.4418
+242.wav,0,Ayn Rand,-0.7214
+243.wav,0,Donald Trump,-0.9244
+244.wav,0,Barack Obama,-1.5749
+245.wav,0,Ronald Reagan,-0.8722
+246.wav,1,Martin Luther King,0.5705
+247.wav,0,Norm MacDonald,-0.884
+248.wav,0,Christopher Hitchens,-0.2786
+249.wav,0,Alec Guinness,-0.3207
+250.wav,0,Donald Trump,-0.5969
+251.wav,1,Barack Obama,0.7213
+252.wav,0,Queen Elizabeth II,-0.2788
+253.wav,1,Alexandria Ocasio-Cortez,0.7931
+254.wav,0,Bernie Sanders,-1.0516
+255.wav,0,Alec Guinness,-0.6794
+256.wav,0,Winston Churchill,-0.1206
+257.wav,1,Richard Nixon,0.7942
+258.wav,0,Barack Obama,-0.82
+259.wav,0,Bernie Sanders,-0.7847
+260.wav,0,Donald Trump,-1.1687
+261.wav,1,Alec Guinness,0.3187
+262.wav,0,Arnold Schwarzenegger,-0.2667
+263.wav,0,Ayn Rand,-0.416
+264.wav,0,Gilbert Gottfried,-0.5715
+265.wav,1,Alec Guinness,0.7719
+266.wav,0,Bernie Sanders,-1.2321
+267.wav,1,Alec Guinness,0.4808
+268.wav,0,Donald Trump,-1.6081
+269.wav,1,Ayn Rand,0.8039
+270.wav,1,Queen Elizabeth II,1.0645
+271.wav,1,Ronald Reagan,0.4304
+272.wav,0,Barack Obama,-1.1625
+273.wav,1,Mark Zuckerberg,0.8049
+274.wav,0,Bill Burr,-0.9993
+275.wav,1,Alec Guinness,0.7438
+276.wav,0,Barack Obama,-0.717
+277.wav,1,Ayn Rand,0.7829
+278.wav,1,Bill Clinton,0.2949
+279.wav,0,Donald Trump,-0.8065
+280.wav,0,Bernie Sanders,-0.6225
+281.wav,0,Barack Obama,-1.3362
+282.wav,1,Ayn Rand,0.9585
+283.wav,1,John Cleese,0.8828
+284.wav,0,Ayn Rand,-0.3488
+285.wav,1,Winston Churchill,1.0907
+286.wav,0,George Carlin,0.1113
+287.wav,1,Bill Clinton,0.0668
+288.wav,0,Barack Obama,-1.0465
+289.wav,0,Ayn Rand,-0.6215
+290.wav,0,Donald Trump,-1.4586
+291.wav,0,Winston Churchill,-0.3859
+292.wav,1,Bernie Sanders,1.1484
+293.wav,1,Bernie Sanders,0.711
+294.wav,1,Bernie Sanders,1.1634
+295.wav,1,Dwight Eisenhower,1.4316
+296.wav,1,Alec Guinness,0.8375
+297.wav,1,Malcolm X,1.1203
+298.wav,0,Ayn Rand,0.471
+299.wav,0,Donald Trump,-0.3883
+300.wav,0,Bill Clinton,-1.4312
+301.wav,0,Barack Obama,-1.0013
+302.wav,1,Alec Guinness,1.0735
+303.wav,1,Louis Farrakhan,0.8527
+304.wav,0,Barack Obama,-1.3918
+305.wav,0,Martin Luther King,-0.2849
+306.wav,0,George Carlin,-0.1336
+307.wav,1,Ronald Reagan,1.0513
+308.wav,0,Ronald Reagan,-0.6399
+309.wav,0,Bernie Sanders,-1.7373
+310.wav,1,JFK,1.0674
+311.wav,0,Barack Obama,-1.018
+312.wav,1,Christopher Hitchens,0.699
+313.wav,0,Nelson Mandela,-0.7382
+314.wav,0,Christopher Hitchens,-0.902
+315.wav,0,Barack Obama,-0.8291
+316.wav,0,Bernie Sanders,-0.8365
+317.wav,1,Arnold Schwarzenegger,0.9725
+318.wav,1,Gilbert Gottfried,0.4303
+319.wav,1,Ronald Reagan,0.2532
+320.wav,0,FDR,-0.5775
+321.wav,0,Christopher Hitchens,-0.7087
+322.wav,0,Barack Obama,-1.1331
+323.wav,0,Louis Farrakhan,-0.8171
+324.wav,1,Barack Obama,0.6629
+325.wav,0,Barack Obama,-1.0489
+326.wav,0,Robert Kardashian,-0.7301
+327.wav,0,Barack Obama,-1.0223
+328.wav,0,Ronald Reagan,-1.2539
+329.wav,0,John Cleese,-0.8963
+330.wav,0,Bernie Sanders,-0.8408
+331.wav,0,Barack Obama,-0.943
+332.wav,0,Malcolm X,1.1537
+333.wav,0,FDR,-1.0522
+334.wav,0,Barack Obama,-1.1671
+335.wav,0,Bill Burr,-0.4589
+336.wav,0,Robert Kardashian,-0.5736
+337.wav,0,Bernie Sanders,-1.193
+338.wav,1,Ronald Reagan,1.3219
+339.wav,1,Ronald Reagan,1.0123
+340.wav,0,Ronald Reagan,-1.4311
+341.wav,1,Bill Clinton,0.482
+342.wav,1,Frank Sinatra,0.5637
+343.wav,0,Alec Guinness,-0.9163
+344.wav,1,Kamala Harris,0.7603
+345.wav,0,Mark Zuckerberg,-1.2387
+346.wav,1,Richard Nixon,0.4545
+347.wav,1,George W. Bush,0.972
+348.wav,0,Donald Trump,-0.4903
+349.wav,1,Alec Guinness,0.8214
+350.wav,0,Winston Churchill,0.1447
+351.wav,1,Bill Clinton,0.422
+352.wav,0,Barack Obama,-1.1295
+353.wav,1,Orson Welles,1.4116
+354.wav,1,Martin Luther King,1.0528
+355.wav,0,Bill Clinton,-1.5551
+356.wav,0,Ronald Reagan,-1.0126
+357.wav,1,Ronald Reagan,0.2752
+358.wav,0,Ayn Rand,-0.8147
+359.wav,0,Louis Farrakhan,-0.5214
+360.wav,0,Barack Obama,-0.4659
+361.wav,1,Bill Clinton,-0.171
+362.wav,0,Bill Clinton,-1.5143
+363.wav,0,Barack Obama,-1.3191
+364.wav,0,Alexandria Ocasio-Cortez,-1.3472
+365.wav,0,Barack Obama,-1.3631
+366.wav,0,Bill Clinton,-1.7664
+367.wav,0,Winston Churchill,-0.7165
+368.wav,1,Arnold Schwarzenegger,0.805
+369.wav,0,Barack Obama,-1.6148
+370.wav,0,Christopher Hitchens,-0.9131
+371.wav,0,Louis Farrakhan,-0.3571
+372.wav,1,Alec Guinness,0.6558
+373.wav,0,Ayn Rand,0.1627
+374.wav,1,Christopher Hitchens,0.9609
+375.wav,1,Alec Guinness,1.1939
+376.wav,0,Alec Guinness,-0.4615
+377.wav,0,Barack Obama,0.179
+378.wav,0,Ayn Rand,-0.3772
+379.wav,0,Christopher Hitchens,1.27
+380.wav,1,Alec Guinness,0.8987
+381.wav,0,Barack Obama,-0.9989
+382.wav,0,Arnold Schwarzenegger,-0.8813
+383.wav,0,Ronald Reagan,-1.391
+384.wav,0,Donald Trump,-1.4326
+385.wav,0,Louis Farrakhan,0.2361
+386.wav,0,Christopher Hitchens,0.1458
+387.wav,0,Alec Guinness,-1.0357
+388.wav,0,Barack Obama,-1.6771
+389.wav,0,Richard Nixon,-1.2097
+390.wav,1,Louis Farrakhan,0.7827
+391.wav,1,Ronald Reagan,1.2697
+392.wav,1,Donald Trump,0.7415
+393.wav,1,Alec Guinness,0.34
+394.wav,0,Barack Obama,-0.0634
+395.wav,1,Martin Luther King,-2.1871
+396.wav,0,Milton Friedman,-0.6928
+397.wav,1,Mark Zuckerberg,1.1124
+398.wav,1,Bernie Sanders,0.9631
+399.wav,1,Alec Guinness,1.1144
+400.wav,0,Donald Trump,-0.7923
+401.wav,0,Winston Churchill,-0.212
+402.wav,1,Alan Watts,0.5821
+403.wav,1,FDR,0.6582
+404.wav,0,Barack Obama,-1.0732
+405.wav,0,Christopher Hitchens,-0.1561
+406.wav,0,Donald Trump,-1.1898
+407.wav,0,Donald Trump,-1.4401
+408.wav,1,2Pac,0.5375
+409.wav,0,Bernie Sanders,-0.9341
+410.wav,0,Boris Johnson,-0.4078
+411.wav,0,Donald Trump,-1.157
+412.wav,0,JFK,-0.714
+413.wav,0,Donald Trump,-1.379
+414.wav,0,Dwight Eisenhower,-0.3556
+415.wav,0,Christopher Hitchens,-1.0001
+416.wav,1,Nelson Mandela,1.0736
+417.wav,0,Robert Kardashian,-0.8201
+418.wav,0,Nick Offerman,-0.6402
+419.wav,0,Barack Obama,-1.0782
+420.wav,0,Barack Obama,-1.4248
+421.wav,1,Bernie Sanders,0.8529
+422.wav,1,Bernie Sanders,0.895
+423.wav,0,Louis Farrakhan,-0.5969
+424.wav,0,Bernie Sanders,-0.6237
+425.wav,0,George Carlin,0.1448
+426.wav,0,Dwight Eisenhower,-0.3617
+427.wav,1,Mark Zuckerberg,0.9094
+428.wav,0,Barack Obama,-0.7799
+429.wav,0,Bernie Sanders,-1.105
+430.wav,0,Alec Guinness,-0.5536
+431.wav,0,Donald Trump,-1.0063
+432.wav,1,Alan Watts,0.8183
+433.wav,1,Bob Ross,1.4219
+434.wav,0,Donald Trump,-1.6233
+435.wav,0,JFK,-0.6231
+436.wav,0,Mark Zuckerberg,-1.1976
+437.wav,1,Boris Johnson,1.309
+438.wav,0,Donald Trump,-1.8476
+439.wav,0,Tucker Carlson,-0.9723
+440.wav,1,Donald Trump,0.4429
+441.wav,1,Bernie Sanders,1.0702
+442.wav,0,Gilbert Gottfried,-0.2983
+443.wav,1,Arnold Schwarzenegger,0.9366
+444.wav,1,Nelson Mandela,0.2367
+445.wav,1,Mark Zuckerberg,0.6188
+446.wav,0,Bernie Sanders,-1.0286
+447.wav,0,Bernie Sanders,-1.0926
+448.wav,0,Barack Obama,-0.9285
+449.wav,0,Ayn Rand,-0.3502
+450.wav,0,Ayn Rand,-0.9498
+451.wav,1,Winston Churchill,1.0268
+452.wav,0,Bernie Sanders,-1.5214
+453.wav,0,Donald Trump,-0.9095
+454.wav,1,Ronald Reagan,0.6159
+455.wav,0,Robert Kardashian,-0.7821
+456.wav,0,Donald Trump,-0.1063
+457.wav,1,Ronald Reagan,0.7099
+458.wav,0,Christopher Hitchens,-0.7326
+459.wav,0,Bernie Sanders,-1.0776
+460.wav,1,Martin Luther King,1.0787
+461.wav,0,Alec Guinness,-1.0814
+462.wav,0,Ayn Rand,-0.55
+463.wav,1,Ronald Reagan,0.4096
+464.wav,1,Bernie Sanders,0.6435
+465.wav,0,Barack Obama,-1.3596
+466.wav,1,Alec Guinness,0.611
+467.wav,0,Donald Trump,-1.1335
+468.wav,0,Donald Trump,-0.8492
+469.wav,0,Barack Obama,-0.8962
+470.wav,0,Barack Obama,-1.2706
+471.wav,0,Milton Friedman,-0.7926
+472.wav,0,Alec Guinness,-0.586
+473.wav,0,Barack Obama,-1.0715
+474.wav,1,Donald Trump,0.7805
+475.wav,0,Christopher Hitchens,-0.2191
+476.wav,0,Donald Trump,-0.3422
+477.wav,0,Alec Guinness,-0.7633
+478.wav,0,Donald Trump,-0.7157
+479.wav,0,Bernie Sanders,-1.0312
+480.wav,0,Donald Trump,-1.1999
+481.wav,1,Alec Guinness,0.4066
+482.wav,0,Donald Trump,-1.2934
+483.wav,0,Barack Obama,-1.2653
+484.wav,1,Alec Guinness,0.6091
+485.wav,0,Bill Clinton,-1.2889
+486.wav,0,Ayn Rand,-0.6701
+487.wav,0,Alec Guinness,-1.3781
+488.wav,1,Alec Guinness,0.6073
+489.wav,1,Gilbert Gottfried,0.7977
+490.wav,1,Gilbert Gottfried,0.7196
+491.wav,1,Norm MacDonald,0.4744
+492.wav,1,Ronald Reagan,0.9422
+493.wav,1,Milton Friedman,0.6952
+494.wav,1,Richard Nixon,0.2476
+495.wav,1,Bernie Sanders,0.9643
+496.wav,0,FDR,-0.6395
+497.wav,0,Alec Guinness,-0.5504
+498.wav,0,Bernie Sanders,-0.9106
+499.wav,0,Donald Trump,-0.7819
+500.wav,0,Christopher Hitchens,-0.6131
+501.wav,0,Christopher Hitchens,-0.8327
+502.wav,1,Alec Guinness,0.6724
+503.wav,0,Bernie Sanders,-0.9723
+504.wav,0,Christopher Hitchens,-1.0141
+505.wav,1,Milton Friedman,0.5359
+506.wav,0,Bernie Sanders,-1.558
+507.wav,0,Arnold Schwarzenegger,-0.7547
+508.wav,0,Barack Obama,-1.2561
+509.wav,1,Gilbert Gottfried,0.9784
+510.wav,0,Alan Watts,0.2425
+511.wav,0,Bill Burr,-0.9111
+512.wav,1,Louis C.K.,1.0755
+513.wav,0,FDR,-0.4412
+514.wav,1,Richard Nixon,0.2949
+515.wav,1,Bill Clinton,-0.0355
+516.wav,0,JFK,-0.4796
+517.wav,0,Donald Trump,-0.484
+518.wav,0,Milton Friedman,-1.4889
+519.wav,1,Alec Guinness,0.8227
+520.wav,0,Barack Obama,-0.3706
+521.wav,0,Barack Obama,-1.0145
+522.wav,0,Alec Guinness,-0.787
+523.wav,0,Louis Farrakhan,-1.029
+524.wav,0,Barack Obama,-1.7931
+525.wav,1,Mark Zuckerberg,1.0096
+526.wav,1,The Notorious B.I.G.,0.3385
+527.wav,1,FDR,0.6596
+528.wav,1,Alan Watts,0.6699
+529.wav,0,Alec Guinness,-0.4465
+530.wav,0,Barack Obama,-1.2636
+531.wav,1,Ronald Reagan,0.9134
+532.wav,0,John Cleese,-0.6962
+533.wav,0,Donald Trump,-0.8912
+534.wav,0,Barack Obama,-1.5104
+535.wav,1,The Notorious B.I.G.,0.8111
+536.wav,1,Winston Churchill,0.9128
+537.wav,1,JFK,0.6472
+538.wav,1,The Notorious B.I.G.,0.9504
+539.wav,0,Bernie Sanders,-0.8519
+540.wav,1,Ayn Rand,0.9502
+541.wav,1,Ayn Rand,0.7423
+542.wav,1,Louis Farrakhan,0.7915
+543.wav,0,Winston Churchill,0.0024
+544.wav,1,Alec Guinness,0.5054
+545.wav,1,Milton Friedman,1.0701
+546.wav,1,Bernie Sanders,0.96
+547.wav,1,FDR,0.4209
+548.wav,0,Bernie Sanders,-0.5948
+549.wav,1,JFK,1.0693
+550.wav,1,Mark Zuckerberg,0.9734
+551.wav,0,Donald Trump,-0.6915
+552.wav,0,Alexandria Ocasio-Cortez,-1.0509
+553.wav,0,Donald Trump,-1.3561
+554.wav,0,Winston Churchill,-0.9965
+555.wav,0,Donald Trump,-1.5587
+556.wav,0,Donald Trump,-0.4167
+557.wav,1,Barack Obama,0.5497
+558.wav,0,Alec Guinness,-0.3128
+559.wav,0,Ayn Rand,-0.3939
+560.wav,1,Malcolm X,0.9566
+561.wav,1,Alec Guinness,1.0529
+562.wav,1,Alec Guinness,0.9446
+563.wav,0,Bill Clinton,-1.19
+564.wav,0,Mark Zuckerberg,-1.1215
+565.wav,1,Queen Elizabeth II,0.8672
+566.wav,1,Alec Guinness,1.2176
+567.wav,1,Richard Nixon,0.3059
+568.wav,0,Adam Driver,-1.1522
+569.wav,1,Bernie Sanders,0.6898
+570.wav,1,The Notorious B.I.G.,0.9931
+571.wav,1,Christopher Hitchens,0.7131
+572.wav,1,The Notorious B.I.G.,0.6786
+573.wav,1,Christopher Hitchens,0.7611
+574.wav,1,Alec Guinness,0.956
+575.wav,0,2Pac,-0.2594
+576.wav,0,Bernie Sanders,-1.1878
+577.wav,1,Christopher Hitchens,0.6332
+578.wav,1,Ayn Rand,0.9935
+579.wav,1,Alec Guinness,0.6636
+580.wav,0,Alec Guinness,-0.3089
+581.wav,0,JFK,-0.6496
+582.wav,0,Donald Trump,-0.8947
+583.wav,0,Christopher Hitchens,-0.3366
+584.wav,0,Christopher Hitchens,-0.5723
+585.wav,0,Christopher Hitchens,-0.8314
+586.wav,1,Robert Kardashian,0.5957
+587.wav,0,Barack Obama,-1.2971
+588.wav,0,Christopher Hitchens,-0.7851
+589.wav,0,Barack Obama,-0.3291
+590.wav,0,Alexandria Ocasio-Cortez,-1.0576
+591.wav,0,Bernie Sanders,-1.4053
+592.wav,1,Bernie Sanders,0.9608
+593.wav,1,Christopher Hitchens,0.5768
+594.wav,1,Bernie Sanders,0.9728
+595.wav,0,Winston Churchill,-0.5414
+596.wav,0,Donald Trump,-0.0692
+597.wav,1,Christopher Hitchens,0.9688
+598.wav,0,Winston Churchill,-0.5028
+599.wav,0,Barack Obama,-0.9717
+600.wav,0,Martin Luther King,-1.4983
+601.wav,0,Bernie Sanders,-0.8445
+602.wav,0,Donald Trump,-1.0489
+603.wav,0,Mark Zuckerberg,-1.059
+604.wav,0,Bill Clinton,-1.3427
+605.wav,1,Donald Trump,0.0043
+606.wav,0,Alec Guinness,-0.7051
+607.wav,0,Donald Trump,-1.4168
+608.wav,0,Lyndon Johnson,-0.6348
+609.wav,1,Martin Luther King,0.5756
+610.wav,0,Bernie Sanders,-0.8378
+611.wav,0,Bernie Sanders,-0.5668
+612.wav,0,Ronald Reagan,-0.7969
+613.wav,0,Bernie Sanders,-0.7984
+614.wav,1,Alec Guinness,0.6436
+615.wav,0,Ayn Rand,-0.8007
+616.wav,1,Mark Zuckerberg,0.6673
+617.wav,0,Ronald Reagan,-1.2618
+618.wav,0,Martin Luther King,-0.6391
+619.wav,0,Arnold Schwarzenegger,-0.9407
+620.wav,0,Alec Guinness,-0.3325
+621.wav,1,Mark Zuckerberg,0.7347
+622.wav,0,Barack Obama,-1.2952
+623.wav,0,Bill Clinton,-1.7943
+624.wav,0,Mark Zuckerberg,-0.8668
+625.wav,1,Ronald Reagan,1.1909
+626.wav,0,Barack Obama,-1.1105
+627.wav,1,Mark Zuckerberg,0.9054
+628.wav,0,Bill Clinton,-0.8867
+629.wav,0,George Carlin,0.3571
+630.wav,0,Martin Luther King,-1.3923
+631.wav,1,Alec Guinness,1.1138
+632.wav,0,Winston Churchill,-0.6024
+633.wav,1,Ayn Rand,0.8907
+634.wav,1,Bernie Sanders,0.6379
+635.wav,1,Barack Obama,0.4884
+636.wav,1,Donald Trump,-0.9716
+637.wav,1,Queen Elizabeth II,0.8378
+638.wav,0,Donald Trump,-1.4855
+639.wav,1,Martin Luther King,0.9051
+640.wav,0,Barack Obama,-0.0656
+641.wav,1,Martin Luther King,0.4039
+642.wav,0,Alec Guinness,-0.6562
+643.wav,0,Donald Trump,-0.2459
+644.wav,0,Bernie Sanders,-1.1526
+645.wav,0,Donald Trump,-1.2833
+646.wav,0,Bill Burr,0.8943
+647.wav,1,Ronald Reagan,0.9092
+648.wav,0,Milton Friedman,-0.8158
+649.wav,0,Donald Trump,-0.9857
+650.wav,0,Nick Offerman,-1.0036
+651.wav,1,Bernie Sanders,0.9836
+652.wav,0,Bill Clinton,0.0287
+653.wav,0,George Carlin,-0.2263
+654.wav,0,Alec Guinness,-0.597
+655.wav,1,Alan Watts,0.5953
+656.wav,0,Richard Nixon,-0.5529
+657.wav,1,Bill Clinton,0.312
+658.wav,0,Donald Trump,-0.2732
+659.wav,1,Christopher Hitchens,0.8192
+660.wav,1,Bill Clinton,-0.0842
+661.wav,1,Christopher Hitchens,0.8387
+662.wav,0,Bill Clinton,-1.6016
+663.wav,1,Donald Trump,0.6245
+664.wav,1,Ayn Rand,0.5051
+665.wav,0,Christopher Hitchens,-0.9427
+666.wav,0,Barack Obama,-1.3165
+667.wav,0,Donald Trump,-1.2292
+668.wav,0,Barack Obama,-1.2519
+669.wav,0,Barack Obama,-1.2044
+670.wav,0,Christopher Hitchens,-0.0261
+671.wav,0,Robert Kardashian,-1.3005
+672.wav,0,Barack Obama,-0.8238
+673.wav,0,Barack Obama,-1.2914
+674.wav,0,Alec Guinness,-0.2928
+675.wav,0,Alec Guinness,0.0969
+676.wav,0,Barack Obama,-1.3419
+677.wav,1,Richard Nixon,0.6243
+678.wav,0,Mark Zuckerberg,-1.2885
+679.wav,0,Barack Obama,-0.4327
+680.wav,1,Bill Clinton,0.0585
+681.wav,1,Bill Clinton,-0.2664
+682.wav,1,George W. Bush,1.1768
+683.wav,0,Bill Clinton,-1.7494
+684.wav,0,Alexandria Ocasio-Cortez,-0.8426
+685.wav,1,Bernie Sanders,1.0047
+686.wav,0,Arnold Schwarzenegger,-0.3878
+687.wav,1,2Pac,0.9783
+688.wav,1,Norm MacDonald,0.6322
+689.wav,0,Dwight Eisenhower,0.1191
+690.wav,1,Alec Guinness,0.9389
+691.wav,0,Louis Farrakhan,-0.4829
+692.wav,1,Louis Farrakhan,0.9759
+693.wav,0,Bernie Sanders,-1.4405
+694.wav,0,Donald Trump,-1.5173
+695.wav,1,FDR,0.8998
+696.wav,1,Ronald Reagan,1.0237
+697.wav,0,Donald Trump,-0.3877
+698.wav,0,Barack Obama,-0.1064
+699.wav,0,Barack Obama,-1.1236
+700.wav,0,Mr. Rogers,-0.822
+701.wav,0,Barack Obama,-1.0063
+702.wav,0,Bernie Sanders,-1.1396
+703.wav,1,Bill Burr,1.211
+704.wav,1,Alec Guinness,0.6279
+705.wav,0,Louis Farrakhan,-0.4547
+706.wav,0,Mark Zuckerberg,-0.739
+707.wav,0,Alec Guinness,-0.6008
+708.wav,1,Ayn Rand,1.0541
+709.wav,1,Ayn Rand,1.1989
+710.wav,0,Bernie Sanders,-0.9255
+711.wav,0,Barack Obama,-1.2874
+712.wav,1,George W. Bush,1.0246
+713.wav,0,JFK,-0.6128
+714.wav,0,Donald Trump,-1.3337
+715.wav,1,Bernie Sanders,0.6641
+716.wav,0,Alec Guinness,-1.4031
+717.wav,1,Mark Zuckerberg,1.0044
+718.wav,1,Bernie Sanders,0.8641
+719.wav,0,Barack Obama,-1.2474
+720.wav,1,Mark Zuckerberg,1.0486
+721.wav,0,Barack Obama,-1.3679
+722.wav,1,Ronald Reagan,0.9583
+723.wav,0,Arnold Schwarzenegger,-0.3653
+724.wav,0,Ayn Rand,-0.3589
+725.wav,0,Boris Johnson,-0.7935
+726.wav,0,Ayn Rand,-0.8172
+727.wav,0,JFK,-0.1422
+728.wav,1,Jerry Seinfeld,1.2215
+729.wav,0,Billie Eilish,-1.5178
+730.wav,0,JFK,-0.5002
+731.wav,0,Alec Guinness,-0.2897
+732.wav,1,Mark Zuckerberg,0.8496
+733.wav,0,Barack Obama,1.3394
+734.wav,0,Barack Obama,-1.1056
+735.wav,0,Ayn Rand,-0.1244
+736.wav,0,Bernie Sanders,-1.0842
+737.wav,1,Bill Clinton,0.1376
+738.wav,0,Louis Farrakhan,-0.2107
+739.wav,0,Winston Churchill,-1.1387
+740.wav,0,Donald Trump,-1.7387
+741.wav,0,Alec Guinness,-0.8505
+742.wav,0,Robert Kardashian,-1.0017
+743.wav,1,George Carlin,0.8006
+744.wav,0,Martin Luther King,-0.3958
+745.wav,0,Bernie Sanders,-0.9832
+746.wav,0,Barack Obama,-1.0224
+747.wav,0,Donald Trump,-1.4417
+748.wav,0,Ayn Rand,-0.7554
+749.wav,1,Bernie Sanders,0.938
+750.wav,0,Louis Farrakhan,-0.5674
+751.wav,0,Ayn Rand,-0.9082
+752.wav,0,Martin Luther King,-0.8252
+753.wav,1,Queen Elizabeth II,0.8233
+754.wav,0,Barack Obama,-0.7282
+755.wav,0,Christopher Hitchens,-1.0315
+756.wav,1,Bernie Sanders,0.875
+757.wav,0,Ronald Reagan,-0.7462
+758.wav,1,Barack Obama,1.1853
+759.wav,0,Louis Farrakhan,-0.9349
+760.wav,0,Barack Obama,-0.2436
+761.wav,0,Donald Trump,0.0247
+762.wav,0,Alan Watts,-0.2647
+763.wav,1,Norm MacDonald,0.6259
+764.wav,1,Alec Guinness,0.5744
+765.wav,0,Alec Guinness,-0.5413
+766.wav,0,Ronald Reagan,-1.2105
+767.wav,0,Donald Trump,-1.4373
+768.wav,1,Ronald Reagan,0.1766
+769.wav,1,Queen Elizabeth II,1.2515
+770.wav,1,Christopher Hitchens,0.7381
+771.wav,0,Donald Trump,-1.1602
+772.wav,0,Donald Trump,-1.3002
+773.wav,1,Bill Burr,0.803
+774.wav,0,Barack Obama,-0.2803
+775.wav,0,Barack Obama,-1.8008
+776.wav,0,Barack Obama,-1.2287
+777.wav,0,Malcolm X,-0.0527
+778.wav,0,Boris Johnson,-1.2342
+779.wav,0,Donald Trump,-1.1792
+780.wav,0,Jeff Goldblum,-1.414
+781.wav,1,Milton Friedman,0.6144
+782.wav,1,Harry Truman,0.8014
+783.wav,1,Alec Guinness,1.0788
+784.wav,1,Mark Zuckerberg,1.0105
+785.wav,0,Arnold Schwarzenegger,-1.009
+786.wav,0,Alec Guinness,-0.7277
+787.wav,1,Ayn Rand,0.9282
+788.wav,0,George Carlin,-0.6932
+789.wav,0,Ayn Rand,-0.5485
+790.wav,0,Alec Guinness,-0.8528
+791.wav,1,Arnold Schwarzenegger,1.039
+792.wav,0,Ayn Rand,0.2069
+793.wav,0,Lyndon Johnson,-1.0363
+794.wav,0,Bill Clinton,-1.1152
+795.wav,1,Bill Burr,1.1856
+796.wav,0,Ayn Rand,-0.5703
+797.wav,1,Scarlett Johansson,1.0283
+798.wav,1,Ayn Rand,0.5959
+799.wav,0,Bernie Sanders,-1.1455
+800.wav,1,Ronald Reagan,0.6137
+801.wav,0,JFK,-0.7075
+802.wav,1,Ayn Rand,0.8987
+803.wav,1,Winston Churchill,0.9146
+804.wav,0,Barack Obama,-1.0642
+805.wav,0,Bill Clinton,-1.4977
+806.wav,0,Ronald Reagan,-1.8737
+807.wav,1,Bernie Sanders,0.9293
+808.wav,0,Christopher Hitchens,-1.2599
+809.wav,1,Nelson Mandela,0.8555
+810.wav,0,Barack Obama,-1.5722
+811.wav,1,Kanye West,0.7442
+812.wav,0,Bernie Sanders,-0.8331
+813.wav,0,Barack Obama,-1.2712
+814.wav,0,Donald Trump,-0.7075
+815.wav,0,Winston Churchill,-0.402
+816.wav,1,Bernie Sanders,0.9557
+817.wav,0,Louis Farrakhan,-1.0889
+818.wav,0,Alec Guinness,-1.1072
+819.wav,0,Barack Obama,-1.3312
+820.wav,1,Barack Obama,0.4722
+821.wav,0,Alec Guinness,-0.7213
+822.wav,1,Ayn Rand,0.7805
+823.wav,0,Donald Trump,-1.5485
+824.wav,0,Barack Obama,-1.3081
+825.wav,0,Arnold Schwarzenegger,-0.9684
+826.wav,0,Mark Zuckerberg,-0.8929
+827.wav,1,Nelson Mandela,0.4152
+828.wav,0,Bill Clinton,-1.2265
+829.wav,0,Donald Trump,-0.7492
+830.wav,0,Barack Obama,-1.0471
+831.wav,0,Nick Offerman,-1.2999
+832.wav,0,Donald Trump,-0.79
+833.wav,0,Christopher Hitchens,-0.7227
+834.wav,1,Alec Guinness,0.5061
+835.wav,1,Bernie Sanders,0.7362
+836.wav,1,Ronald Reagan,0.2943
+837.wav,0,Bernie Sanders,-1.255
+838.wav,1,Barack Obama,0.1701
+839.wav,1,George W. Bush,0.813
+840.wav,1,Christopher Hitchens,1.1106
+841.wav,1,Alec Guinness,0.5875
+842.wav,1,Bernie Sanders,0.6901
+843.wav,1,Alexandria Ocasio-Cortez,0.9087
+844.wav,0,JFK,-0.8779
+845.wav,0,Donald Trump,-0.5649
+846.wav,0,Ayn Rand,0.0287
+847.wav,0,Donald Trump,-0.3732
+848.wav,1,Alec Guinness,0.5007
+849.wav,0,Richard Nixon,-0.9318
+850.wav,0,Winston Churchill,-0.5131
+851.wav,0,Winston Churchill,0.0395
+852.wav,1,Orson Welles,1.1334
+853.wav,1,Richard Nixon,0.2938
+854.wav,0,Donald Trump,-1.1972
+855.wav,0,FDR,-0.6534
+856.wav,1,Ronald Reagan,0.8448
+857.wav,1,Barack Obama,0.6202
+858.wav,0,Jimmy Carter,-1.9528
+859.wav,0,Donald Trump,-0.7437
+860.wav,0,Barack Obama,-1.147
+861.wav,0,Donald Trump,-0.3554
+862.wav,0,Donald Trump,-1.7757
+863.wav,0,Ayn Rand,-0.4278
+864.wav,1,Ayn Rand,0.9748
+865.wav,1,Ayn Rand,0.8535
+866.wav,0,Bernie Sanders,-1.1024
+867.wav,0,JFK,-0.442
+868.wav,1,Bill Clinton,0.2042
+869.wav,0,Alec Guinness,0.0455
+870.wav,1,Milton Friedman,0.6917
+871.wav,0,Bill Clinton,-1.2717
+872.wav,0,Mark Zuckerberg,-1.0669
+873.wav,1,JFK,1.135
+874.wav,1,Milton Friedman,0.2304
+875.wav,0,Alec Guinness,-0.693
+876.wav,0,FDR,-0.3888
+877.wav,1,Ayn Rand,0.9439
+878.wav,0,Donald Trump,-1.5683
+879.wav,1,Martin Luther King,0.4799
+880.wav,0,Alec Guinness,-0.5563
+881.wav,1,Bernie Sanders,1.0117
+882.wav,1,Bernie Sanders,0.9319
+883.wav,1,Bernie Sanders,0.8959
+884.wav,1,Jerry Seinfeld,0.8499
+885.wav,0,Louis Farrakhan,-0.7041
+886.wav,0,Donald Trump,-0.5894
+887.wav,0,Donald Trump,-1.9161
+888.wav,1,Bill Clinton,0.6065
+889.wav,1,Adam Driver,0.3425
+890.wav,0,Barack Obama,-1.1743
+891.wav,1,Mark Zuckerberg,0.8716
+892.wav,0,Alec Guinness,-0.7379
+893.wav,1,Martin Luther King,0.7427
+894.wav,0,Donald Trump,-1.1236
+895.wav,0,Bill Clinton,-1.3775
+896.wav,0,Milton Friedman,-1.0232
+897.wav,0,Alec Guinness,-0.5296
+898.wav,1,Barack Obama,0.8923
+899.wav,0,Donald Trump,-0.3658
+900.wav,0,Christopher Hitchens,-0.9531
+901.wav,1,Bernie Sanders,0.8129
+902.wav,0,Ronald Reagan,-1.2466
+903.wav,0,FDR,-0.9738
+904.wav,1,Mr. Rogers,0.867
+905.wav,1,Gilbert Gottfried,0.8306
+906.wav,0,Donald Trump,-1.3492
+907.wav,0,Queen Elizabeth II,-1.1156
+908.wav,1,Alec Guinness,1.0921
+909.wav,1,Winston Churchill,1.2626
+910.wav,0,Bernie Sanders,-1.1135
+911.wav,0,JFK,-0.6256
+912.wav,0,Ayn Rand,-0.6627
+913.wav,0,Christopher Hitchens,-0.4564
+914.wav,0,Bill Clinton,-1.8564
+915.wav,0,Barack Obama,-0.9929
+916.wav,1,Milton Friedman,0.519
+917.wav,0,Ayn Rand,-0.2775
+918.wav,0,Bill Clinton,-1.4592
+919.wav,0,Donald Trump,-0.5466
+920.wav,0,Donald Trump,-1.7178
+921.wav,0,Barack Obama,-0.5154
+922.wav,0,Nick Offerman,-1.5134
+923.wav,0,Martin Luther King,-1.2819
+924.wav,1,Alec Guinness,0.7434
+925.wav,0,Christopher Hitchens,-0.6412
+926.wav,0,Barack Obama,-0.6949
+927.wav,0,Alec Guinness,-0.221
+928.wav,0,Bill Clinton,-0.7599
+929.wav,0,Bernie Sanders,-0.8875
+930.wav,0,Barack Obama,-1.8433
+931.wav,0,Donald Trump,-0.7492
+932.wav,0,Bill Clinton,-1.3967
+933.wav,1,Ayn Rand,0.8451
+934.wav,0,JFK,-1.0247
+935.wav,0,Ronald Reagan,-1.0098
+936.wav,0,Donald Trump,-0.5754
+937.wav,0,FDR,-0.4046
+938.wav,1,FDR,0.5098
+939.wav,0,Bill Clinton,-1.6275
+940.wav,1,Christopher Hitchens,0.8887
+941.wav,0,George Carlin,-0.5297
+942.wav,1,Mark Zuckerberg,0.4504
+943.wav,1,Orson Welles,1.1241
+944.wav,1,Ayn Rand,1.0749
+945.wav,0,Bernie Sanders,-1.0935
+946.wav,0,Bill Clinton,-1.2657
+947.wav,0,Donald Trump,-1.3426
+948.wav,0,FDR,-0.8321
+949.wav,0,Bernie Sanders,-0.505
+950.wav,1,Alec Guinness,0.322
+951.wav,0,Boris Johnson,-1.2015
+952.wav,0,Alec Guinness,-0.7122
+953.wav,1,JFK,0.685
+954.wav,0,Bill Clinton,-1.2104
+955.wav,1,Winston Churchill,1.0178
+956.wav,0,Donald Trump,-0.6853
+957.wav,1,Bill Clinton,0.275
+958.wav,0,Donald Trump,-1.2049
+959.wav,0,Bernie Sanders,-1.1223
+960.wav,0,Barack Obama,-1.1269
+961.wav,0,Barack Obama,-1.1732
+962.wav,0,Donald Trump,-1.5982
+963.wav,1,Ronald Reagan,1.0107
+964.wav,0,Alec Guinness,-0.6354
+965.wav,0,Barack Obama,-0.7417
+966.wav,0,Barack Obama,-1.4987
+967.wav,1,Winston Churchill,1.1822
+968.wav,1,Kanye West,0.9746
+969.wav,0,JFK,-0.373
+970.wav,1,Alec Guinness,0.4829
+971.wav,0,Christopher Hitchens,-0.4584
+972.wav,1,Alan Watts,0.429
+973.wav,0,Barack Obama,-1.4075
+974.wav,0,Arnold Schwarzenegger,-0.892
+975.wav,0,Barack Obama,-1.2172
+976.wav,0,Winston Churchill,-0.0476
+977.wav,1,Alec Guinness,1.2774
+978.wav,1,Mr. Rogers,1.2042
+979.wav,1,Ayn Rand,0.9988
+980.wav,1,Ayn Rand,0.7179
+981.wav,0,Nelson Mandela,-0.3082
+982.wav,1,Ronald Reagan,1.4094
+983.wav,1,Ronald Reagan,0.6665
+984.wav,0,George Carlin,-0.4011
+985.wav,0,Alec Guinness,-0.4094
+986.wav,0,Donald Trump,-1.2862
+987.wav,0,Ayn Rand,-0.726
+988.wav,0,JFK,-0.5362
+989.wav,1,Milton Friedman,0.5643
+990.wav,1,Barack Obama,0.5525
+991.wav,1,Bill Clinton,0.6938
+992.wav,0,Barack Obama,-1.1627
+993.wav,0,JFK,-0.8056
+994.wav,0,Alec Guinness,-0.3994
+995.wav,0,Jeff Goldblum,-0.8539
+996.wav,1,Queen Elizabeth II,0.4992
+997.wav,0,Barack Obama,-0.4482
+998.wav,0,Richard Nixon,-1.083
+999.wav,1,Mr. Rogers,1.3156
+1000.wav,0,Barack Obama,-1.0726
+1001.wav,0,Donald Trump,-1.5928
+1002.wav,0,Adam Driver,-1.0331
+1003.wav,1,Bill Burr,1.1876
+1004.wav,0,Bernie Sanders,-1.355
+1005.wav,0,Donald Trump,-1.4186
+1006.wav,1,Ayn Rand,0.8158
+1007.wav,0,Donald Trump,-1.0162
+1008.wav,1,2Pac,1.3651
+1009.wav,0,Arnold Schwarzenegger,-0.8133
+1010.wav,0,Ronald Reagan,-0.5643
+1011.wav,0,George Carlin,-0.2806
+1012.wav,1,Bernie Sanders,0.9302
+1013.wav,1,Christopher Hitchens,0.6684
+1014.wav,1,Martin Luther King,0.7759
+1015.wav,1,Alec Guinness,0.5792
+1016.wav,0,Bernie Sanders,0.0085
+1017.wav,1,Ayn Rand,0.6929
+1018.wav,0,Louis Farrakhan,-0.8715
+1019.wav,0,Barack Obama,-1.3916
+1020.wav,1,Kanye West,1.0376
+1021.wav,1,Gilbert Gottfried,0.8407
+1022.wav,0,FDR,-1.0339
+1023.wav,0,Alec Guinness,-0.9309
+1024.wav,0,Barack Obama,-0.0578
+1025.wav,0,Ayn Rand,-0.5748
+1026.wav,0,JFK,-0.9855
+1027.wav,0,Donald Trump,-1.2276
+1028.wav,1,Tucker Carlson,1.0448
+1029.wav,0,Donald Trump,-0.7413
+1030.wav,1,Adam Driver,0.4725
+1031.wav,0,JFK,-0.6485
+1032.wav,0,Ronald Reagan,-0.6924
+1033.wav,1,Ayn Rand,1.0395
+1034.wav,1,Mark Zuckerberg,0.8229
+1035.wav,0,Ronald Reagan,-1.3829
+1036.wav,0,Donald Trump,-0.5268
+1037.wav,0,Louis Farrakhan,-0.9074
+1038.wav,0,Alec Guinness,-0.5211
+1039.wav,0,Barack Obama,-0.9783
+1040.wav,0,Louis Farrakhan,-1.4703
+1041.wav,0,Ayn Rand,-0.6075
+1042.wav,0,Alexandria Ocasio-Cortez,-1.2058
+1043.wav,0,Bill Clinton,-1.8184
+1044.wav,0,Tucker Carlson,-0.8941
+1045.wav,0,Donald Trump,-1.0882
+1046.wav,0,Donald Trump,-1.5134
+1047.wav,0,Milton Friedman,-0.9789
+1048.wav,1,The Notorious B.I.G.,0.7108
+1049.wav,0,Barack Obama,-0.7372
+1050.wav,0,Barack Obama,-1.3683
+1051.wav,1,Alec Guinness,0.574
+1052.wav,0,Malcolm X,-0.014
+1053.wav,0,Martin Luther King,-1.037
+1054.wav,0,Queen Elizabeth II,-0.9333
+1055.wav,0,Bernie Sanders,-1.3542
+1056.wav,0,Bill Clinton,-1.7462
+1057.wav,0,Donald Trump,-1.4975
+1058.wav,0,Alec Guinness,-0.6157
+1059.wav,1,Jerry Seinfeld,0.7892
+1060.wav,0,Mark Zuckerberg,-1.5267
+1061.wav,1,Orson Welles,0.9755
+1062.wav,0,Ayn Rand,0.2323
+1063.wav,0,Barack Obama,-0.8029
+1064.wav,1,Bill Clinton,0.3531
+1065.wav,0,Donald Trump,-1.5458
+1066.wav,0,Bernie Sanders,-0.5351
+1067.wav,0,Mark Zuckerberg,-0.4904
+1068.wav,1,Ronald Reagan,0.6465
+1069.wav,1,Ayn Rand,0.844
+1070.wav,0,JFK,-0.5489
+1071.wav,1,Queen Elizabeth II,0.6101
+1072.wav,0,Barack Obama,-1.2069
+1073.wav,1,Alec Guinness,1.0199
+1074.wav,0,Barack Obama,-1.2871
+1075.wav,0,Donald Trump,-0.488
+1076.wav,0,Donald Trump,-0.0937
+1077.wav,0,Ayn Rand,-0.4289
+1078.wav,1,Alec Guinness,0.7596
+1079.wav,0,Ayn Rand,-0.1851
+1080.wav,0,Alexandria Ocasio-Cortez,-1.1194
+1081.wav,0,Richard Nixon,-1.0585
+1082.wav,1,Alec Guinness,0.7173
+1083.wav,0,Bill Clinton,-1.1952
+1084.wav,0,Alec Guinness,-1.0035
+1085.wav,0,Donald Trump,-1.9556
+1086.wav,0,Barack Obama,-1.324
+1087.wav,1,Alec Guinness,0.9019
+1088.wav,0,Martin Luther King,-0.98
+1089.wav,0,Donald Trump,-1.0817
+1090.wav,1,Queen Elizabeth II,0.2415
+1091.wav,0,Bernie Sanders,-1.2496
+1092.wav,1,Bernie Sanders,1.0568
+1093.wav,0,Winston Churchill,-0.5511
+1094.wav,0,Donald Trump,-1.3852
+1095.wav,1,Ronald Reagan,0.8205
+1096.wav,0,Barack Obama,-0.7955
+1097.wav,1,Alec Guinness,1.0119
+1098.wav,0,Bill Clinton,-1.5577
+1099.wav,0,JFK,-0.4047
+1100.wav,1,Barack Obama,0.3392
+1101.wav,0,Mark Zuckerberg,-1.127
+1102.wav,0,Barack Obama,-0.8356
+1103.wav,0,Barack Obama,-0.7329
+1104.wav,0,Alec Guinness,-0.6051
+1105.wav,1,Ayn Rand,0.9683
+1106.wav,1,Queen Elizabeth II,0.5112
+1107.wav,0,Alec Guinness,-0.9711
+1108.wav,0,Bill Clinton,-1.33
+1109.wav,0,Christopher Hitchens,-0.3437
+1110.wav,1,Bernie Sanders,0.851
+1111.wav,0,Bill Clinton,-1.0822
+1112.wav,0,Martin Luther King,-1.0384
+1113.wav,0,Bernie Sanders,-0.8132
+1114.wav,1,Jerry Seinfeld,1.1502
+1115.wav,1,Mitch Hedberg,1.3963
+1116.wav,1,Bill Clinton,0.054
+1117.wav,1,Ronald Reagan,0.8797
+1118.wav,0,Donald Trump,-1.5061
+1119.wav,0,Bernie Sanders,-0.2866
+1120.wav,0,Martin Luther King,-0.0651
+1121.wav,1,Alec Guinness,0.9627
+1122.wav,1,Louis C.K.,0.9359
+1123.wav,1,Alec Guinness,0.4698
+1124.wav,0,Boris Johnson,-0.8621
+1125.wav,0,Christopher Hitchens,-0.4371
+1126.wav,1,Frank Sinatra,0.7665
+1127.wav,1,Ronald Reagan,0.9908
+1128.wav,1,Alan Watts,0.624
+1129.wav,0,Alec Guinness,-0.3193
+1130.wav,0,Ayn Rand,-0.6845
+1131.wav,0,Alec Guinness,0.0064
+1132.wav,1,Alec Guinness,0.6832
+1133.wav,0,Louis Farrakhan,-0.8719
+1134.wav,0,Barack Obama,-0.9864
+1135.wav,0,Barack Obama,-0.5499
+1136.wav,1,Alec Guinness,1.2063
+1137.wav,0,Bernie Sanders,-0.9454
+1138.wav,0,Bernie Sanders,-1.3775
+1139.wav,1,JFK,0.603
+1140.wav,0,Bernie Sanders,-0.6888
+1141.wav,0,Barack Obama,-0.7972
+1142.wav,0,Barack Obama,-0.8089
+1143.wav,0,Donald Trump,-0.3454
+1144.wav,1,Ronald Reagan,0.6297
+1145.wav,1,Ayn Rand,0.7049
+1146.wav,0,Barack Obama,-1.2479
+1147.wav,0,Donald Trump,-1.6069
+1148.wav,1,Gilbert Gottfried,0.9437
+1149.wav,0,Barack Obama,-0.777
+1150.wav,1,Alec Guinness,0.5016
+1151.wav,0,Martin Luther King,-0.4067
+1152.wav,0,Bernie Sanders,-0.2991
+1153.wav,0,Donald Trump,-0.5969
+1154.wav,0,Arnold Schwarzenegger,-0.7877
+1155.wav,0,Donald Trump,-1.6866
+1156.wav,0,Bernie Sanders,-0.2269
+1157.wav,0,Winston Churchill,-0.4114
+1158.wav,0,Alec Guinness,-0.4325
+1159.wav,0,Kamala Harris,-1.0467
+1160.wav,1,Queen Elizabeth II,0.7184
+1161.wav,1,Malcolm X,0.8123
+1162.wav,0,Ayn Rand,-0.3163
+1163.wav,0,Boris Johnson,-1.2437
+1164.wav,0,Winston Churchill,-0.6356
+1165.wav,1,Ayn Rand,0.9236
+1166.wav,0,Donald Trump,-1.7119
+1167.wav,0,Donald Trump,-0.6697
+1168.wav,0,Alec Guinness,-0.4941
+1169.wav,1,Alec Guinness,0.4346
+1170.wav,1,Alec Guinness,0.5381
+1171.wav,1,Malcolm X,1.0951
+1172.wav,0,Bernie Sanders,-1.1472
+1173.wav,0,Bernie Sanders,-0.4201
+1174.wav,0,Christopher Hitchens,-0.5154
+1175.wav,0,Alec Guinness,-0.9793
+1176.wav,0,Donald Trump,-0.6595
+1177.wav,1,Ayn Rand,0.4228
+1178.wav,0,Donald Trump,-1.5038
+1179.wav,0,Alec Guinness,-0.2712
+1180.wav,0,Donald Trump,-1.3986
+1181.wav,1,Martin Luther King,0.8677
+1182.wav,1,Ayn Rand,0.4399
+1183.wav,1,Martin Luther King,0.5659
+1184.wav,1,Dwight Eisenhower,1.0623
+1185.wav,0,Donald Trump,-0.916
+1186.wav,1,Barack Obama,0.9234
+1187.wav,0,Alan Watts,0.0918
+1188.wav,0,Barack Obama,-1.1907
+1189.wav,0,Barack Obama,-1.4017
+1190.wav,0,Barack Obama,-1.4365
+1191.wav,1,Orson Welles,0.9437
+1192.wav,0,Donald Trump,-1.261
+1193.wav,0,Donald Trump,-1.1532
+1194.wav,0,Robert Kardashian,-0.5433
+1195.wav,1,Christopher Hitchens,0.6726
+1196.wav,0,Ayn Rand,-0.7927
+1197.wav,1,Kanye West,0.813
+1198.wav,1,Bernie Sanders,0.977
+1199.wav,0,Donald Trump,-1.0022
+1200.wav,0,Bill Clinton,-1.5788
+1201.wav,1,Milton Friedman,0.6457
+1202.wav,1,Milton Friedman,0.3469
+1203.wav,1,Alec Guinness,1.2721
+1204.wav,0,Barack Obama,-1.5754
+1205.wav,1,Winston Churchill,0.8896
+1206.wav,0,Bob Ross,-0.8697
+1207.wav,1,Barack Obama,0.2589
+1208.wav,1,Robert Kardashian,0.2062
+1209.wav,0,Bernie Sanders,-0.5938
+1210.wav,0,Jeff Goldblum,-1.0075
+1211.wav,0,Donald Trump,-0.388
+1212.wav,1,Barack Obama,0.1175
+1213.wav,0,Winston Churchill,0.3172
+1214.wav,1,Milton Friedman,0.4858
+1215.wav,0,Donald Trump,-0.7486
+1216.wav,0,Robert Kardashian,-0.894
+1217.wav,1,Martin Luther King,0.4007
+1218.wav,0,Harry Truman,-0.7838
+1219.wav,0,Alec Guinness,-0.2612
+1220.wav,0,Bill Clinton,-1.0456
+1221.wav,0,Donald Trump,-1.4005
+1222.wav,1,Queen Elizabeth II,0.7732
+1223.wav,1,Ronald Reagan,0.9146
+1224.wav,1,Winston Churchill,0.7861
+1225.wav,1,Norm MacDonald,0.6751
+1226.wav,1,Alec Guinness,0.8246
+1227.wav,1,Queen Elizabeth II,0.5868
+1228.wav,1,Alec Guinness,0.9368
+1229.wav,1,Alec Guinness,0.5269
+1230.wav,0,Christopher Hitchens,-0.6515
+1231.wav,1,Louis C.K.,1.308
+1232.wav,0,Barack Obama,-1.278
+1233.wav,0,Ronald Reagan,-1.7873
+1234.wav,1,Alec Guinness,0.125
+1235.wav,0,Ayn Rand,-0.6603
+1236.wav,0,Ronald Reagan,-0.7038
+1237.wav,1,George W. Bush,0.3967
+1238.wav,0,Donald Trump,-1.2223
+1239.wav,1,Ronald Reagan,0.9766
+1240.wav,1,Ayn Rand,0.9361
+1241.wav,0,Ronald Reagan,-0.029
+1242.wav,1,Ayn Rand,1.0045
+1243.wav,0,Christopher Hitchens,-0.2776
+1244.wav,1,Donald Trump,0.5822
+1245.wav,0,JFK,-0.5115
+1246.wav,1,Alec Guinness,0.8839
+1247.wav,0,Louis Farrakhan,-0.2947
+1248.wav,0,Dwight Eisenhower,-0.2585
+1249.wav,1,Alan Watts,0.1379
+1250.wav,0,Winston Churchill,-0.3057
+1251.wav,1,Bill Clinton,0.327
+1252.wav,1,The Notorious B.I.G.,0.8273
+1253.wav,1,Barack Obama,0.7991
+1254.wav,1,Ayn Rand,0.8181
+1255.wav,0,Christopher Hitchens,-1.0925
+1256.wav,0,Ayn Rand,0.1019
+1257.wav,0,Louis Farrakhan,-0.512
+1258.wav,1,JFK,0.8118
+1259.wav,0,Richard Nixon,-1.1521
+1260.wav,0,Bill Clinton,-1.2469
+1261.wav,0,Alexandria Ocasio-Cortez,-1.0481
+1262.wav,0,Bill Clinton,-1.5817
+1263.wav,1,Alec Guinness,0.6641
+1264.wav,1,Nelson Mandela,0.9823
+1265.wav,0,Bernie Sanders,-1.5565
+1266.wav,1,Barack Obama,0.3129
+1267.wav,0,Barack Obama,-1.104
+1268.wav,0,Gilbert Gottfried,-0.4554
+1269.wav,0,Donald Trump,-0.9663
+1270.wav,1,Frank Sinatra,0.6722
+1271.wav,0,Alec Guinness,-0.5552
+1272.wav,0,Alec Guinness,-0.6043
+1273.wav,1,Bill Burr,0.9975
+1274.wav,1,Mark Zuckerberg,1.401
+1275.wav,0,Martin Luther King,-0.935
+1276.wav,0,Ayn Rand,-0.1944
+1277.wav,0,Mark Zuckerberg,-1.1425
+1278.wav,0,Donald Trump,-1.3726
+1279.wav,1,Mark Zuckerberg,0.7287
+1280.wav,0,Ayn Rand,-0.3284
+1281.wav,1,Nelson Mandela,1.2113
+1282.wav,1,Ronald Reagan,0.8733
+1283.wav,1,Alan Watts,0.2259
+1284.wav,0,Norm MacDonald,-0.7103
+1285.wav,0,Jimmy Carter,-1.0862
+1286.wav,1,Ayn Rand,0.8521
+1287.wav,0,Donald Trump,-0.8548
+1288.wav,0,Bernie Sanders,-0.7755
+1289.wav,0,Alec Guinness,-0.7601
+1290.wav,1,Barack Obama,0.4286
+1291.wav,0,Donald Trump,-0.4315
+1292.wav,0,Bernie Sanders,-0.766
+1293.wav,1,Dwight Eisenhower,1.1385
+1294.wav,0,Barack Obama,-1.3924
+1295.wav,0,Alec Guinness,-0.5569
+1296.wav,0,Donald Trump,-0.3007
+1297.wav,1,Alec Guinness,0.6349
+1298.wav,0,Martin Luther King,-1.236
+1299.wav,0,George Carlin,0.3575
+1300.wav,1,Mr. Rogers,0.5101
+1301.wav,0,Donald Trump,-1.2773
+1302.wav,1,Nelson Mandela,0.5886
+1303.wav,0,Donald Trump,-1.3964
+1304.wav,0,JFK,-0.6401
+1305.wav,0,Barack Obama,-0.9399
+1306.wav,0,Barack Obama,-1.3607
+1307.wav,1,Bob Ross,1.1084
+1308.wav,1,Bill Clinton,0.5454
+1309.wav,1,Mitch Hedberg,1.0911
+1310.wav,0,Bill Clinton,-1.6839
+1311.wav,0,Barack Obama,-1.0808
+1312.wav,0,Adam Driver,-1.0265
+1313.wav,0,JFK,-0.7419
+1314.wav,0,Bernie Sanders,-1.371
+1315.wav,1,Alec Guinness,0.3894
+1316.wav,1,Queen Elizabeth II,1.045
+1317.wav,0,Donald Trump,-0.3698
+1318.wav,0,Milton Friedman,-1.0223
+1319.wav,0,Winston Churchill,-0.7896
+1320.wav,0,Queen Elizabeth II,-1.0577
+1321.wav,1,Christopher Hitchens,0.6713
+1322.wav,0,Alec Guinness,-0.584
+1323.wav,0,Jeff Goldblum,-0.4177
+1324.wav,0,Richard Nixon,-0.828
+1325.wav,0,Christopher Hitchens,-1.0821
+1326.wav,0,Bill Clinton,-0.4471
+1327.wav,0,Lyndon Johnson,-1.1075
+1328.wav,0,Barack Obama,-0.394
+1329.wav,0,Alec Guinness,-0.5558
+1330.wav,0,Donald Trump,-0.9036
+1331.wav,0,Gilbert Gottfried,-0.2965
+1332.wav,1,Bill Clinton,0.0725
+1333.wav,0,Barack Obama,-0.4324
+1334.wav,0,Bill Clinton,-1.1244
+1335.wav,1,Alec Guinness,1.2031
+1336.wav,1,Queen Elizabeth II,0.62
+1337.wav,0,Donald Trump,-0.4793
+1338.wav,1,Alan Watts,0.1813
+1339.wav,1,Tucker Carlson,0.7148
+1340.wav,0,Barack Obama,-0.9518
+1341.wav,0,Lyndon Johnson,-1.1236
+1342.wav,0,Barack Obama,-1.5213
+1343.wav,1,Alec Guinness,1.0711
+1344.wav,1,Barack Obama,0.8811
+1345.wav,0,Bill Clinton,-1.1833
+1346.wav,0,Nick Offerman,-1.1215
+1347.wav,0,Barack Obama,-1.0098
+1348.wav,1,Orson Welles,0.9788
+1349.wav,0,Barack Obama,-1.5368
+1350.wav,1,Alec Guinness,0.8408
+1351.wav,1,Mark Zuckerberg,0.5454
+1352.wav,0,Christopher Hitchens,-1.08
+1353.wav,1,Christopher Hitchens,0.6657
+1354.wav,0,Queen Elizabeth II,-1.4311
+1355.wav,1,Bill Clinton,0.8328
+1356.wav,0,Alec Guinness,-0.7422
+1357.wav,0,Bill Clinton,-1.4771
+1358.wav,0,Orson Welles,0.5709
+1359.wav,1,Martin Luther King,1.1717
+1360.wav,0,Louis Farrakhan,-0.7068
+1361.wav,1,Ayn Rand,0.9664
+1362.wav,0,Donald Trump,-1.7325
+1363.wav,0,Barack Obama,-1.1065
+1364.wav,0,Martin Luther King,-0.4043
+1365.wav,0,Barack Obama,-1.3656
+1366.wav,0,Arnold Schwarzenegger,-0.8206
+1367.wav,1,Martin Luther King,0.7312
+1368.wav,0,Ayn Rand,-0.6252
+1369.wav,0,JFK,-0.7319
+1370.wav,0,Christopher Hitchens,-1.0374
+1371.wav,1,Queen Elizabeth II,1.0067
+1372.wav,0,Bernie Sanders,-1.1007
+1373.wav,1,Orson Welles,1.0342
+1374.wav,0,Alec Guinness,-0.8117
+1375.wav,1,Alec Guinness,1.0007
+1376.wav,1,Alan Watts,0.2948
+1377.wav,0,Donald Trump,-1.5995
+1378.wav,0,Ronald Reagan,-0.8639
+1379.wav,0,Donald Trump,-1.681
+1380.wav,0,Barack Obama,0.948
+1381.wav,1,Bill Clinton,0.426
+1382.wav,0,Winston Churchill,-0.1882
+1383.wav,0,Winston Churchill,-0.278
+1384.wav,0,Calvin Coolidge,0.1192
+1385.wav,0,Donald Trump,-0.8239
+1386.wav,0,Christopher Hitchens,-1.0381
+1387.wav,0,Winston Churchill,-0.5579
+1388.wav,0,Bill Clinton,-1.0489
+1389.wav,1,FDR,0.9056
+1390.wav,0,Alec Guinness,-0.3653
+1391.wav,1,Tucker Carlson,1.0148
+1392.wav,1,The Notorious B.I.G.,0.6144
+1393.wav,1,The Notorious B.I.G.,0.8103
+1394.wav,0,Ayn Rand,-0.6508
+1395.wav,0,Alec Guinness,-0.7237
+1396.wav,0,Bill Clinton,-1.4328
+1397.wav,1,Norm MacDonald,0.7251
+1398.wav,0,Alec Guinness,-0.3533
+1399.wav,1,Martin Luther King,0.6064
+1400.wav,0,Barack Obama,-1.7261
+1401.wav,1,Christopher Hitchens,0.5668
+1402.wav,0,Louis Farrakhan,-1.0306
+1403.wav,0,FDR,-0.5024
+1404.wav,0,Donald Trump,-1.5612
+1405.wav,1,Bernie Sanders,1.5309
+1406.wav,0,Martin Luther King,-1.2166
+1407.wav,1,Alan Watts,0.173
+1408.wav,0,Donald Trump,-1.628
+1409.wav,0,Alec Guinness,-0.8048
+1410.wav,1,JFK,0.6784
+1411.wav,0,Donald Trump,-0.6121
+1412.wav,0,Christopher Hitchens,-0.327
+1413.wav,1,Alec Guinness,1.31
+1414.wav,0,Martin Luther King,-1.0236
+1415.wav,0,Donald Trump,-1.448
+1416.wav,1,FDR,0.8485
+1417.wav,1,Martin Luther King,0.1733
+1418.wav,1,Donald Trump,0.6437
+1419.wav,0,Donald Trump,-1.3371
+1420.wav,0,Barack Obama,-1.1559
+1421.wav,0,Alec Guinness,-0.4121
+1422.wav,0,Bernie Sanders,-1.2792
+1423.wav,1,Ronald Reagan,0.8443
+1424.wav,0,Donald Trump,-0.3975
+1425.wav,0,Ayn Rand,-0.3916
+1426.wav,0,Barack Obama,-1.1307
+1427.wav,0,Barack Obama,-0.5873
+1428.wav,1,Mr. Rogers,1.0543
+1429.wav,0,Donald Trump,-0.4231
+1430.wav,0,Barack Obama,-0.6482
+1431.wav,0,Barack Obama,-0.8362
+1432.wav,1,Ayn Rand,1.0376
+1433.wav,0,Martin Luther King,-0.6839
+1434.wav,1,Bernie Sanders,0.6529
+1435.wav,0,Bill Clinton,-1.4287
+1436.wav,1,Tucker Carlson,0.8418
+1437.wav,1,Mr. Rogers,1.0817
+1438.wav,0,Winston Churchill,0.2948
+1439.wav,1,George Carlin,0.6086
+1440.wav,0,Donald Trump,-0.6773
+1441.wav,0,Bill Clinton,-1.6484
+1442.wav,0,Ayn Rand,-0.3819
+1443.wav,0,Winston Churchill,-0.6951
+1444.wav,1,Alec Guinness,0.702
+1445.wav,1,Adam Driver,0.098
+1446.wav,1,Adam Driver,0.7437
+1447.wav,1,Mark Zuckerberg,1.1492
+1448.wav,0,Mark Zuckerberg,-1.8839
+1449.wav,0,Donald Trump,-1.4303
+1450.wav,0,Christopher Hitchens,-1.0641
+1451.wav,0,Ronald Reagan,-0.7527
+1452.wav,1,George W. Bush,0.5125
+1453.wav,1,Winston Churchill,1.1208
+1454.wav,0,Barack Obama,-1.2225
+1455.wav,0,Ayn Rand,-0.6827
+1456.wav,0,Donald Trump,-1.0138
+1457.wav,0,Malcolm X,0.2777
+1458.wav,0,Barack Obama,-0.8056
+1459.wav,1,Alec Guinness,0.8391
+1460.wav,0,Donald Trump,-0.8885
+1461.wav,0,Alec Guinness,-0.6665
+1462.wav,0,John Cleese,-0.3941
+1463.wav,0,Bill Clinton,-1.1203
+1464.wav,0,Barack Obama,-1.4476
+1465.wav,1,Bill Clinton,0.5874
+1466.wav,0,JFK,-0.3489
+1467.wav,0,Ayn Rand,-0.1875
+1468.wav,0,Barack Obama,-0.5898
+1469.wav,0,Milton Friedman,-1.0504
+1470.wav,1,Alec Guinness,0.7758
+1471.wav,0,Bernie Sanders,-1.2114
+1472.wav,0,Alexandria Ocasio-Cortez,-1.0951
+1473.wav,1,Bernie Sanders,0.6587
+1474.wav,0,Donald Trump,-1.6036
+1475.wav,1,Adam Driver,0.1068
+1476.wav,1,John Cleese,0.7128
+1477.wav,0,Donald Trump,-1.4411
+1478.wav,0,Alan Watts,-0.1568
+1479.wav,0,JFK,-0.5948
+1480.wav,1,Richard Nixon,0.4217
+1481.wav,1,Ronald Reagan,0.9642
+1482.wav,0,Barack Obama,-0.9809
+1483.wav,1,Nelson Mandela,0.6743
+1484.wav,1,Alec Guinness,0.5723
+1485.wav,1,Queen Elizabeth II,0.1924
+1486.wav,1,Norm MacDonald,0.6089
+1487.wav,0,Bill Clinton,-1.6573
+1488.wav,0,Barack Obama,-1.5486
+1489.wav,1,Boris Johnson,1.0651
+1490.wav,1,Ronald Reagan,0.9873
+1491.wav,1,Ayn Rand,1.0777
+1492.wav,0,Donald Trump,-0.5323
+1493.wav,1,Nelson Mandela,0.6754
+1494.wav,0,Winston Churchill,-0.642
+1495.wav,0,Ayn Rand,-0.3635
+1496.wav,1,Bill Burr,1.0431
+1497.wav,0,Alec Guinness,-0.7584
+1498.wav,0,Alec Guinness,-0.5767
+1499.wav,1,Adam Driver,0.234
+1500.wav,0,Barack Obama,-1.3138
+1501.wav,0,Boris Johnson,-0.9791
+1502.wav,0,Ayn Rand,-0.4164
+1503.wav,1,The Notorious B.I.G.,0.7423
+1504.wav,0,Adam Driver,-1.111
+1505.wav,0,Mark Zuckerberg,-0.5975
+1506.wav,0,Donald Trump,-1.031
+1507.wav,0,Richard Nixon,-1.3837
+1508.wav,1,Alec Guinness,0.5881
+1509.wav,0,Alec Guinness,-0.9856
+1510.wav,1,Ronald Reagan,0.6656
+1511.wav,0,Ayn Rand,0.299
+1512.wav,1,FDR,0.3159
+1513.wav,0,Donald Trump,-1.3145
+1514.wav,0,Barack Obama,-1.2029
+1515.wav,1,George W. Bush,0.3984
+1516.wav,1,George W. Bush,1.1773
+1517.wav,1,Ronald Reagan,0.5389
+1518.wav,0,Milton Friedman,-1.1846
+1519.wav,0,Alec Guinness,-0.9378
+1520.wav,1,Orson Welles,0.9712
+1521.wav,1,Bill Clinton,0.6873
+1522.wav,1,Ronald Reagan,0.2408
+1523.wav,0,Donald Trump,-0.1694
+1524.wav,1,Mr. Rogers,1.2424
+1525.wav,0,Winston Churchill,-0.636
+1526.wav,0,Barack Obama,-0.6387
+1527.wav,1,Barack Obama,0.9163
+1528.wav,1,Alan Watts,0.4001
+1529.wav,0,Queen Elizabeth II,-1.1753
+1530.wav,1,Bill Clinton,0.2374
+1531.wav,0,Bob Ross,-1.0307
+1532.wav,1,Christopher Hitchens,0.6525
+1533.wav,1,Nelson Mandela,0.6101
+1534.wav,1,JFK,0.9562
+1535.wav,1,Ronald Reagan,0.5068
+1536.wav,1,Bernie Sanders,0.8251
+1537.wav,1,Alec Guinness,0.7243
+1538.wav,1,Queen Elizabeth II,1.1417
+1539.wav,1,John Cleese,0.9729
+1540.wav,0,Barack Obama,-1.3699
+1541.wav,0,Ayn Rand,-0.328
+1542.wav,0,Louis Farrakhan,-0.7642
+1543.wav,1,Alec Guinness,0.7159
+1544.wav,0,Barack Obama,-0.5527
+1545.wav,0,Bernie Sanders,-1.3829
+1546.wav,1,Ayn Rand,1.1803
+1547.wav,0,Louis Farrakhan,-0.5649
+1548.wav,1,John Cleese,0.9391
+1549.wav,0,Donald Trump,-0.6569
+1550.wav,1,Ayn Rand,0.7268
+1551.wav,0,Bill Clinton,-1.015
+1552.wav,0,Martin Luther King,-0.5064
+1553.wav,1,Dwight Eisenhower,1.0342
+1554.wav,1,Boris Johnson,0.8559
+1555.wav,1,Ayn Rand,0.8907
+1556.wav,1,Ronald Reagan,0.9987
+1557.wav,0,Martin Luther King,-0.7463
+1558.wav,0,Arnold Schwarzenegger,-0.8881
+1559.wav,1,Mr. Rogers,0.7284
+1560.wav,1,Nelson Mandela,1.0975
+1561.wav,1,Alan Watts,0.7791
+1562.wav,0,Ronald Reagan,-1.12
+1563.wav,0,Bernie Sanders,-0.7479
+1564.wav,0,Ronald Reagan,-0.9018
+1565.wav,0,Bernie Sanders,-1.3283
+1566.wav,0,Ayn Rand,0.6491
+1567.wav,1,Bill Clinton,0.5955
+1568.wav,0,Louis Farrakhan,-0.7649
+1569.wav,1,Ronald Reagan,0.3902
+1570.wav,0,Donald Trump,-1.5481
+1571.wav,0,Alec Guinness,-0.7435
+1572.wav,0,Arnold Schwarzenegger,-1.0858
+1573.wav,0,Malcolm X,0.0611
+1574.wav,1,Christopher Hitchens,0.4674
+1575.wav,1,Frank Sinatra,0.8739
+1576.wav,1,Bernie Sanders,0.9116
+1577.wav,0,Barack Obama,-0.9651
+1578.wav,0,Donald Trump,0.1679
+1579.wav,0,JFK,-0.3059
+1580.wav,0,Donald Trump,-1.2852
+1581.wav,0,Barack Obama,-0.6717
+1582.wav,0,Barack Obama,-1.005
+1583.wav,1,Malcolm X,1.0191
+1584.wav,0,Nick Offerman,-0.7256
+1585.wav,0,Bernie Sanders,-0.7402
+1586.wav,1,Bernie Sanders,0.891
+1587.wav,0,Bill Clinton,-1.5371
+1588.wav,0,Alec Guinness,-0.1126
+1589.wav,0,Donald Trump,-0.8356
+1590.wav,0,Mark Zuckerberg,-1.6219
+1591.wav,0,Christopher Hitchens,-0.6263
+1592.wav,1,Louis Farrakhan,0.8
+1593.wav,0,Bernie Sanders,-0.7996
+1594.wav,0,Scarlett Johansson,-0.0411
+1595.wav,0,Donald Trump,-1.7156
+1596.wav,0,Barack Obama,-0.8701
+1597.wav,0,Louis Farrakhan,-0.6483
+1598.wav,1,John Cleese,1.0101
+1599.wav,0,Bill Clinton,-0.5812
+1600.wav,0,Martin Luther King,-1.0228
+1601.wav,0,Nick Offerman,-0.9375
+1602.wav,1,Bill Clinton,0.2211
+1603.wav,1,Bill Clinton,0.5253
+1604.wav,1,Ayn Rand,0.5742
+1605.wav,0,Winston Churchill,-0.4765
+1606.wav,0,Barack Obama,-0.9309
+1607.wav,0,Bill Clinton,-1.6325
+1608.wav,0,2Pac,0.2104
+1609.wav,1,Alec Guinness,0.737
+1610.wav,1,Christopher Hitchens,0.9342
+1611.wav,0,Dwight Eisenhower,-0.3245
+1612.wav,0,Alec Guinness,-0.7547
+1613.wav,1,Bernie Sanders,0.9966
+1614.wav,1,Gilbert Gottfried,0.8187
+1615.wav,0,Bill Clinton,-1.0791
+1616.wav,0,Bernie Sanders,-0.4933
+1617.wav,0,Donald Trump,-1.341
+1618.wav,0,Alec Guinness,-0.211
+1619.wav,0,Christopher Hitchens,-1.1518
+1620.wav,0,Bill Clinton,-1.5858
+1621.wav,0,Christopher Hitchens,-0.5947
+1622.wav,0,Barack Obama,-0.9048
+1623.wav,0,JFK,-0.1567
+1624.wav,0,Ayn Rand,-0.4275
+1625.wav,0,Martin Luther King,-0.3631
+1626.wav,0,Bill Clinton,-1.3204
+1627.wav,1,Alan Watts,0.7461
+1628.wav,0,Arnold Schwarzenegger,-0.7719
+1629.wav,0,Barack Obama,-0.4289
+1630.wav,1,Ronald Reagan,0.7471
+1631.wav,0,Ronald Reagan,-0.9775
+1632.wav,1,Alec Guinness,0.406
+1633.wav,1,Ronald Reagan,0.1761
+1634.wav,1,Winston Churchill,0.8524
+1635.wav,1,Ronald Reagan,0.5115
+1636.wav,0,Barack Obama,-0.8238
+1637.wav,1,Bill Clinton,0.3357
+1638.wav,1,Alec Guinness,0.9796
+1639.wav,1,2Pac,0.1662
+1640.wav,0,Alec Guinness,-0.6759
+1641.wav,0,Alec Guinness,-0.5684
+1642.wav,1,Bernie Sanders,0.7361
+1643.wav,1,Milton Friedman,0.7581
+1644.wav,1,Alec Guinness,0.8277
+1645.wav,0,Louis C.K.,-0.1866
+1646.wav,0,Bernie Sanders,-1.0735
+1647.wav,1,Alec Guinness,1.0615
+1648.wav,1,Ronald Reagan,0.9806
+1649.wav,0,Bernie Sanders,-1.3192
+1650.wav,1,Donald Trump,-0.6
+1651.wav,0,Milton Friedman,-0.8622
+1652.wav,0,Barack Obama,-0.064
+1653.wav,0,FDR,-0.5274
+1654.wav,0,Christopher Hitchens,-0.7413
+1655.wav,1,Bernie Sanders,0.9552
+1656.wav,1,Ronald Reagan,0.649
+1657.wav,0,Barack Obama,-0.638
+1658.wav,0,Donald Trump,-1.1434
+1659.wav,0,Donald Trump,-1.2195
+1660.wav,0,Barack Obama,-1.163
+1661.wav,0,Christopher Hitchens,-0.5151
+1662.wav,0,Ayn Rand,-0.309
+1663.wav,0,Bernie Sanders,-0.8835
+1664.wav,1,Adam Driver,0.4841
+1665.wav,0,Barack Obama,-0.71
+1666.wav,0,Donald Trump,-0.9421
+1667.wav,0,Kamala Harris,-0.5917
+1668.wav,0,Bernie Sanders,-1.0608
+1669.wav,0,Alec Guinness,-0.8281
+1670.wav,1,Winston Churchill,1.4032
+1671.wav,0,Alec Guinness,0.3644
+1672.wav,0,Bernie Sanders,-0.8691
+1673.wav,0,Bill Clinton,-1.2897
+1674.wav,1,Alec Guinness,0.6885
+1675.wav,0,Ayn Rand,-0.5264
+1676.wav,0,Alec Guinness,-0.7447
+1677.wav,0,Donald Trump,-0.5611
+1678.wav,0,Kanye West,-0.5741
+1679.wav,1,Milton Friedman,0.8217
+1680.wav,0,Arnold Schwarzenegger,-0.6905
+1681.wav,0,Donald Trump,-1.8011
+1682.wav,0,Bill Clinton,-0.8127
+1683.wav,0,Nelson Mandela,-0.4677
+1684.wav,0,JFK,-0.1069
+1685.wav,0,Alec Guinness,-1.2478
+1686.wav,0,Bernie Sanders,-0.6248
+1687.wav,1,Bernie Sanders,0.7489
+1688.wav,1,2Pac,0.9317
+1689.wav,0,Bernie Sanders,-1.1137
+1690.wav,0,Alec Guinness,-0.5435
+1691.wav,0,Martin Luther King,-0.9596
+1692.wav,0,Donald Trump,-1.8555
+1693.wav,0,Bill Burr,-0.7636
+1694.wav,1,Martin Luther King,0.6039
+1695.wav,1,Bill Clinton,0.3898
+1696.wav,0,Christopher Hitchens,-0.7279
+1697.wav,1,Martin Luther King,0.6364
+1698.wav,1,Alan Watts,0.4658
+1699.wav,1,Alec Guinness,1.0578
+1700.wav,1,Bernie Sanders,0.6733
+1701.wav,0,Donald Trump,-1.5421
+1702.wav,1,Orson Welles,1.2275
+1703.wav,0,Ronald Reagan,-1.8371
+1704.wav,1,Norm MacDonald,0.9311
+1705.wav,1,Kanye West,0.9439
+1706.wav,0,Richard Nixon,-1.39
+1707.wav,0,Bernie Sanders,-1.017
+1708.wav,1,Adam Driver,0.2988
+1709.wav,0,Arnold Schwarzenegger,-0.619
+1710.wav,0,Louis Farrakhan,-0.7176
+1711.wav,1,Alec Guinness,0.4853
+1712.wav,0,Alec Guinness,-0.3543
+1713.wav,0,Donald Trump,-1.0508
+1714.wav,1,Boris Johnson,1.0165
+1715.wav,1,Martin Luther King,0.8937
+1716.wav,1,Barack Obama,-0.0134
+1717.wav,1,Arnold Schwarzenegger,0.898
+1718.wav,0,Donald Trump,-0.2018
+1719.wav,1,Queen Elizabeth II,0.4881
+1720.wav,0,Winston Churchill,-0.2569
+1721.wav,0,Alec Guinness,-0.598
+1722.wav,1,Alec Guinness,1.0641
+1723.wav,0,Donald Trump,-1.4612
+1724.wav,0,George Carlin,-0.4476
+1725.wav,1,Nelson Mandela,0.1789
+1726.wav,0,Barack Obama,-1.3174
+1727.wav,0,Bill Clinton,-1.1948
+1728.wav,0,Arnold Schwarzenegger,-1.3157
+1729.wav,0,Donald Trump,-0.59
+1730.wav,0,Alec Guinness,-0.7697
+1731.wav,0,Nelson Mandela,0.0901
+1732.wav,0,Bill Clinton,-1.5776
+1733.wav,0,Martin Luther King,-1.4085
+1734.wav,0,Bill Burr,-0.5313
+1735.wav,1,Malcolm X,0.8537
+1736.wav,0,Alec Guinness,-0.5211
+1737.wav,1,FDR,0.8723
+1738.wav,0,Donald Trump,-1.5771
+1739.wav,0,Bill Burr,-0.9494
+1740.wav,0,Gilbert Gottfried,-0.4439
+1741.wav,1,The Notorious B.I.G.,1.7736
+1742.wav,1,The Notorious B.I.G.,0.7974
+1743.wav,0,Alec Guinness,-0.5096
+1744.wav,0,Barack Obama,-1.3482
+1745.wav,0,Christopher Hitchens,-0.174
+1746.wav,1,George W. Bush,0.6975
+1747.wav,0,Louis Farrakhan,-0.4088
+1748.wav,1,Ronald Reagan,1.1689
+1749.wav,1,Dwight Eisenhower,1.5738
+1750.wav,0,Lyndon Johnson,-0.4906
+1751.wav,0,Barack Obama,-1.1782
+1752.wav,0,Alec Guinness,-0.6936
+1753.wav,1,Boris Johnson,0.9832
+1754.wav,0,Richard Nixon,-1.0537
+1755.wav,1,Barack Obama,0.4985
+1756.wav,1,Ayn Rand,0.9
+1757.wav,0,Bernie Sanders,-1.2595
+1758.wav,0,Winston Churchill,-0.216
+1759.wav,1,Alec Guinness,1.0247
+1760.wav,1,Ronald Reagan,0.2708
+1761.wav,1,The Notorious B.I.G.,0.8124
+1762.wav,0,JFK,-0.1318
+1763.wav,1,Ayn Rand,0.8674
+1764.wav,0,Milton Friedman,-1.3304
+1765.wav,0,Donald Trump,-0.4668
+1766.wav,0,Ayn Rand,-0.6008
+1767.wav,0,FDR,-0.5877
+1768.wav,1,JFK,1.1159
+1769.wav,0,Bernie Sanders,-0.9509
+1770.wav,0,Martin Luther King,-0.4311
+1771.wav,1,Alec Guinness,0.5849
+1772.wav,1,Bill Clinton,0.3652
+1773.wav,1,Nelson Mandela,0.6445
+1774.wav,0,Queen Elizabeth II,-0.7422
+1775.wav,0,Donald Trump,-1.4965
+1776.wav,1,Alec Guinness,0.3944
+1777.wav,1,Bob Ross,1.2498
+1778.wav,0,Donald Trump,-0.9959
+1779.wav,1,FDR,0.6633
+1780.wav,0,Ronald Reagan,-0.7465
+1781.wav,0,Donald Trump,-1.5649
+1782.wav,0,Louis Farrakhan,-0.5534
+1783.wav,1,George W. Bush,0.4718
+1784.wav,0,Bernie Sanders,-0.3294
+1785.wav,1,Bernie Sanders,1.0207
+1786.wav,1,Bob Ross,1.1186
+1787.wav,0,Donald Trump,-0.5046
+1788.wav,1,Queen Elizabeth II,0.9182
+1789.wav,1,JFK,0.4289
+1790.wav,1,Bill Clinton,0.2958
+1791.wav,0,Bernie Sanders,-0.9432
+1792.wav,0,Louis Farrakhan,-0.7271
+1793.wav,0,Alec Guinness,-0.065
+1794.wav,1,Queen Elizabeth II,0.8271
+1795.wav,1,Mark Zuckerberg,1.3227
+1796.wav,0,Ayn Rand,-0.6611
+1797.wav,1,Alexandria Ocasio-Cortez,1.0454
+1798.wav,0,Bill Clinton,-1.1986
+1799.wav,1,Ronald Reagan,0.7095
+1800.wav,1,Bill Clinton,0.2716
+1801.wav,0,Bernie Sanders,-0.942
+1802.wav,0,Donald Trump,-0.7979
+1803.wav,0,Donald Trump,-1.371
+1804.wav,0,Alec Guinness,-0.3041
+1805.wav,0,Bill Clinton,-1.2804
+1806.wav,0,Bernie Sanders,-1.3211
+1807.wav,0,FDR,-0.8195
+1808.wav,1,Barack Obama,0.6684
+1809.wav,0,Ayn Rand,-0.0686
+1810.wav,1,Barack Obama,0.3378
+1811.wav,1,Bill Clinton,-0.0152
+1812.wav,0,FDR,-0.855
+1813.wav,0,Alec Guinness,-0.7204
+1814.wav,1,The Notorious B.I.G.,0.3928
+1815.wav,1,Donald Trump,0.7179
+1816.wav,1,Tucker Carlson,0.7766
+1817.wav,0,Donald Trump,-1.1974
+1818.wav,1,Queen Elizabeth II,0.3706
+1819.wav,0,Christopher Hitchens,-1.4046
+1820.wav,0,Donald Trump,-1.2528
+1821.wav,0,JFK,-0.8268
+1822.wav,0,Barack Obama,-1.5769
+1823.wav,0,George W. Bush,-0.6505
+1824.wav,0,Bernie Sanders,-0.6817
+1825.wav,0,Christopher Hitchens,-0.7116
+1826.wav,0,Barack Obama,-1.119
+1827.wav,1,Tucker Carlson,1.3701
+1828.wav,0,Mark Zuckerberg,-0.4942
+1829.wav,0,Bernie Sanders,-1.1787
+1830.wav,0,Ronald Reagan,-1.0489
+1831.wav,0,Bernie Sanders,-0.9565
+1832.wav,1,Barack Obama,0.1529
+1833.wav,0,Bernie Sanders,-1.0829
+1834.wav,1,Malcolm X,0.9795
+1835.wav,0,Ayn Rand,-0.5175
+1836.wav,1,Bernie Sanders,0.8562
+1837.wav,0,Mark Zuckerberg,-0.7712
+1838.wav,0,Bernie Sanders,-0.8255
+1839.wav,1,Alec Guinness,0.4645
+1840.wav,0,Bernie Sanders,-0.426
+1841.wav,0,Donald Trump,-0.4402
+1842.wav,0,Adam Driver,-0.8521
+1843.wav,1,Alec Guinness,0.5796
+1844.wav,0,George Carlin,-0.3097
+1845.wav,1,FDR,0.6979
+1846.wav,1,Ronald Reagan,1.0664
+1847.wav,0,Alexandria Ocasio-Cortez,-1.0668
+1848.wav,0,Ayn Rand,-0.3953
+1849.wav,0,JFK,-0.7497
+1850.wav,0,Mark Zuckerberg,-1.2196
+1851.wav,0,Alec Guinness,-0.5149
+1852.wav,0,Ronald Reagan,-0.9867
+1853.wav,1,2Pac,0.4954
+1854.wav,0,Malcolm X,0.6793
+1855.wav,0,Bill Clinton,-0.9217
+1856.wav,0,Bill Clinton,-1.388
+1857.wav,0,Donald Trump,-1.4023
+1858.wav,0,Bernie Sanders,-1.4187
+1859.wav,1,Ronald Reagan,0.729
+1860.wav,0,Milton Friedman,-1.154
+1861.wav,0,Ronald Reagan,-0.6735
+1862.wav,0,Barack Obama,-1.1983
+1863.wav,1,Bob Ross,0.9151
+1864.wav,0,Donald Trump,-1.5061
+1865.wav,0,Donald Trump,-1.4829
+1866.wav,1,Alec Guinness,0.5178
+1867.wav,1,Alan Watts,0.6793
+1868.wav,0,Harry Truman,-0.528
+1869.wav,0,Donald Trump,-0.8826
+1870.wav,1,Malcolm X,1.0195
+1871.wav,0,Donald Trump,-1.2615
+1872.wav,1,Ayn Rand,0.7928
+1873.wav,0,Jeff Goldblum,-0.6517
+1874.wav,0,Alec Guinness,-0.7949
+1875.wav,1,Alec Guinness,1.0363
+1876.wav,1,Ayn Rand,0.9077
+1877.wav,0,Alec Guinness,-0.6296
+1878.wav,0,Bernie Sanders,-1.1366
+1879.wav,0,Barack Obama,-0.7437
+1880.wav,1,Orson Welles,0.849
+1881.wav,0,Calvin Coolidge,-0.3507
+1882.wav,1,Kanye West,0.9942
+1883.wav,1,Alec Guinness,0.5284
+1884.wav,0,Alec Guinness,-0.4438
+1885.wav,0,Alec Guinness,-0.3254
+1886.wav,1,Bernie Sanders,0.7229
+1887.wav,0,Mark Zuckerberg,-0.953
+1888.wav,0,Winston Churchill,-0.0505
+1889.wav,0,Martin Luther King,-0.0817
+1890.wav,1,Martin Luther King,0.6036
+1891.wav,1,Ayn Rand,0.9828
+1892.wav,0,Winston Churchill,-0.6371
+1893.wav,1,Queen Elizabeth II,1.0436
+1894.wav,0,Barack Obama,-0.8049
+1895.wav,0,Bill Clinton,-0.9192
+1896.wav,0,Barack Obama,-0.7027
+1897.wav,0,Alexandria Ocasio-Cortez,-0.6771
+1898.wav,1,FDR,0.9468
+1899.wav,0,Barack Obama,-0.8882
+1900.wav,1,Alec Guinness,1.2729
+1901.wav,0,Bill Clinton,-1.8719
+1902.wav,1,Orson Welles,1.1862
+1903.wav,0,Frank Sinatra,-0.3372
+1904.wav,1,Bill Clinton,0.3137
+1905.wav,0,Barack Obama,-0.4246
+1906.wav,0,Barack Obama,-0.2608
+1907.wav,0,Mark Zuckerberg,-1.3139
+1908.wav,1,Bill Clinton,0.4916
+1909.wav,0,Barack Obama,-1.5498
+1910.wav,0,Donald Trump,-1.2217
+1911.wav,0,Tucker Carlson,-1.0242
+1912.wav,0,Bernie Sanders,-0.3799
+1913.wav,0,Mark Zuckerberg,-0.6487
+1914.wav,0,Louis Farrakhan,0.0936
+1915.wav,0,Bernie Sanders,-1.3383
+1916.wav,0,Alexandria Ocasio-Cortez,-0.703
+1917.wav,1,Boris Johnson,0.9448
+1918.wav,1,Bernie Sanders,1.2879
+1919.wav,0,Bernie Sanders,-1.1472
+1920.wav,0,Alec Guinness,-0.9061
+1921.wav,0,Alec Guinness,-0.7545
+1922.wav,1,Ronald Reagan,0.2107
+1923.wav,1,Bill Burr,1.1155
+1924.wav,0,Boris Johnson,-1.0347
+1925.wav,0,2Pac,-0.3474
+1926.wav,0,Boris Johnson,-0.5543
+1927.wav,0,Donald Trump,-1.1838
+1928.wav,1,Christopher Hitchens,1.1329
+1929.wav,0,Barack Obama,-0.7686
+1930.wav,1,George W. Bush,1.0744
+1931.wav,1,Norm MacDonald,0.9665
+1932.wav,1,Christopher Hitchens,0.8397
+1933.wav,1,Ronald Reagan,0.8358
+1934.wav,0,Bernie Sanders,-0.4851
+1935.wav,1,FDR,0.7053
+1936.wav,0,Lyndon Johnson,-0.1737
+1937.wav,0,Ayn Rand,-0.6074
+1938.wav,0,JFK,-0.6338
+1939.wav,0,Barack Obama,-1.1113
+1940.wav,0,Bill Clinton,-1.7001
+1941.wav,1,Bernie Sanders,1.1192
+1942.wav,0,Bill Clinton,-1.4243
+1943.wav,0,Winston Churchill,-0.4213
+1944.wav,1,JFK,0.155
+1945.wav,0,Bill Clinton,-1.2847
+1946.wav,0,Ayn Rand,-0.4772
+1947.wav,0,Alec Guinness,-0.4693
+1948.wav,0,Christopher Hitchens,-1.5437
+1949.wav,0,George W. Bush,-0.9918
+1950.wav,0,Martin Luther King,-0.5312
+1951.wav,1,The Notorious B.I.G.,0.7944
+1952.wav,0,Ayn Rand,-0.7604
+1953.wav,0,Barack Obama,1.0937
+1954.wav,0,Christopher Hitchens,-1.567
+1955.wav,1,Ayn Rand,0.8102
+1956.wav,0,Ronald Reagan,-0.9896
+1957.wav,1,JFK,0.6026
+1958.wav,0,Bill Clinton,-1.3145
+1959.wav,0,Malcolm X,-0.1716
+1960.wav,0,Barack Obama,-0.2294
+1961.wav,0,Donald Trump,-0.9458
+1962.wav,1,Ayn Rand,0.6385
+1963.wav,0,Donald Trump,0.0536
+1964.wav,0,Christopher Hitchens,0.0513
+1965.wav,1,Ayn Rand,0.7938
+1966.wav,0,Barack Obama,-1.6149
+1967.wav,0,Christopher Hitchens,-0.4073
+1968.wav,0,Barack Obama,-1.4021
+1969.wav,0,Jerry Seinfeld,-0.9633
+1970.wav,0,Ayn Rand,-0.4176
+1971.wav,0,Bernie Sanders,-1.2242
+1972.wav,0,Bernie Sanders,-1.2825
+1973.wav,0,Donald Trump,-1.1349
+1974.wav,1,Alan Watts,1.1252
+1975.wav,0,Barack Obama,-1.2044
+1976.wav,0,Barack Obama,-0.7993
+1977.wav,0,Donald Trump,-0.9222
+1978.wav,0,Ronald Reagan,-0.4827
+1979.wav,0,Bill Clinton,-1.855
+1980.wav,1,Barack Obama,0.8007
+1981.wav,0,JFK,-0.2359
+1982.wav,1,Winston Churchill,1.2152
+1983.wav,1,Bernie Sanders,0.6409
+1984.wav,1,Ayn Rand,0.9784
+1985.wav,1,Alec Guinness,0.7772
+1986.wav,0,Bill Clinton,-0.616
+1987.wav,0,Ayn Rand,-0.0878
+1988.wav,1,Bill Clinton,0.0683
+1989.wav,1,Bernie Sanders,1.0496
+1990.wav,1,Bernie Sanders,0.8909
+1991.wav,0,Malcolm X,-0.1752
+1992.wav,0,Christopher Hitchens,-1.2294
+1993.wav,1,Ayn Rand,1.0334
+1994.wav,0,Donald Trump,-0.3342
+1995.wav,0,Donald Trump,-0.8525
+1996.wav,1,Adam Driver,0.0499
+1997.wav,0,Richard Nixon,-0.9475
+1998.wav,0,Bill Clinton,-0.8469
+1999.wav,0,Donald Trump,-1.2218
+2000.wav,0,Nick Offerman,-0.7772
+2001.wav,1,Bill Clinton,0.5293
+2002.wav,1,Alan Watts,-0.0521
+2003.wav,1,Alec Guinness,0.8446
+2004.wav,1,Queen Elizabeth II,0.2522
+2005.wav,1,The Notorious B.I.G.,0.7473
+2006.wav,1,Alec Guinness,0.8488
+2007.wav,1,Ayn Rand,0.7785
+2008.wav,0,Boris Johnson,-1.4084
+2009.wav,0,Ayn Rand,-0.5769
+2010.wav,1,Louis Farrakhan,1.1378
+2011.wav,0,Bill Clinton,-1.6269
+2012.wav,1,Bernie Sanders,0.8429
+2013.wav,0,Alexandria Ocasio-Cortez,-1.3408
+2014.wav,0,Donald Trump,-0.339
+2015.wav,0,Barack Obama,-0.5116
+2016.wav,1,Ronald Reagan,1.1025
+2017.wav,0,Bernie Sanders,-0.0134
+2018.wav,0,Donald Trump,-1.2422
+2019.wav,0,Martin Luther King,-0.3726
+2020.wav,0,Donald Trump,-0.4116
+2021.wav,0,Barack Obama,0.782
+2022.wav,0,Bill Clinton,-1.6719
+2023.wav,0,Ayn Rand,-0.4793
+2024.wav,0,Bernie Sanders,-0.5039
+2025.wav,1,Bernie Sanders,0.8078
+2026.wav,0,Barack Obama,-0.0012
+2027.wav,0,Bernie Sanders,-0.6395
+2028.wav,0,Christopher Hitchens,-0.2578
+2029.wav,0,Calvin Coolidge,-0.4224
+2030.wav,1,Alec Guinness,0.5383
+2031.wav,1,Norm MacDonald,1.0719
+2032.wav,0,Milton Friedman,-1.516
+2033.wav,0,Boris Johnson,-0.8888
+2034.wav,1,Alexandria Ocasio-Cortez,0.8004
+2035.wav,0,Barack Obama,-0.5477
+2036.wav,0,Malcolm X,0.0825
+2037.wav,0,Dwight Eisenhower,-0.4666
+2038.wav,0,Arnold Schwarzenegger,-0.7134
+2039.wav,0,Donald Trump,-0.4792
+2040.wav,0,Lyndon Johnson,-0.6059
+2041.wav,0,Donald Trump,-1.7592
+2042.wav,0,Bill Clinton,-1.8495
+2043.wav,1,Bernie Sanders,1.1647
+2044.wav,1,Arnold Schwarzenegger,0.855
+2045.wav,1,Mr. Rogers,1.2527
+2046.wav,1,Martin Luther King,0.51
+2047.wav,1,Alec Guinness,1.0702
+2048.wav,1,Bernie Sanders,0.5573
+2049.wav,0,Donald Trump,-1.0997
+2050.wav,0,Alexandria Ocasio-Cortez,-0.7332
+2051.wav,0,Ronald Reagan,-1.0649
+2052.wav,0,Martin Luther King,-0.8922
+2053.wav,0,Winston Churchill,-0.0336
+2054.wav,0,Bernie Sanders,-0.9783
+2055.wav,1,Christopher Hitchens,0.7373
+2056.wav,1,2Pac,1.0255
+2057.wav,0,Donald Trump,-1.3258
+2058.wav,0,Bernie Sanders,-1.0986
+2059.wav,0,Ronald Reagan,-0.4203
+2060.wav,1,Bernie Sanders,0.4445
+2061.wav,0,Donald Trump,-1.7508
+2062.wav,1,Milton Friedman,0.7041
+2063.wav,0,Milton Friedman,-1.4378
+2064.wav,0,Donald Trump,-1.057
+2065.wav,1,Bernie Sanders,1.3206
+2066.wav,1,Christopher Hitchens,0.9635
+2067.wav,1,Nelson Mandela,0.4955
+2068.wav,0,Martin Luther King,-0.2763
+2069.wav,0,Alec Guinness,-0.9444
+2070.wav,0,Donald Trump,-1.3094
+2071.wav,1,Alec Guinness,0.379
+2072.wav,0,Donald Trump,-1.7828
+2073.wav,0,Alec Guinness,-0.6922
+2074.wav,1,Alec Guinness,0.7795
+2075.wav,0,Alexandria Ocasio-Cortez,-0.9461
+2076.wav,1,Alec Guinness,0.6476
+2077.wav,0,Winston Churchill,-0.8755
+2078.wav,1,Alec Guinness,0.542
+2079.wav,0,Ayn Rand,-0.0714
+2080.wav,0,Lyndon Johnson,-0.6591
+2081.wav,1,Bill Clinton,0.8597
+2082.wav,0,Barack Obama,-0.981
+2083.wav,1,Alec Guinness,1.0127
+2084.wav,0,Bill Clinton,-1.3395
+2085.wav,0,Donald Trump,-1.5665
+2086.wav,0,Alec Guinness,-0.8039
+2087.wav,1,Ayn Rand,0.8588
+2088.wav,1,Queen Elizabeth II,0.7391
+2089.wav,1,Frank Sinatra,0.8418
+2090.wav,0,Boris Johnson,-1.0805
+2091.wav,0,Alexandria Ocasio-Cortez,-1.2966
+2092.wav,0,Barack Obama,-1.398
+2093.wav,0,Alec Guinness,-0.392
+2094.wav,0,Bernie Sanders,-0.8354
+2095.wav,0,Bernie Sanders,-1.6434
+2096.wav,1,Christopher Hitchens,0.6072
+2097.wav,1,Donald Trump,0.858
+2098.wav,0,Richard Nixon,-0.6085
+2099.wav,1,The Notorious B.I.G.,0.5878
+2100.wav,0,Alan Watts,-0.4564
+2101.wav,0,Donald Trump,-0.4363
+2102.wav,0,Donald Trump,-1.5752
+2103.wav,0,Donald Trump,-1.2274
+2104.wav,1,Dwight Eisenhower,1.2162
+2105.wav,0,Malcolm X,-0.1465
+2106.wav,0,Bill Clinton,-1.004
+2107.wav,0,Donald Trump,-1.1655
+2108.wav,1,Ayn Rand,0.6945
+2109.wav,0,JFK,-0.1253
+2110.wav,0,Barack Obama,-1.7412
+2111.wav,0,Donald Trump,-1.9846
+2112.wav,1,Mark Zuckerberg,0.9782
+2113.wav,0,Alexandria Ocasio-Cortez,-1.4479
+2114.wav,0,Ayn Rand,-0.7933
+2115.wav,0,Alec Guinness,-0.4922
+2116.wav,1,The Notorious B.I.G.,0.8696
+2117.wav,0,Boris Johnson,-1.0667
+2118.wav,1,Alexandria Ocasio-Cortez,0.7563
+2119.wav,1,Ayn Rand,0.8572
+2120.wav,1,The Notorious B.I.G.,0.8905
+2121.wav,0,Barack Obama,-1.0192
+2122.wav,1,Bernie Sanders,0.8993
+2123.wav,0,Barack Obama,-0.9661
+2124.wav,0,Christopher Hitchens,-0.4833
+2125.wav,0,Mark Zuckerberg,-1.3109
+2126.wav,0,Donald Trump,-1.6688
+2127.wav,1,Orson Welles,0.7333
+2128.wav,0,Alec Guinness,-0.507
+2129.wav,1,JFK,0.6421
+2130.wav,1,Alec Guinness,0.9
+2131.wav,0,Bernie Sanders,-1.3676
+2132.wav,1,Bill Clinton,0.4623
+2133.wav,1,Bill Clinton,-0.0251
+2134.wav,0,Nelson Mandela,-0.5971
+2135.wav,0,Donald Trump,-0.631
+2136.wav,0,Barack Obama,-0.8414
+2137.wav,1,Bernie Sanders,1.0633
+2138.wav,0,Ayn Rand,-0.6045
+2139.wav,0,Alec Guinness,-0.6341
+2140.wav,1,Mark Zuckerberg,1.0103
+2141.wav,0,Barack Obama,-0.6977
+2142.wav,0,Alexandria Ocasio-Cortez,-0.8442
+2143.wav,1,Alec Guinness,1.3085
+2144.wav,0,Bill Clinton,-1.2493
+2145.wav,0,Boris Johnson,-0.4587
+2146.wav,0,Alec Guinness,-0.5256
+2147.wav,0,Donald Trump,-0.6953
+2148.wav,0,Alec Guinness,-0.7186
+2149.wav,1,Bernie Sanders,0.88
+2150.wav,0,Louis Farrakhan,-0.4424
+2151.wav,1,Norm MacDonald,0.5056
+2152.wav,0,Barack Obama,-1.2173
+2153.wav,0,Ronald Reagan,-1.4591
+2154.wav,1,Christopher Hitchens,0.7321
+2155.wav,0,Martin Luther King,-0.4176
+2156.wav,1,Arnold Schwarzenegger,1.0115
+2157.wav,0,FDR,-0.6737
+2158.wav,1,Ayn Rand,0.8022
+2159.wav,0,Ayn Rand,-0.4872
+2160.wav,0,Donald Trump,-1.776
+2161.wav,1,Richard Nixon,0.5613
+2162.wav,0,Ayn Rand,-0.3273
+2163.wav,1,Ronald Reagan,0.5942
+2164.wav,0,Alec Guinness,-0.3855
+2165.wav,1,Richard Nixon,0.1964
+2166.wav,1,George Carlin,0.8299
+2167.wav,1,Bill Clinton,-0.0246
+2168.wav,0,Barack Obama,-1.1517
+2169.wav,0,Bernie Sanders,-1.2051
+2170.wav,1,Alec Guinness,0.7014
+2171.wav,1,Christopher Hitchens,0.7695
+2172.wav,0,Bill Clinton,-1.8671
+2173.wav,0,Donald Trump,-0.4715
+2174.wav,1,Bernie Sanders,1.0402
+2175.wav,0,Barack Obama,-1.0282
+2176.wav,0,Donald Trump,-1.5509
+2177.wav,1,Milton Friedman,0.5623
+2178.wav,0,Donald Trump,-0.5952
+2179.wav,0,Bill Clinton,-1.4113
+2180.wav,1,Mark Zuckerberg,0.9562
+2181.wav,1,Bill Clinton,0.0219
+2182.wav,0,Christopher Hitchens,-0.6167
+2183.wav,1,Alec Guinness,1.1772
+2184.wav,1,Mr. Rogers,1.2987
+2185.wav,0,Bernie Sanders,-1.0893
+2186.wav,0,Christopher Hitchens,-0.1664
+2187.wav,1,Bernie Sanders,0.6822
+2188.wav,0,Nick Offerman,-0.6454
+2189.wav,1,Winston Churchill,0.8055
+2190.wav,0,Bill Clinton,-1.1037
+2191.wav,1,Barack Obama,0.5087
+2192.wav,1,FDR,0.7833
+2193.wav,1,John Cleese,1.2074
+2194.wav,0,Donald Trump,-0.8308
+2195.wav,1,JFK,0.6688
+2196.wav,1,The Notorious B.I.G.,1.2237
+2197.wav,0,Calvin Coolidge,-0.3813
+2198.wav,0,Martin Luther King,-0.6399
+2199.wav,1,Milton Friedman,0.456
+2200.wav,0,Barack Obama,-1.1876
+2201.wav,0,Ayn Rand,-0.5728
+2202.wav,1,Martin Luther King,0.9968
+2203.wav,1,Bill Clinton,0.0846
+2204.wav,1,Queen Elizabeth II,0.4211
+2205.wav,1,Ayn Rand,0.5965
+2206.wav,1,Alec Guinness,0.7519
+2207.wav,1,Richard Nixon,0.5778
+2208.wav,1,Louis Farrakhan,0.8087
+2209.wav,0,Bill Clinton,-1.7587
+2210.wav,0,Dwight Eisenhower,-0.6837
+2211.wav,1,Norm MacDonald,0.3774
+2212.wav,0,Ronald Reagan,-1.5563
+2213.wav,1,Arnold Schwarzenegger,0.6785
+2214.wav,0,Barack Obama,-1.3927
+2215.wav,1,The Notorious B.I.G.,0.3204
+2216.wav,0,Donald Trump,-0.8021
+2217.wav,1,Queen Elizabeth II,0.7213
+2218.wav,0,Bernie Sanders,-1.0342
+2219.wav,0,Donald Trump,-0.4797
+2220.wav,0,Barack Obama,-0.7635
+2221.wav,1,Christopher Hitchens,0.9316
+2222.wav,0,Donald Trump,-0.489
+2223.wav,0,Milton Friedman,-0.3372
+2224.wav,0,Winston Churchill,-0.3132
+2225.wav,0,Christopher Hitchens,-0.369
+2226.wav,1,Alan Watts,0.498
+2227.wav,0,Ronald Reagan,-0.6399
+2228.wav,1,Arnold Schwarzenegger,0.5577
+2229.wav,0,Jeff Goldblum,-1.06
+2230.wav,0,Barack Obama,-1.318
+2231.wav,1,Christopher Hitchens,0.619
+2232.wav,0,Bill Clinton,-1.6154
+2233.wav,0,Bernie Sanders,-1.1836
+2234.wav,0,Donald Trump,-1.2734
+2235.wav,1,Alan Watts,0.625
+2236.wav,0,Barack Obama,-0.3712
+2237.wav,1,Bernie Sanders,0.8504
+2238.wav,1,Ayn Rand,0.7703
+2239.wav,0,Bernie Sanders,-1.1972
+2240.wav,1,George W. Bush,0.4155
+2241.wav,0,Ronald Reagan,-0.7422
+2242.wav,0,Donald Trump,-1.6073
+2243.wav,0,JFK,-0.5766
+2244.wav,0,Milton Friedman,-1.0173
+2245.wav,0,Barack Obama,-1.1644
+2246.wav,1,Alec Guinness,0.8961
+2247.wav,0,Bill Clinton,-1.6609
+2248.wav,0,Milton Friedman,-1.045
+2249.wav,1,Norm MacDonald,0.6961
+2250.wav,0,Donald Trump,-0.6166
+2251.wav,1,Christopher Hitchens,0.5104
+2252.wav,1,Bernie Sanders,0.767
+2253.wav,0,Richard Nixon,-0.953
+2254.wav,0,Donald Trump,-1.2006
+2255.wav,0,Milton Friedman,-0.565
+2256.wav,0,Barack Obama,-1.7929
+2257.wav,1,Ronald Reagan,0.804
+2258.wav,1,Bernie Sanders,0.9585
+2259.wav,1,Alan Watts,0.3629
+2260.wav,0,Martin Luther King,-0.2983
+2261.wav,0,Adam Driver,-1.0093
+2262.wav,1,Ayn Rand,0.8606
+2263.wav,0,Alec Guinness,0.0251
+2264.wav,0,Bill Clinton,-0.8118
+2265.wav,1,Bernie Sanders,0.7487
+2266.wav,0,Bernie Sanders,-1.1186
+2267.wav,1,Bernie Sanders,0.9355
+2268.wav,0,Bill Clinton,-1.6213
+2269.wav,0,Donald Trump,-1.3018
+2270.wav,1,The Notorious B.I.G.,0.6441
+2271.wav,1,John Cleese,1.0571
+2272.wav,0,Bernie Sanders,-0.7529
+2273.wav,0,Alec Guinness,-0.4937
+2274.wav,1,Mark Zuckerberg,0.9587
+2275.wav,1,Ayn Rand,0.9288
+2276.wav,0,Bernie Sanders,-1.0452
+2277.wav,0,2Pac,-0.1961
+2278.wav,0,Alec Guinness,-1.1378
+2279.wav,1,Mark Zuckerberg,0.8616
+2280.wav,1,Mitch Hedberg,1.2815
+2281.wav,1,Alec Guinness,0.9857
+2282.wav,0,Malcolm X,0.3224
+2283.wav,0,Bill Clinton,-0.9887
+2284.wav,0,Dwight Eisenhower,-0.8916
+2285.wav,0,JFK,-0.4988
+2286.wav,0,Martin Luther King,-0.6213
+2287.wav,0,Christopher Hitchens,-0.8848
+2288.wav,0,Donald Trump,-1.4764
+2289.wav,0,Barack Obama,-1.3518
+2290.wav,1,Barack Obama,0.8065
+2291.wav,0,Norm MacDonald,-0.492
+2292.wav,0,Christopher Hitchens,-0.3482
+2293.wav,0,2Pac,-0.4035
+2294.wav,0,Donald Trump,-0.7322
+2295.wav,1,FDR,0.3523
+2296.wav,0,Donald Trump,-1.6206
+2297.wav,1,Ayn Rand,1.1443
+2298.wav,0,Barack Obama,-0.993
+2299.wav,0,Boris Johnson,-1.1943
+2300.wav,0,Barack Obama,-0.9585
+2301.wav,1,Alec Guinness,0.8352
+2302.wav,0,Barack Obama,-1.3193
+2303.wav,0,Nick Offerman,-1.0652
+2304.wav,0,Donald Trump,-1.2093
+2305.wav,0,Christopher Hitchens,-1.0552
+2306.wav,1,Milton Friedman,0.6448
+2307.wav,1,Nelson Mandela,1.0948
+2308.wav,0,Ayn Rand,-0.4953
+2309.wav,0,Barack Obama,-0.9528
+2310.wav,0,Christopher Hitchens,-1.2203
+2311.wav,0,Nick Offerman,-1.0332
+2312.wav,1,Christopher Hitchens,0.8374
+2313.wav,0,Boris Johnson,-0.4381
+2314.wav,0,Bernie Sanders,-0.0875
+2315.wav,0,Alec Guinness,-0.3064
+2316.wav,0,Donald Trump,-0.5554
+2317.wav,0,Barack Obama,-1.4339
+2318.wav,0,Ayn Rand,-0.4602
+2319.wav,0,Ayn Rand,-0.6303
+2320.wav,1,Alec Guinness,0.6774
+2321.wav,0,Louis Farrakhan,-0.8641
+2322.wav,0,Christopher Hitchens,0.2277
+2323.wav,0,Louis Farrakhan,-0.7984
+2324.wav,1,Barack Obama,0.6427
+2325.wav,1,Ronald Reagan,1.291
+2326.wav,0,Barack Obama,-0.6776
+2327.wav,1,Donald Trump,0.5782
+2328.wav,0,Barack Obama,-1.1967
+2329.wav,1,Milton Friedman,0.5377
+2330.wav,1,Adam Driver,0.3753
+2331.wav,0,Alec Guinness,-0.858
+2332.wav,0,Barack Obama,-1.0382
+2333.wav,1,Ronald Reagan,0.6119
+2334.wav,1,Alec Guinness,0.6795
+2335.wav,0,Martin Luther King,-0.6409
+2336.wav,0,Boris Johnson,-0.1862
+2337.wav,0,Alec Guinness,-0.5934
+2338.wav,1,Queen Elizabeth II,0.4623
+2339.wav,0,Nick Offerman,-1.3816
+2340.wav,0,Donald Trump,-0.655
+2341.wav,0,Barack Obama,0.2688
+2342.wav,1,JFK,1.0313
+2343.wav,0,Norm MacDonald,-0.8912
+2344.wav,0,Donald Trump,-1.5148
+2345.wav,0,Winston Churchill,-0.4642
+2346.wav,0,Alec Guinness,-0.4608
+2347.wav,1,Boris Johnson,0.9581
+2348.wav,0,Barack Obama,-0.8939
+2349.wav,0,Nick Offerman,-1.5555
+2350.wav,0,Winston Churchill,-1.0868
+2351.wav,1,George W. Bush,0.4645
+2352.wav,0,Donald Trump,-1.0895
+2353.wav,1,Alexandria Ocasio-Cortez,0.6741
+2354.wav,0,Dwight Eisenhower,-0.0107
+2355.wav,0,Donald Trump,-1.0865
+2356.wav,1,Bill Clinton,-0.4234
+2357.wav,0,Bill Clinton,-1.4141
+2358.wav,1,Alec Guinness,1.0083
+2359.wav,1,Ayn Rand,0.5255
+2360.wav,0,Winston Churchill,-0.3184
+2361.wav,0,Nick Offerman,-1.2546
+2362.wav,0,Alec Guinness,-0.1632
+2363.wav,1,Donald Trump,0.8075
+2364.wav,0,Ayn Rand,-0.0273
+2365.wav,1,The Notorious B.I.G.,0.2788
+2366.wav,1,Bernie Sanders,0.9609
+2367.wav,0,Louis Farrakhan,-0.5143
+2368.wav,0,Alexandria Ocasio-Cortez,-0.8375
+2369.wav,1,Ayn Rand,0.8303
+2370.wav,1,Alec Guinness,1.1456
+2371.wav,1,Bernie Sanders,1.0723
+2372.wav,1,George W. Bush,0.7303
+2373.wav,0,Nelson Mandela,-0.978
+2374.wav,1,Arnold Schwarzenegger,1.2139
+2375.wav,1,Martin Luther King,1.0679
+2376.wav,0,Bernie Sanders,-1.0862
+2377.wav,0,Donald Trump,-1.2831
+2378.wav,0,Bill Clinton,-1.167
+2379.wav,1,Nelson Mandela,0.7942
+2380.wav,0,Kanye West,-1.4526
+2381.wav,0,FDR,-1.0451
+2382.wav,0,Ayn Rand,-0.7752
+2383.wav,1,Alec Guinness,1.0399
+2384.wav,0,Barack Obama,-0.1518
+2385.wav,1,Christopher Hitchens,1.167
+2386.wav,0,Donald Trump,-0.0273
+2387.wav,0,Alexandria Ocasio-Cortez,-1.1254
+2388.wav,0,John Cleese,-1.063
+2389.wav,0,Kamala Harris,-0.7527
+2390.wav,1,George W. Bush,0.6816
+2391.wav,1,Bill Clinton,0.2739
+2392.wav,1,Calvin Coolidge,0.9205
+2393.wav,0,Barack Obama,-1.255
+2394.wav,1,Milton Friedman,0.8635
+2395.wav,0,Barack Obama,-0.7446
+2396.wav,1,Alec Guinness,0.6472
+2397.wav,0,Arnold Schwarzenegger,-1.1709
+2398.wav,0,Bernie Sanders,-0.7803
+2399.wav,1,Alec Guinness,0.6669
+2400.wav,1,Alec Guinness,0.8409
+2401.wav,0,Barack Obama,-0.655
+2402.wav,0,Ayn Rand,-0.2731
+2403.wav,0,Alec Guinness,-0.457
+2404.wav,0,Ronald Reagan,-1.4659
+2405.wav,0,Barack Obama,-0.7396
+2406.wav,1,Alec Guinness,0.5183
+2407.wav,1,Ayn Rand,0.9584
+2408.wav,1,Winston Churchill,0.9626
+2409.wav,1,Barack Obama,0.3984
+2410.wav,1,Mark Zuckerberg,1.1445
+2411.wav,0,Bernie Sanders,0.1785
+2412.wav,1,Alec Guinness,0.6224
+2413.wav,0,Donald Trump,-1.4159
+2414.wav,1,Ronald Reagan,0.7936
+2415.wav,0,Jimmy Carter,-1.4254
+2416.wav,0,Alexandria Ocasio-Cortez,-1.6039
+2417.wav,0,Christopher Hitchens,-1.0034
+2418.wav,0,Donald Trump,-1.3602
+2419.wav,1,Ayn Rand,1.2172
+2420.wav,0,Bernie Sanders,-1.0526
+2421.wav,1,Ronald Reagan,0.5541
+2422.wav,1,Bernie Sanders,0.5705
+2423.wav,1,Bernie Sanders,0.5941
+2424.wav,1,Alec Guinness,0.6315
+2425.wav,0,Bernie Sanders,-0.8311
+2426.wav,0,Boris Johnson,-1.0555
+2427.wav,1,Milton Friedman,-0.2026
+2428.wav,0,Ronald Reagan,-1.0664
+2429.wav,1,Winston Churchill,1.237
+2430.wav,0,Christopher Hitchens,-0.5522
+2431.wav,0,Malcolm X,0.0632
+2432.wav,1,Alexandria Ocasio-Cortez,0.9639
+2433.wav,0,Robert Kardashian,-0.9396
+2434.wav,0,Alec Guinness,-0.2248
+2435.wav,1,Ronald Reagan,0.5653
+2436.wav,0,Winston Churchill,-0.3678
+2437.wav,1,Queen Elizabeth II,0.8434
+2438.wav,0,Martin Luther King,-0.6986
+2439.wav,0,Donald Trump,-0.5283
+2440.wav,0,Barack Obama,-1.1802
+2441.wav,1,Alec Guinness,0.9335
+2442.wav,0,Bernie Sanders,-1.2744
+2443.wav,1,Bernie Sanders,0.6598
+2444.wav,0,Ayn Rand,-0.1748
+2445.wav,1,JFK,0.8183
+2446.wav,0,Donald Trump,-1.6461
+2447.wav,0,Bernie Sanders,-0.2385
+2448.wav,1,Bernie Sanders,1.1209
+2449.wav,1,Ayn Rand,0.9242
+2450.wav,0,Barack Obama,-1.115
+2451.wav,1,Alec Guinness,0.691
+2452.wav,0,Bernie Sanders,-0.1888
+2453.wav,1,Christopher Hitchens,0.7423
+2454.wav,0,Alec Guinness,-0.8843
+2455.wav,0,Bill Clinton,-1.2135
+2456.wav,0,Donald Trump,-1.6207
+2457.wav,0,Winston Churchill,-0.5359
+2458.wav,0,Bernie Sanders,-1.0291
+2459.wav,1,FDR,0.775
+2460.wav,0,Barack Obama,0.2702
+2461.wav,1,Alec Guinness,1.2389
+2462.wav,1,Bernie Sanders,0.891
+2463.wav,1,Mark Zuckerberg,1.1397
+2464.wav,1,Ronald Reagan,0.9222
+2465.wav,0,FDR,-0.8697
+2466.wav,0,Donald Trump,-1.3251
+2467.wav,0,Christopher Hitchens,-0.3822
+2468.wav,0,Donald Trump,-1.4657
+2469.wav,1,Ayn Rand,0.6752
+2470.wav,0,Alexandria Ocasio-Cortez,-0.8942
+2471.wav,0,Louis Farrakhan,-0.1963
+2472.wav,1,Ronald Reagan,0.9394
+2473.wav,0,Donald Trump,-1.4628
+2474.wav,1,Ronald Reagan,0.6456
+2475.wav,0,Barack Obama,-1.3591
+2476.wav,0,Arnold Schwarzenegger,-0.5684
+2477.wav,1,Bernie Sanders,0.7154
+2478.wav,0,Bernie Sanders,-1.1373
+2479.wav,0,Barack Obama,-0.5287
+2480.wav,0,Barack Obama,-0.7689
+2481.wav,1,Louis Farrakhan,1.0589
+2482.wav,1,The Notorious B.I.G.,0.8868
+2483.wav,1,Ayn Rand,0.8461
+2484.wav,0,Winston Churchill,-0.378
+2485.wav,1,Bernie Sanders,0.9993
+2486.wav,0,Orson Welles,-0.1629
+2487.wav,0,Barack Obama,-1.4538
+2488.wav,0,Donald Trump,-1.816
+2489.wav,0,Winston Churchill,-0.4289
+2490.wav,1,Bill Burr,1.1102
+2491.wav,0,Gilbert Gottfried,-0.4467
+2492.wav,0,Malcolm X,-0.8314
+2493.wav,1,Ronald Reagan,1.0494
+2494.wav,1,Queen Elizabeth II,0.773
+2495.wav,0,Barack Obama,-0.2558
+2496.wav,0,Nick Offerman,-1.3154
+2497.wav,0,Donald Trump,-0.8161
+2498.wav,0,Donald Trump,-0.3991
+2499.wav,0,Richard Nixon,-1.4224
+2500.wav,1,Tucker Carlson,1.1283
+2501.wav,0,Donald Trump,-1.6271
+2502.wav,0,Malcolm X,0.0159
+2503.wav,1,Bernie Sanders,0.8709
+2504.wav,1,The Notorious B.I.G.,1.0768
+2505.wav,1,Ayn Rand,0.6815
+2506.wav,1,Bill Clinton,0.7073
+2507.wav,1,Ronald Reagan,0.8443
+2508.wav,1,Nelson Mandela,0.6223
+2509.wav,0,Donald Trump,-1.0439
+2510.wav,1,JFK,0.6006
+2511.wav,0,Barack Obama,-1.108
+2512.wav,1,Alan Watts,0.7879
+2513.wav,0,Bill Clinton,-1.6512
+2514.wav,0,Arnold Schwarzenegger,-0.3884
+2515.wav,0,Martin Luther King,-0.4491
+2516.wav,0,Arnold Schwarzenegger,-0.4721
+2517.wav,1,Ayn Rand,0.8762
+2518.wav,0,Barack Obama,-1.1341
+2519.wav,0,Alec Guinness,-0.4027
+2520.wav,0,Winston Churchill,0.0386
+2521.wav,1,Louis Farrakhan,0.7174
+2522.wav,0,Bill Clinton,0.1745
+2523.wav,0,FDR,-0.6087
+2524.wav,0,Ayn Rand,-0.4559
+2525.wav,1,Winston Churchill,0.6892
+2526.wav,0,Winston Churchill,-0.4654
+2527.wav,0,Bernie Sanders,-0.7286
+2528.wav,0,Alec Guinness,0.1745
+2529.wav,1,Alec Guinness,0.3888
+2530.wav,0,Donald Trump,-0.3476
+2531.wav,0,Barack Obama,-1.0701
+2532.wav,1,Bill Clinton,0.3842
+2533.wav,1,Alec Guinness,0.4622
+2534.wav,0,Alec Guinness,-0.6628
+2535.wav,1,Adam Driver,-0.3979
+2536.wav,1,Christopher Hitchens,1.1784
+2537.wav,1,The Notorious B.I.G.,0.7363
+2538.wav,0,Nick Offerman,-1.3431
+2539.wav,0,Alec Guinness,-0.3831
+2540.wav,0,Ayn Rand,-0.6372
+2541.wav,0,Richard Nixon,-1.4058
+2542.wav,1,Ayn Rand,0.6064
+2543.wav,0,Ayn Rand,-0.4136
+2544.wav,1,Winston Churchill,0.9433
+2545.wav,1,Queen Elizabeth II,0.7338
+2546.wav,1,Alec Guinness,0.911
+2547.wav,1,Bill Clinton,0.6115
+2548.wav,1,Ayn Rand,0.5798
+2549.wav,0,Ayn Rand,-0.387
+2550.wav,1,Bernie Sanders,0.8094
+2551.wav,0,Bill Clinton,-1.3496
+2552.wav,0,JFK,-0.8825
+2553.wav,0,Arnold Schwarzenegger,-0.5301
+2554.wav,1,Queen Elizabeth II,0.6412
+2555.wav,0,Milton Friedman,-1.787
+2556.wav,0,Arnold Schwarzenegger,-0.7451
+2557.wav,0,Barack Obama,0.4112
+2558.wav,1,Christopher Hitchens,1.0065
+2559.wav,1,Gilbert Gottfried,0.9924
+2560.wav,0,Richard Nixon,-1.4145
+2561.wav,1,Bernie Sanders,1.2238
+2562.wav,0,Dwight Eisenhower,-0.2525
+2563.wav,0,Ayn Rand,-0.0795
+2564.wav,1,Ronald Reagan,0.5572
+2565.wav,1,Louis C.K.,0.8453
+2566.wav,0,Mark Zuckerberg,-0.9308
+2567.wav,0,Bernie Sanders,-1.004
+2568.wav,0,Bernie Sanders,-1.0414
+2569.wav,0,Nelson Mandela,-0.7749
+2570.wav,0,Bill Clinton,-1.5191
+2571.wav,1,Nelson Mandela,0.6674
+2572.wav,0,Boris Johnson,-0.9187
+2573.wav,0,Christopher Hitchens,-0.8564
+2574.wav,1,George W. Bush,0.7556
+2575.wav,0,Ayn Rand,-0.2288
+2576.wav,1,Queen Elizabeth II,0.8184
+2577.wav,1,Nelson Mandela,0.2022
+2578.wav,0,Winston Churchill,-0.7122
+2579.wav,0,Barack Obama,-1.8207
+2580.wav,0,Bernie Sanders,-0.9784
+2581.wav,0,Barack Obama,-1.3578
+2582.wav,0,Ayn Rand,-0.6236
+2583.wav,0,Barack Obama,-1.5047
+2584.wav,1,JFK,0.7797
+2585.wav,1,George Carlin,0.6303
+2586.wav,1,Bill Clinton,0.1358
+2587.wav,0,JFK,-0.4646
+2588.wav,1,Bernie Sanders,0.8929
+2589.wav,1,The Notorious B.I.G.,0.2683
+2590.wav,0,Alec Guinness,-0.4323
+2591.wav,1,Ayn Rand,1.0352
+2592.wav,1,Ayn Rand,0.8448
+2593.wav,1,Gilbert Gottfried,0.9788
+2594.wav,0,Donald Trump,-1.694
+2595.wav,0,Martin Luther King,-1.0609
+2596.wav,0,Donald Trump,-0.1124
+2597.wav,0,Barack Obama,-1.0625
+2598.wav,1,Mark Zuckerberg,0.7532
+2599.wav,0,Ayn Rand,-0.4735
+2600.wav,0,Bernie Sanders,-1.0197
+2601.wav,0,Barack Obama,-1.3276
+2602.wav,1,Arnold Schwarzenegger,0.7494
+2603.wav,1,Louis Farrakhan,1.1365
+2604.wav,0,Barack Obama,-1.1364
+2605.wav,0,Barack Obama,-0.5962
+2606.wav,1,Ayn Rand,0.8219
+2607.wav,1,Ronald Reagan,0.9885
+2608.wav,0,Barack Obama,-0.6391
+2609.wav,0,Donald Trump,-1.3958
+2610.wav,0,Ayn Rand,-0.2611
+2611.wav,0,Donald Trump,-1.1882
+2612.wav,1,Bill Clinton,0.4385
+2613.wav,1,Ayn Rand,0.888
+2614.wav,1,Alec Guinness,1.355
+2615.wav,0,Richard Nixon,-0.4674
+2616.wav,0,Donald Trump,-1.0644
+2617.wav,1,Milton Friedman,0.9568
+2618.wav,1,Bernie Sanders,1.0079
+2619.wav,0,Bernie Sanders,-0.9144
+2620.wav,1,Louis Farrakhan,0.8467
+2621.wav,1,Alec Guinness,0.9497
+2622.wav,0,Barack Obama,-1.3876
+2623.wav,1,Nelson Mandela,0.8056
+2624.wav,0,Kamala Harris,-0.8351
+2625.wav,0,Barack Obama,-0.5919
+2626.wav,0,Ayn Rand,-0.5365
+2627.wav,1,Barack Obama,0.3126
+2628.wav,0,Barack Obama,-1.1496
+2629.wav,0,Ayn Rand,-0.4791
+2630.wav,0,Christopher Hitchens,-0.4366
+2631.wav,1,Alec Guinness,1.1493
+2632.wav,0,Donald Trump,-1.4285
+2633.wav,1,JFK,0.4401
+2634.wav,0,Alec Guinness,-0.3505
+2635.wav,0,Barack Obama,-1.2211
+2636.wav,1,Christopher Hitchens,0.9494
+2637.wav,1,Adam Driver,0.1539
+2638.wav,0,Louis Farrakhan,-0.358
+2639.wav,1,Ayn Rand,0.8288
+2640.wav,1,Alec Guinness,0.5138
+2641.wav,1,Boris Johnson,0.8994
+2642.wav,0,Bernie Sanders,-0.5729
+2643.wav,0,Boris Johnson,-1.074
+2644.wav,1,Bernie Sanders,1.1417
+2645.wav,1,Bernie Sanders,0.9472
+2646.wav,0,Barack Obama,-0.7599
+2647.wav,0,Barack Obama,-0.1503
+2648.wav,0,Bill Burr,-0.9797
+2649.wav,1,Ayn Rand,0.8802
+2650.wav,0,Bill Clinton,-1.7952
+2651.wav,0,Barack Obama,-0.793
+2652.wav,0,Alec Guinness,-0.6078
+2653.wav,0,Donald Trump,-1.3466
+2654.wav,0,Bill Clinton,-0.7121
+2655.wav,0,Alec Guinness,-0.8844
+2656.wav,0,Alec Guinness,-0.6501
+2657.wav,0,Martin Luther King,-0.6562
+2658.wav,0,Ayn Rand,-0.2291
+2659.wav,0,FDR,-0.9604
+2660.wav,0,Barack Obama,-1.3787
+2661.wav,0,Arnold Schwarzenegger,-0.4153
+2662.wav,0,Donald Trump,-0.018
+2663.wav,0,Donald Trump,-1.0407
+2664.wav,0,Alec Guinness,0.0025
+2665.wav,1,Bernie Sanders,0.7188
+2666.wav,0,Alec Guinness,-0.3999
+2667.wav,0,Bill Clinton,-1.1336
+2668.wav,1,Bill Clinton,0.2363
+2669.wav,1,Ayn Rand,0.8618
+2670.wav,0,Ayn Rand,-0.5487
+2671.wav,0,Barack Obama,-0.5737
+2672.wav,0,Bernie Sanders,-1.0684
+2673.wav,0,Barack Obama,-0.4292
+2674.wav,0,Christopher Hitchens,-0.8361
+2675.wav,0,Barack Obama,-0.8503
+2676.wav,1,Bill Clinton,0.1665
+2677.wav,1,Queen Elizabeth II,0.59
+2678.wav,0,Donald Trump,-1.0992
+2679.wav,0,Richard Nixon,-1.1803
+2680.wav,0,Alec Guinness,-0.6915
+2681.wav,0,Barack Obama,-0.9429
+2682.wav,0,Robert Kardashian,-0.954
+2683.wav,1,Ayn Rand,0.8062
+2684.wav,0,Richard Nixon,-0.8923
+2685.wav,0,Malcolm X,-0.7401
+2686.wav,1,Ronald Reagan,0.9512
+2687.wav,1,FDR,0.7705
+2688.wav,1,Alec Guinness,0.5407
+2689.wav,0,Alec Guinness,-0.7952
+2690.wav,0,Donald Trump,-1.6263
+2691.wav,0,Alec Guinness,-0.5087
+2692.wav,1,Bernie Sanders,1.1366
+2693.wav,1,Alec Guinness,0.6868
+2694.wav,0,Alec Guinness,-0.6456
+2695.wav,0,Barack Obama,-0.9067
+2696.wav,0,Winston Churchill,-0.744
+2697.wav,0,Winston Churchill,-0.8097
+2698.wav,1,Alec Guinness,1.1195
+2699.wav,1,Winston Churchill,0.5577
+2700.wav,1,Boris Johnson,0.7222
+2701.wav,1,Alec Guinness,1.2659
+2702.wav,1,The Notorious B.I.G.,0.7835
+2703.wav,1,JFK,0.9572
+2704.wav,0,Christopher Hitchens,-1.3033
+2705.wav,0,Barack Obama,-0.1545
+2706.wav,0,Ayn Rand,-0.652
+2707.wav,0,Ronald Reagan,-0.8305
+2708.wav,1,Mark Zuckerberg,0.9017
+2709.wav,1,Bill Clinton,0.2363
+2710.wav,0,Bill Clinton,-1.4667
+2711.wav,0,Barack Obama,0.1923
+2712.wav,0,Bill Clinton,-1.6287
+2713.wav,0,Martin Luther King,-0.9863
+2714.wav,0,Barack Obama,-1.4743
+2715.wav,0,Bernie Sanders,-0.9216
+2716.wav,1,2Pac,1.0184
+2717.wav,1,Ronald Reagan,0.7316
+2718.wav,1,Ayn Rand,0.8474
+2719.wav,1,Ayn Rand,0.7626
+2720.wav,0,Boris Johnson,-0.5348
+2721.wav,0,Ayn Rand,-0.4001
+2722.wav,0,Bill Clinton,-1.3239
+2723.wav,0,Barack Obama,-0.7691
+2724.wav,0,JFK,-0.3697
+2725.wav,1,Richard Nixon,0.6628
+2726.wav,0,2Pac,0.5286
+2727.wav,0,Bill Clinton,-1.3309
+2728.wav,0,Alec Guinness,-1.0218
+2729.wav,0,Kanye West,-1.0635
+2730.wav,0,Milton Friedman,-1.4391
+2731.wav,0,Barack Obama,-0.7754
+2732.wav,1,George W. Bush,0.3736
+2733.wav,1,Orson Welles,0.9208
+2734.wav,0,Bill Clinton,-2.0964
+2735.wav,0,Ayn Rand,-0.1893
+2736.wav,0,Ronald Reagan,-0.7248
+2737.wav,1,Bernie Sanders,0.8948
+2738.wav,1,Martin Luther King,0.9078
+2739.wav,0,Donald Trump,-0.9121
+2740.wav,1,Bernie Sanders,0.7608
+2741.wav,0,Winston Churchill,-0.302
+2742.wav,0,JFK,-0.4374
+2743.wav,0,Ayn Rand,-0.3198
+2744.wav,1,Ayn Rand,0.7819
+2745.wav,1,Bill Clinton,0.3004
+2746.wav,0,Donald Trump,-0.2995
+2747.wav,0,Robert Kardashian,-0.7316
+2748.wav,1,Ronald Reagan,0.0873
+2749.wav,0,Barack Obama,-1.3698
+2750.wav,0,Barack Obama,-0.2817
+2751.wav,1,Alec Guinness,1.2713
+2752.wav,0,Ronald Reagan,-1.3295
+2753.wav,0,Christopher Hitchens,-0.436
+2754.wav,1,Milton Friedman,0.5251
+2755.wav,0,Donald Trump,-1.0589
+2756.wav,0,Bill Clinton,-1.7598
+2757.wav,0,Bill Clinton,-1.6544
+2758.wav,0,Bernie Sanders,-0.7146
+2759.wav,1,Christopher Hitchens,0.627
+2760.wav,0,Bernie Sanders,-1.1014
+2761.wav,1,Ronald Reagan,0.3261
+2762.wav,0,Barack Obama,-0.8901
+2763.wav,0,Malcolm X,-0.0319
+2764.wav,0,Christopher Hitchens,-0.9897
+2765.wav,1,Alan Watts,0.3681
+2766.wav,0,Donald Trump,-1.281
+2767.wav,1,Gilbert Gottfried,0.7746
+2768.wav,0,Barack Obama,-1.3928
+2769.wav,0,Donald Trump,-0.7108
+2770.wav,0,Alec Guinness,-0.7574
+2771.wav,0,Calvin Coolidge,0.5077
+2772.wav,0,Donald Trump,-1.7128
+2773.wav,0,Bernie Sanders,-1.2907
+2774.wav,1,Adam Driver,-0.221
+2775.wav,0,Ayn Rand,-0.2654
+2776.wav,0,Alec Guinness,-1.0024
+2777.wav,1,Barack Obama,0.4138
+2778.wav,1,Ayn Rand,0.4497
+2779.wav,0,Alec Guinness,-0.6554
+2780.wav,0,Barack Obama,-1.0741
+2781.wav,0,Barack Obama,-0.7508
+2782.wav,0,Donald Trump,0.1016
+2783.wav,0,Barack Obama,-1.164
+2784.wav,1,Bernie Sanders,1.0306
+2785.wav,0,Barack Obama,-0.9915
+2786.wav,0,Bill Clinton,-0.7453
+2787.wav,1,Ronald Reagan,1.1062
+2788.wav,0,Alec Guinness,-0.1816
+2789.wav,0,Barack Obama,-1.2649
+2790.wav,0,Donald Trump,-0.2306
+2791.wav,0,Martin Luther King,-1.3648
+2792.wav,1,Ayn Rand,1.0908
+2793.wav,1,FDR,0.561
+2794.wav,0,Donald Trump,-0.712
+2795.wav,1,Alec Guinness,1.0894
+2796.wav,1,Winston Churchill,0.4141
+2797.wav,0,Barack Obama,-0.1411
+2798.wav,0,Bernie Sanders,-0.8112
+2799.wav,1,Bill Clinton,0.1306
+2800.wav,1,2Pac,0.5281
+2801.wav,1,Alec Guinness,0.6058
+2802.wav,0,Donald Trump,-1.4378
+2803.wav,0,Alec Guinness,-0.4236
+2804.wav,0,Barack Obama,-0.3846
+2805.wav,0,Barack Obama,-0.1618
+2806.wav,0,Donald Trump,-0.4033
+2807.wav,1,Norm MacDonald,0.8685
+2808.wav,0,Donald Trump,-0.0256
+2809.wav,1,Ayn Rand,0.357
+2810.wav,1,Alec Guinness,0.8377
+2811.wav,0,Christopher Hitchens,-1.0162
+2812.wav,0,Christopher Hitchens,1.0272
+2813.wav,1,George W. Bush,0.9476
+2814.wav,1,Nelson Mandela,0.9836
+2815.wav,0,George Carlin,0.14
+2816.wav,1,Bernie Sanders,1.0176
+2817.wav,1,Mark Zuckerberg,1.0026
+2818.wav,1,Jerry Seinfeld,0.5069
+2819.wav,1,Bill Clinton,0.7063
+2820.wav,1,Gilbert Gottfried,0.8643
+2821.wav,0,Donald Trump,-0.7101
+2822.wav,0,Barack Obama,-1.6815
+2823.wav,0,Donald Trump,-1.2024
+2824.wav,0,Barack Obama,-1.577
+2825.wav,0,Alexandria Ocasio-Cortez,-0.8868
+2826.wav,0,Ronald Reagan,-1.0016
+2827.wav,0,Christopher Hitchens,-0.5718
+2828.wav,0,Orson Welles,-0.4541
+2829.wav,0,Barack Obama,-1.337
+2830.wav,0,Alec Guinness,-0.4466
+2831.wav,0,Donald Trump,-0.6831
+2832.wav,1,Bernie Sanders,0.9533
+2833.wav,1,Queen Elizabeth II,1.1472
+2834.wav,1,Alec Guinness,0.7832
+2835.wav,1,Bernie Sanders,0.682
+2836.wav,1,Malcolm X,1.0436
+2837.wav,0,Milton Friedman,-1.2284
+2838.wav,1,JFK,0.9567
+2839.wav,0,Donald Trump,-1.4783
+2840.wav,0,Barack Obama,-0.2202
+2841.wav,0,Ronald Reagan,-1.1787
+2842.wav,1,Ronald Reagan,0.3147
+2843.wav,0,Ronald Reagan,-1.5021
+2844.wav,1,Donald Trump,-0.66
+2845.wav,0,Bernie Sanders,-0.8706
+2846.wav,1,The Notorious B.I.G.,0.8711
+2847.wav,1,Robert Kardashian,0.4611
+2848.wav,0,Alec Guinness,-0.1153
+2849.wav,1,Bill Burr,0.9977
+2850.wav,1,Bernie Sanders,0.8213
+2851.wav,0,Alec Guinness,-0.3791
+2852.wav,0,Barack Obama,-1.4197
+2853.wav,0,Donald Trump,-1.3237
+2854.wav,1,Bernie Sanders,0.9957
+2855.wav,1,The Notorious B.I.G.,0.6489
+2856.wav,0,Donald Trump,-0.9614
+2857.wav,0,Ayn Rand,-0.5281
+2858.wav,0,Bill Clinton,0.1916
+2859.wav,1,John Cleese,0.8766
+2860.wav,0,Boris Johnson,-0.714
+2861.wav,1,Nelson Mandela,0.6016
+2862.wav,0,Donald Trump,-1.7177
+2863.wav,0,Milton Friedman,-0.6942
+2864.wav,1,Alec Guinness,0.4521
+2865.wav,1,Norm MacDonald,0.5277
+2866.wav,0,Bill Clinton,-1.3316
+2867.wav,1,Christopher Hitchens,0.8164
+2868.wav,1,Alec Guinness,0.5791
+2869.wav,0,Bernie Sanders,-1.0902
+2870.wav,1,Bill Clinton,0.3479
+2871.wav,0,Donald Trump,-1.0788
+2872.wav,0,Barack Obama,-1.1452
+2873.wav,0,Donald Trump,-1.0034
+2874.wav,0,Donald Trump,-0.694
+2875.wav,0,Arnold Schwarzenegger,-0.0884
+2876.wav,1,Christopher Hitchens,0.9647
+2877.wav,0,Milton Friedman,-0.9604
+2878.wav,0,Bernie Sanders,-1.4386
+2879.wav,0,Martin Luther King,-0.8667
+2880.wav,1,George Carlin,0.9793
+2881.wav,0,Ayn Rand,-1.0877
+2882.wav,1,Louis C.K.,0.9436
+2883.wav,0,Alexandria Ocasio-Cortez,-0.7346
+2884.wav,1,Ronald Reagan,0.6838
+2885.wav,0,Gilbert Gottfried,-0.494
+2886.wav,1,Alec Guinness,0.5747
+2887.wav,0,Adam Driver,-1.1979
+2888.wav,0,Donald Trump,-0.7317
+2889.wav,1,FDR,0.7594
+2890.wav,0,Bernie Sanders,-0.8538
+2891.wav,0,Nelson Mandela,-0.5155
+2892.wav,0,Ayn Rand,-0.6971
+2893.wav,1,Alec Guinness,0.6671
+2894.wav,0,Robert Kardashian,-0.8749
+2895.wav,0,Barack Obama,-1.2999
+2896.wav,0,Bernie Sanders,-0.8681
+2897.wav,0,Bill Clinton,-1.5444
+2898.wav,0,FDR,-0.501
+2899.wav,0,Bill Clinton,-1.7233
+2900.wav,1,Ronald Reagan,0.5822
+2901.wav,0,Malcolm X,0.0647
+2902.wav,0,Donald Trump,-1.1448
+2903.wav,1,Martin Luther King,0.6028
+2904.wav,1,John Cleese,1.1839
+2905.wav,0,Donald Trump,-0.286
+2906.wav,0,Jimmy Carter,-1.4669
+2907.wav,0,Ronald Reagan,-1.2185
+2908.wav,1,Milton Friedman,0.7057
+2909.wav,0,Christopher Hitchens,-0.8573
+2910.wav,1,Bill Clinton,0.3065
+2911.wav,0,Alec Guinness,-0.7157
+2912.wav,0,Nelson Mandela,-0.8227
+2913.wav,0,Calvin Coolidge,0.5742
+2914.wav,0,Bill Clinton,-1.9271
+2915.wav,1,JFK,0.8767
+2916.wav,0,Barack Obama,-1.2061
+2917.wav,0,Donald Trump,-1.1984
+2918.wav,0,Barack Obama,-0.9978
+2919.wav,0,Bernie Sanders,-1.3583
+2920.wav,1,Bernie Sanders,0.9128
+2921.wav,0,Christopher Hitchens,-0.7265
+2922.wav,0,Mr. Rogers,-1.1697
+2923.wav,1,The Notorious B.I.G.,0.6326
+2924.wav,1,Ayn Rand,0.7758
+2925.wav,0,Barack Obama,-0.0366
+2926.wav,0,Donald Trump,-1.0617
+2927.wav,0,Mark Zuckerberg,-1.1824
+2928.wav,1,Alec Guinness,0.9248
+2929.wav,0,Ayn Rand,-0.4251
+2930.wav,0,JFK,-0.4409
+2931.wav,0,Donald Trump,-1.3465
+2932.wav,1,Milton Friedman,0.1838
+2933.wav,0,Bernie Sanders,-1.2225
+2934.wav,0,Donald Trump,-1.2391
+2935.wav,0,Ayn Rand,-0.5721
+2936.wav,1,Alec Guinness,0.8934
+2937.wav,0,Barack Obama,-1.1835
+2938.wav,1,Alec Guinness,0.7696
+2939.wav,0,Martin Luther King,-0.649
+2940.wav,0,Donald Trump,-0.9902
+2941.wav,0,Bernie Sanders,-0.9362
+2942.wav,1,Arnold Schwarzenegger,1.2322
+2943.wav,0,Lyndon Johnson,-0.9375
+2944.wav,1,Winston Churchill,0.8286
+2945.wav,1,Adam Driver,-0.138
+2946.wav,1,Robert Kardashian,-0.6083
+2947.wav,0,Nelson Mandela,-0.5421
+2948.wav,0,JFK,-0.3767
+2949.wav,0,Robert Kardashian,-0.9412
+2950.wav,1,Nelson Mandela,0.4498
+2951.wav,0,Alec Guinness,0.0159
+2952.wav,0,Alec Guinness,-0.3179
+2953.wav,1,Frank Sinatra,0.8453
+2954.wav,0,Bill Clinton,-1.4203
+2955.wav,1,Ronald Reagan,0.5798
+2956.wav,0,Bernie Sanders,-1.3517
+2957.wav,0,Winston Churchill,-0.5
+2958.wav,0,Bill Clinton,-1.1665
+2959.wav,1,Ronald Reagan,1.0427
+2960.wav,0,Winston Churchill,-0.2268
+2961.wav,1,Bernie Sanders,0.7229
+2962.wav,0,Donald Trump,-0.9785
+2963.wav,0,Donald Trump,-1.3496
+2964.wav,0,Alexandria Ocasio-Cortez,-1.1597
+2965.wav,0,Donald Trump,-0.9593
+2966.wav,1,Alec Guinness,0.7663
+2967.wav,1,The Notorious B.I.G.,-0.0577
+2968.wav,0,Bernie Sanders,-1.4127
+2969.wav,0,Barack Obama,-0.3597
+2970.wav,0,Donald Trump,-1.0377
+2971.wav,1,Alexandria Ocasio-Cortez,0.9843
+2972.wav,0,Winston Churchill,-1.0099
+2973.wav,0,Jeff Goldblum,-0.9211
+2974.wav,0,Bill Clinton,-1.3788
+2975.wav,0,Donald Trump,-0.6207
+2976.wav,1,Bernie Sanders,1.2325
+2977.wav,1,Norm MacDonald,0.4696
+2978.wav,0,Alec Guinness,-0.3232
+2979.wav,1,Queen Elizabeth II,0.4669
+2980.wav,1,Alec Guinness,0.7374
+2981.wav,1,Mark Zuckerberg,1.2208
+2982.wav,1,The Notorious B.I.G.,0.8662
+2983.wav,0,Ayn Rand,-0.3502
+2984.wav,1,George W. Bush,0.7396
+2985.wav,0,Bernie Sanders,-0.9118
+2986.wav,0,Donald Trump,-0.9937
+2987.wav,0,Barack Obama,-0.9339
+2988.wav,0,Winston Churchill,-0.5889
+2989.wav,0,George Carlin,-0.6848
+2990.wav,0,Richard Nixon,-1.326
+2991.wav,1,Dwight Eisenhower,0.7806
+2992.wav,1,Ronald Reagan,0.5407
+2993.wav,0,Donald Trump,-0.9236
+2994.wav,0,Christopher Hitchens,-0.2328
+2995.wav,1,Ayn Rand,1.1014
+2996.wav,0,Ronald Reagan,-1.2602
+2997.wav,1,Boris Johnson,1.2078
+2998.wav,1,Jerry Seinfeld,1.5811
+2999.wav,0,Barack Obama,-1.2099
+3000.wav,0,Bill Clinton,-1.025
+3001.wav,0,Donald Trump,-2.0117
+3002.wav,0,Alec Guinness,0.0887
+3003.wav,0,Donald Trump,-0.7985
+3004.wav,0,Ayn Rand,-0.414
+3005.wav,0,Queen Elizabeth II,-1.1327
+3006.wav,1,Ayn Rand,0.7117
+3007.wav,1,Winston Churchill,1.3005
+3008.wav,0,Alexandria Ocasio-Cortez,-1.1686
+3009.wav,0,Arnold Schwarzenegger,-0.6454
+3010.wav,0,JFK,-0.3199
+3011.wav,1,Bernie Sanders,0.8781
+3012.wav,0,Barack Obama,-0.8049
+3013.wav,1,Milton Friedman,0.7165
+3014.wav,0,Christopher Hitchens,-1.1671
+3015.wav,0,Barack Obama,-0.1881
+3016.wav,0,FDR,-0.7544
+3017.wav,1,Bernie Sanders,1.1085
+3018.wav,0,Alec Guinness,-0.8916
+3019.wav,0,Barack Obama,-1.2801
+3020.wav,1,Alec Guinness,0.7913
+3021.wav,1,Barack Obama,0.7254
+3022.wav,1,Bill Clinton,0.5343
+3023.wav,1,Bernie Sanders,0.9316
+3024.wav,0,Donald Trump,-0.8179
+3025.wav,1,Alec Guinness,0.3107
+3026.wav,0,Donald Trump,-1.2061
+3027.wav,0,Donald Trump,-1.2848
+3028.wav,0,Mark Zuckerberg,-0.7613
+3029.wav,0,Bernie Sanders,-0.7334
+3030.wav,0,Donald Trump,-0.2965
+3031.wav,0,Donald Trump,-0.1635
+3032.wav,0,Alec Guinness,-0.2327
+3033.wav,1,Bill Clinton,0.5155
+3034.wav,1,Bernie Sanders,0.7701
+3035.wav,0,Jeff Goldblum,-0.768
+3036.wav,1,Tucker Carlson,0.7596
+3037.wav,0,Donald Trump,-0.89
+3038.wav,0,Ayn Rand,-0.3282
+3039.wav,0,Bernie Sanders,-1.1317
+3040.wav,0,Bernie Sanders,-1.0023
+3041.wav,0,Nick Offerman,-1.3011
+3042.wav,0,Dwight Eisenhower,-0.361
+3043.wav,1,Bernie Sanders,0.4857
+3044.wav,0,Ayn Rand,-0.5754
+3045.wav,0,Bernie Sanders,-0.9673
+3046.wav,0,JFK,-0.5108
+3047.wav,1,Christopher Hitchens,0.6015
+3048.wav,0,Louis Farrakhan,-0.2576
+3049.wav,0,Mark Zuckerberg,-1.0271
+3050.wav,0,JFK,-0.419
+3051.wav,0,Donald Trump,-1.1426
+3052.wav,1,Ronald Reagan,0.6201
+3053.wav,0,Harry Truman,-0.7077
+3054.wav,0,Lyndon Johnson,-0.9799
+3055.wav,0,2Pac,-0.1509
+3056.wav,1,Christopher Hitchens,0.5338
+3057.wav,0,Bernie Sanders,-1.1778
+3058.wav,1,Arnold Schwarzenegger,0.8187
+3059.wav,0,Robert Kardashian,0.4545
+3060.wav,1,Martin Luther King,0.504
+3061.wav,0,Barack Obama,-0.8763
+3062.wav,0,Alec Guinness,-0.9904
+3063.wav,1,Louis Farrakhan,0.7739
+3064.wav,0,JFK,-0.6504
+3065.wav,0,Donald Trump,-1.3758
+3066.wav,0,Ronald Reagan,-1.0947
+3067.wav,0,Bill Clinton,-0.2265
+3068.wav,0,Martin Luther King,-0.4053
+3069.wav,0,Donald Trump,-0.575
+3070.wav,0,Donald Trump,-0.5958
+3071.wav,0,Barack Obama,-0.0273
+3072.wav,1,Mark Zuckerberg,0.7824
+3073.wav,0,Barack Obama,-0.286
+3074.wav,1,Bill Clinton,0.4835
+3075.wav,0,Alec Guinness,-0.2607
+3076.wav,0,Bernie Sanders,-1.2324
+3077.wav,0,Bernie Sanders,-0.7617
+3078.wav,0,Donald Trump,-1.3124
+3079.wav,1,Ronald Reagan,0.8316
+3080.wav,0,Ronald Reagan,-1.1876
+3081.wav,0,Mark Zuckerberg,-1.1956
+3082.wav,1,Alec Guinness,0.8755
+3083.wav,0,Barack Obama,-1.2552
+3084.wav,1,Robert Kardashian,0.2265
+3085.wav,1,Bernie Sanders,0.6209
+3086.wav,1,Bernie Sanders,1.0941
+3087.wav,0,Ayn Rand,-0.2214
+3088.wav,0,2Pac,-0.0683
+3089.wav,1,Ronald Reagan,0.4789
+3090.wav,0,Bernie Sanders,-0.7047
+3091.wav,1,Milton Friedman,0.8672
+3092.wav,1,Alan Watts,0.2485
+3093.wav,0,Alec Guinness,0.1189
+3094.wav,0,Ronald Reagan,-1.0686
+3095.wav,0,Christopher Hitchens,-1.0896
+3096.wav,0,Ayn Rand,-0.6456
+3097.wav,1,Gilbert Gottfried,1.0317
+3098.wav,0,Martin Luther King,-0.1893
+3099.wav,0,FDR,-0.3312
+3100.wav,1,Alec Guinness,1.2283
+3101.wav,0,Barack Obama,-0.4963
+3102.wav,0,Barack Obama,-0.6511
+3103.wav,0,Bill Clinton,-1.3511
+3104.wav,0,Alec Guinness,-0.5189
+3105.wav,0,Martin Luther King,-0.9915
+3106.wav,0,Donald Trump,-1.6372
+3107.wav,0,Donald Trump,-1.5981
+3108.wav,1,Nelson Mandela,0.899
+3109.wav,1,Barack Obama,0.4062
+3110.wav,0,Barack Obama,-0.6249
+3111.wav,0,Martin Luther King,-1.124
+3112.wav,1,Bill Clinton,-0.0049
+3113.wav,0,Barack Obama,-1.0785
+3114.wav,0,Barack Obama,-0.1676
+3115.wav,0,Donald Trump,-1.1348
+3116.wav,1,Ayn Rand,0.7754
+3117.wav,0,Donald Trump,-1.3603
+3118.wav,1,Ronald Reagan,0.5605
+3119.wav,0,Richard Nixon,-0.7862
+3120.wav,0,Boris Johnson,-1.3324
+3121.wav,0,Alec Guinness,-0.6128
+3122.wav,0,Donald Trump,-0.1573
+3123.wav,0,Winston Churchill,0.6147
+3124.wav,0,Donald Trump,-0.6782
+3125.wav,1,Bill Clinton,0.2852
+3126.wav,0,Ronald Reagan,-1.1248
+3127.wav,1,Alexandria Ocasio-Cortez,0.9697
+3128.wav,0,JFK,-0.5446
+3129.wav,1,Nelson Mandela,0.8535
+3130.wav,0,Milton Friedman,-0.7258
+3131.wav,0,Winston Churchill,-0.3942
+3132.wav,0,Alec Guinness,-1.0691
+3133.wav,0,Bill Clinton,-0.8744
+3134.wav,0,Donald Trump,-1.9823
+3135.wav,0,Bernie Sanders,-0.3501
+3136.wav,1,Nelson Mandela,0.5358
+3137.wav,0,Donald Trump,-0.8589
+3138.wav,1,Mark Zuckerberg,0.7935
+3139.wav,0,Donald Trump,-1.6449
+3140.wav,1,Gilbert Gottfried,0.7433
+3141.wav,0,Dwight Eisenhower,-0.203
+3142.wav,0,Alec Guinness,-0.5773
+3143.wav,0,Winston Churchill,-0.9603
+3144.wav,0,Bill Clinton,-1.3218
+3145.wav,0,Ayn Rand,-0.1827
+3146.wav,0,Alan Watts,-0.3129
+3147.wav,0,Kanye West,-0.2928
+3148.wav,0,Martin Luther King,-1.4273
+3149.wav,0,George Carlin,-0.6873
+3150.wav,0,Barack Obama,-0.9855
+3151.wav,1,Nelson Mandela,0.4651
+3152.wav,0,Donald Trump,-1.3481
+3153.wav,1,Barack Obama,0.2644
+3154.wav,0,Ayn Rand,-0.1445
+3155.wav,0,Kanye West,0.3178
+3156.wav,0,Ayn Rand,-0.513
+3157.wav,0,Louis Farrakhan,-0.6972
+3158.wav,0,Arnold Schwarzenegger,-0.6741
+3159.wav,1,Malcolm X,1.0315
+3160.wav,1,Ayn Rand,0.7106
+3161.wav,1,Bill Clinton,0.29
+3162.wav,1,Ronald Reagan,1.0692
+3163.wav,1,Christopher Hitchens,1.0594
+3164.wav,0,Donald Trump,-0.9704
+3165.wav,0,Alec Guinness,-1.2688
+3166.wav,0,Barack Obama,0.9812
+3167.wav,0,Alec Guinness,-0.5127
+3168.wav,1,Milton Friedman,0.5404
+3169.wav,1,Alec Guinness,0.6707
+3170.wav,0,Barack Obama,0.243
+3171.wav,0,Dwight Eisenhower,-0.0658
+3172.wav,1,Alan Watts,0.0637
+3173.wav,1,The Notorious B.I.G.,1.0249
+3174.wav,0,JFK,-0.7205
+3175.wav,0,Richard Nixon,-0.558
+3176.wav,1,Bernie Sanders,0.8897
+3177.wav,0,Alexandria Ocasio-Cortez,-0.9888
+3178.wav,0,Donald Trump,0.0153
+3179.wav,0,Donald Trump,-1.3394
+3180.wav,1,Dwight Eisenhower,1.1849
+3181.wav,0,Alexandria Ocasio-Cortez,-0.9646
+3182.wav,0,Alec Guinness,-0.4596
+3183.wav,0,Bill Clinton,-1.072
+3184.wav,0,Christopher Hitchens,-1.0484
+3185.wav,0,Barack Obama,-1.4379
+3186.wav,1,Bernie Sanders,0.9874
+3187.wav,0,Christopher Hitchens,-0.809
+3188.wav,1,Mark Zuckerberg,0.4875
+3189.wav,0,Donald Trump,-1.0844
+3190.wav,0,Bernie Sanders,-1.1748
+3191.wav,1,Orson Welles,1.0437
+3192.wav,0,Alec Guinness,-0.6163
+3193.wav,1,Martin Luther King,0.2199
+3194.wav,0,Martin Luther King,-1.5058
+3195.wav,0,Alec Guinness,-0.6051
+3196.wav,0,Barack Obama,-1.2795
+3197.wav,1,Alec Guinness,0.6156
+3198.wav,1,Barack Obama,0.6411
+3199.wav,0,Alec Guinness,-1.0062
+3200.wav,0,Ronald Reagan,-0.3897
+3201.wav,1,Louis C.K.,0.8898
+3202.wav,0,Ronald Reagan,-0.5754
+3203.wav,1,Alec Guinness,0.672
+3204.wav,0,Ayn Rand,-0.4497
+3205.wav,0,Ayn Rand,-0.2837
+3206.wav,0,Bernie Sanders,-1.2997
+3207.wav,0,Donald Trump,-1.423
+3208.wav,0,Barack Obama,0.2295
+3209.wav,0,Donald Trump,-0.2491
+3210.wav,0,Ayn Rand,-0.5439
+3211.wav,0,Bill Clinton,-1.6366
+3212.wav,0,Barack Obama,-0.2748
+3213.wav,0,Donald Trump,-0.5154
+3214.wav,1,Bill Clinton,0.4583
+3215.wav,1,Alan Watts,0.4034
+3216.wav,0,Barack Obama,-0.9745
+3217.wav,1,Martin Luther King,0.869
+3218.wav,1,2Pac,0.9657
+3219.wav,1,Bernie Sanders,1.0934
+3220.wav,0,Alec Guinness,-0.5853
+3221.wav,0,FDR,-0.2102
+3222.wav,0,Donald Trump,-1.1366
+3223.wav,0,Christopher Hitchens,-0.655
+3224.wav,0,Alec Guinness,-0.9075
+3225.wav,0,Donald Trump,-1.8519
+3226.wav,1,Kanye West,1.1057
+3227.wav,1,Alec Guinness,0.7425
+3228.wav,0,Jeff Goldblum,-1.2283
+3229.wav,0,Milton Friedman,-1.2415
+3230.wav,1,Harry Truman,0.9527
+3231.wav,0,Bill Burr,-0.5853
+3232.wav,0,Barack Obama,-0.9842
+3233.wav,0,Lyndon Johnson,-0.7646
+3234.wav,0,Richard Nixon,-0.3978
+3235.wav,1,Queen Elizabeth II,0.4489
+3236.wav,0,Louis Farrakhan,-0.562
+3237.wav,1,Winston Churchill,1.2341
+3238.wav,1,Bernie Sanders,0.7853
+3239.wav,0,Alec Guinness,-0.7684
+3240.wav,1,Milton Friedman,0.6414
+3241.wav,0,Barack Obama,-1.3183
+3242.wav,0,Bernie Sanders,-1.0689
+3243.wav,0,Alec Guinness,-0.8024
+3244.wav,0,Alec Guinness,-0.7212
+3245.wav,0,Barack Obama,-1.4486
+3246.wav,0,Christopher Hitchens,-1.1348
+3247.wav,0,Barack Obama,-0.9019
+3248.wav,1,George W. Bush,-0.0982
+3249.wav,1,Alec Guinness,1.1806
+3250.wav,1,Jerry Seinfeld,1.1295
+3251.wav,0,Christopher Hitchens,-0.8607
+3252.wav,0,Alec Guinness,-0.3265
+3253.wav,0,Christopher Hitchens,-1.1513
+3254.wav,1,Arnold Schwarzenegger,0.9077
+3255.wav,0,Milton Friedman,-1.205
+3256.wav,0,Barack Obama,0.1748
+3257.wav,1,Alec Guinness,0.5401
+3258.wav,0,Donald Trump,-0.4277
+3259.wav,0,Gilbert Gottfried,-0.2655
+3260.wav,0,Christopher Hitchens,-1.3087
+3261.wav,0,Malcolm X,0.0269
+3262.wav,1,Bernie Sanders,0.7973
+3263.wav,0,Bernie Sanders,-0.5399
+3264.wav,0,Christopher Hitchens,-1.1789
+3265.wav,1,Ayn Rand,0.9433
+3266.wav,0,Ronald Reagan,-0.932
+3267.wav,0,Bernie Sanders,-0.5743
+3268.wav,0,Ayn Rand,-0.7312
+3269.wav,0,Barack Obama,-0.7698
+3270.wav,1,Ronald Reagan,1.0249
+3271.wav,1,Louis Farrakhan,0.9257
+3272.wav,0,FDR,-1.016
+3273.wav,1,Ayn Rand,0.698
+3274.wav,0,Alec Guinness,-0.538
+3275.wav,1,Donald Trump,-0.2568
+3276.wav,0,George W. Bush,-1.1679
+3277.wav,1,Barack Obama,0.6194
+3278.wav,0,Ayn Rand,-0.4389
+3279.wav,0,Winston Churchill,-0.3016
+3280.wav,0,Barack Obama,-1.4599
+3281.wav,0,Winston Churchill,-0.8133
+3282.wav,0,Alexandria Ocasio-Cortez,-1.5364
+3283.wav,0,Ayn Rand,-0.6452
+3284.wav,0,Barack Obama,-0.2455
+3285.wav,1,The Notorious B.I.G.,0.6976
+3286.wav,1,Alec Guinness,1.0492
+3287.wav,0,Donald Trump,-0.411
+3288.wav,0,Milton Friedman,-1.3393
+3289.wav,1,Bill Clinton,0.2432
+3290.wav,0,Louis Farrakhan,-0.4822
+3291.wav,0,Barack Obama,-0.849
+3292.wav,0,Mark Zuckerberg,-0.7878
+3293.wav,0,Donald Trump,-0.2028
+3294.wav,0,Alec Guinness,-0.616
+3295.wav,0,Donald Trump,-0.5355
+3296.wav,1,Richard Nixon,0.0601
+3297.wav,0,Donald Trump,-0.8959
+3298.wav,0,Barack Obama,-1.3244
+3299.wav,0,Milton Friedman,-0.6741
+3300.wav,0,Ayn Rand,-0.5467
+3301.wav,0,FDR,-0.1836
+3302.wav,1,Bob Ross,1.1889
+3303.wav,1,Nelson Mandela,0.8441
+3304.wav,0,Winston Churchill,-0.3686
+3305.wav,0,Donald Trump,-1.3766
+3306.wav,0,Barack Obama,-0.4082
+3307.wav,1,Winston Churchill,0.5196
+3308.wav,0,Donald Trump,-0.5497
+3309.wav,0,Ayn Rand,0.4686
+3310.wav,1,Mark Zuckerberg,0.4434
+3311.wav,0,Martin Luther King,-1.1259
+3312.wav,1,Alan Watts,0.8088
+3313.wav,1,Tucker Carlson,1.2664
+3314.wav,0,Gilbert Gottfried,-0.0865
+3315.wav,0,Donald Trump,-1.273
+3316.wav,0,Barack Obama,-1.3665
+3317.wav,1,Bernie Sanders,1.2616
+3318.wav,0,Martin Luther King,-0.0276
+3319.wav,0,Ayn Rand,-0.7425
+3320.wav,0,Alec Guinness,-0.3844
+3321.wav,1,Gilbert Gottfried,0.7719
+3322.wav,0,Dwight Eisenhower,-0.3267
+3323.wav,0,Mark Zuckerberg,-0.9811
+3324.wav,1,Mark Zuckerberg,0.6834
+3325.wav,1,Bernie Sanders,0.8069
+3326.wav,1,Ronald Reagan,1.088
+3327.wav,0,Barack Obama,-1.4861
+3328.wav,0,Donald Trump,-1.0529
+3329.wav,0,Boris Johnson,-1.2201
+3330.wav,0,Barack Obama,-0.7878
+3331.wav,1,Malcolm X,0.6335
+3332.wav,0,Robert Kardashian,-0.6293
+3333.wav,0,Ronald Reagan,-0.9098
+3334.wav,0,Dwight Eisenhower,-0.1959
+3335.wav,0,Barack Obama,-0.6855
+3336.wav,1,JFK,0.9558
+3337.wav,1,Ronald Reagan,0.6295
+3338.wav,0,Barack Obama,-1.6542
+3339.wav,0,Ronald Reagan,-1.2083
+3340.wav,0,George Carlin,-0.3196
+3341.wav,0,Donald Trump,-0.4087
+3342.wav,0,Alec Guinness,-0.389
+3343.wav,0,Barack Obama,-1.5227
+3344.wav,0,Alec Guinness,-0.8022
+3345.wav,1,Christopher Hitchens,0.6786
+3346.wav,0,Winston Churchill,-0.555
+3347.wav,0,Donald Trump,-2.1781
+3348.wav,1,Milton Friedman,0.8867
+3349.wav,1,Bill Burr,0.8022
+3350.wav,0,Donald Trump,-0.4391
+3351.wav,0,Alec Guinness,-0.2958
+3352.wav,0,Malcolm X,0.6356
+3353.wav,1,Alec Guinness,1.0429
+3354.wav,0,Louis Farrakhan,-0.6549
+3355.wav,0,Ronald Reagan,-0.8969
+3356.wav,0,Bill Clinton,-1.5176
+3357.wav,0,Bernie Sanders,-1.1765
+3358.wav,1,Ronald Reagan,0.6322
+3359.wav,0,Alec Guinness,-0.3616
+3360.wav,0,Ayn Rand,-0.575
+3361.wav,0,Alexandria Ocasio-Cortez,-1.1991
+3362.wav,1,Ronald Reagan,0.3884
+3363.wav,1,Bernie Sanders,1.027
+3364.wav,1,Alec Guinness,0.7442
+3365.wav,1,Alec Guinness,0.941
+3366.wav,1,Alec Guinness,0.5342
+3367.wav,0,Bill Clinton,-1.0297
+3368.wav,0,Christopher Hitchens,-1.1356
+3369.wav,1,Martin Luther King,0.9524
+3370.wav,1,Ayn Rand,0.9116
+3371.wav,0,Ayn Rand,-0.2703
+3372.wav,1,Queen Elizabeth II,0.8574
+3373.wav,0,Ayn Rand,-0.4995
+3374.wav,1,Bill Clinton,-0.0075
+3375.wav,0,Ronald Reagan,0.185
+3376.wav,0,George W. Bush,-1.3577
+3377.wav,0,Alec Guinness,-0.3891
+3378.wav,0,Donald Trump,-0.8591
+3379.wav,1,Bernie Sanders,0.699
+3380.wav,0,Bernie Sanders,-1.3492
+3381.wav,1,Kamala Harris,0.3669
+3382.wav,0,Alec Guinness,-0.2248
+3383.wav,1,John Cleese,0.9356
+3384.wav,0,Ayn Rand,-0.5041
+3385.wav,0,Winston Churchill,-0.7181
+3386.wav,1,Bill Clinton,-0.2926
+3387.wav,0,Donald Trump,-0.6758
+3388.wav,0,Alec Guinness,-0.8762
+3389.wav,0,Bernie Sanders,-0.2719
+3390.wav,0,Donald Trump,-0.6804
+3391.wav,0,Winston Churchill,-0.5642
+3392.wav,0,Donald Trump,-0.5043
+3393.wav,0,Donald Trump,-1.3395
+3394.wav,0,George Carlin,-0.4251
+3395.wav,1,Christopher Hitchens,1.072
+3396.wav,0,Bernie Sanders,-1.2773
+3397.wav,0,Ayn Rand,-0.4989
+3398.wav,0,Bill Clinton,-1.2959
+3399.wav,1,Mr. Rogers,1.0298
+3400.wav,1,Alec Guinness,0.3922
+3401.wav,0,Bill Clinton,-1.1595
+3402.wav,1,Ronald Reagan,0.9296
+3403.wav,0,Bill Clinton,-1.6273
+3404.wav,1,Bernie Sanders,1.4027
+3405.wav,0,Christopher Hitchens,-1.4308
+3406.wav,0,Bill Clinton,-1.2178
+3407.wav,0,Martin Luther King,-1.3076
+3408.wav,0,Gilbert Gottfried,-0.1371
+3409.wav,1,Bill Clinton,0.4534
+3410.wav,1,JFK,0.5131
+3411.wav,1,Alan Watts,-0.0011
+3412.wav,0,Queen Elizabeth II,-0.5921
+3413.wav,0,Barack Obama,-0.6108
+3414.wav,0,Donald Trump,-0.8948
+3415.wav,1,Ayn Rand,0.7054
+3416.wav,0,George Carlin,0.2924
+3417.wav,0,Winston Churchill,-0.5289
+3418.wav,1,Ayn Rand,0.8694
+3419.wav,1,Bernie Sanders,0.7114
+3420.wav,1,Alec Guinness,1.0008
+3421.wav,1,Martin Luther King,0.8739
+3422.wav,0,Bernie Sanders,-0.5247
+3423.wav,0,Alec Guinness,-1.0312
+3424.wav,0,Alexandria Ocasio-Cortez,-1.0598
+3425.wav,0,Bill Burr,-0.2954
+3426.wav,1,The Notorious B.I.G.,0.6062
+3427.wav,0,Bernie Sanders,-0.5172
+3428.wav,1,Alec Guinness,0.3538
+3429.wav,0,Barack Obama,-1.3776
+3430.wav,1,Winston Churchill,1.3477
+3431.wav,0,FDR,-0.8894
+3432.wav,1,Bill Clinton,0.4544
+3433.wav,1,Queen Elizabeth II,0.7617
+3434.wav,1,Gilbert Gottfried,0.749
+3435.wav,0,Boris Johnson,-1.2808
+3436.wav,0,Donald Trump,-0.9545
+3437.wav,0,Barack Obama,-1.069
+3438.wav,0,JFK,-0.6522
+3439.wav,1,Bill Clinton,0.0599
+3440.wav,1,Alec Guinness,0.5108
+3441.wav,0,FDR,-1.2176
+3442.wav,1,The Notorious B.I.G.,0.8978
+3443.wav,1,Queen Elizabeth II,0.7366
+3444.wav,0,Alec Guinness,-0.6541
+3445.wav,1,Bill Clinton,0.4786
+3446.wav,0,Donald Trump,-1.1373
+3447.wav,0,Bernie Sanders,-1.4986
+3448.wav,0,Winston Churchill,-0.052
+3449.wav,0,Mark Zuckerberg,-1.0907
+3450.wav,0,Christopher Hitchens,-1.1179
+3451.wav,0,Ayn Rand,-0.7648
+3452.wav,0,Christopher Hitchens,-1.1013
+3453.wav,0,Dwight Eisenhower,0.6253
+3454.wav,0,Christopher Hitchens,-0.1046
+3455.wav,1,Mark Zuckerberg,0.8158
+3456.wav,0,Mark Zuckerberg,-1.3094
+3457.wav,1,Alan Watts,0.1305
+3458.wav,0,Donald Trump,-1.4671
+3459.wav,1,Ayn Rand,0.9939
+3460.wav,0,Bill Clinton,-1.7095
+3461.wav,1,Martin Luther King,0.4894
+3462.wav,0,Bill Clinton,-1.3762
+3463.wav,0,Bill Clinton,-1.4304
+3464.wav,0,Winston Churchill,-1.1854
+3465.wav,0,Donald Trump,-1.2387
+3466.wav,1,Milton Friedman,0.298
+3467.wav,0,Martin Luther King,-0.8336
+3468.wav,0,Alec Guinness,-0.1351
+3469.wav,0,FDR,-0.7976
+3470.wav,1,Barack Obama,0.6287
+3471.wav,0,Donald Trump,-1.5716
+3472.wav,0,Barack Obama,-1.2787
+3473.wav,0,Donald Trump,-0.8047
+3474.wav,1,Ronald Reagan,0.5319
+3475.wav,1,JFK,1.0246
+3476.wav,1,Harry Truman,1.0289
+3477.wav,0,Donald Trump,-1.1349
+3478.wav,1,Ronald Reagan,0.3546
+3479.wav,0,Barack Obama,-0.9021
+3480.wav,0,Donald Trump,-1.6274
+3481.wav,0,Bernie Sanders,-0.7937
+3482.wav,0,Martin Luther King,-0.5114
+3483.wav,0,Barack Obama,-1.0411
+3484.wav,1,Milton Friedman,0.6747
+3485.wav,1,Alec Guinness,1.1438
+3486.wav,1,Boris Johnson,0.8522
+3487.wav,0,Donald Trump,-0.7044
+3488.wav,0,Bill Clinton,-0.8588
+3489.wav,1,Ronald Reagan,0.3877
+3490.wav,1,Milton Friedman,0.1964
+3491.wav,0,Adam Driver,-1.3529
+3492.wav,1,Lyndon Johnson,1.0309
+3493.wav,1,Alec Guinness,1.0444
+3494.wav,1,Orson Welles,0.7059
+3495.wav,1,Bernie Sanders,0.945
+3496.wav,0,Winston Churchill,0.0546
+3497.wav,0,Donald Trump,-0.884
+3498.wav,0,Donald Trump,-1.5125
+3499.wav,1,Gilbert Gottfried,0.8154
+3500.wav,0,Boris Johnson,-1.1744
+3501.wav,1,Louis Farrakhan,0.9942
+3502.wav,1,Alec Guinness,0.7703
+3503.wav,0,Milton Friedman,-0.6484
+3504.wav,0,JFK,-0.6856
+3505.wav,0,Boris Johnson,-1.0683
+3506.wav,1,The Notorious B.I.G.,0.7721
+3507.wav,0,Barack Obama,-0.1584
+3508.wav,0,Barack Obama,-1.1297
+3509.wav,0,Winston Churchill,-0.1132
+3510.wav,0,Bernie Sanders,-0.6724
+3511.wav,0,Winston Churchill,0.7537
+3512.wav,0,Harry Truman,-0.7265
+3513.wav,0,Alec Guinness,-1.2396
+3514.wav,1,Martin Luther King,0.825
+3515.wav,1,Christopher Hitchens,1.1105
+3516.wav,1,Bernie Sanders,0.8452
+3517.wav,0,Alec Guinness,-0.5561
+3518.wav,1,Alec Guinness,0.9047
+3519.wav,0,Donald Trump,-0.5301
+3520.wav,0,Norm MacDonald,-0.8573
+3521.wav,0,Bernie Sanders,-0.9162
+3522.wav,1,Bernie Sanders,0.6228
+3523.wav,0,Ayn Rand,-0.2702
+3524.wav,0,Donald Trump,-1.2175
+3525.wav,0,Barack Obama,-0.0446
+3526.wav,0,Robert Kardashian,-0.5639
+3527.wav,0,Mark Zuckerberg,-1.0904
+3528.wav,0,Donald Trump,-1.5526
+3529.wav,0,Donald Trump,-1.0902
+3530.wav,0,Nick Offerman,-1.2956
+3531.wav,1,Ronald Reagan,0.8342
+3532.wav,0,Barack Obama,-1.2121
+3533.wav,0,Winston Churchill,0.0998
+3534.wav,1,Alec Guinness,0.6796
+3535.wav,1,Norm MacDonald,0.7372
+3536.wav,1,George W. Bush,0.9449
+3537.wav,1,Ronald Reagan,0.6912
+3538.wav,1,Ronald Reagan,0.5046
+3539.wav,0,Bernie Sanders,-1.1655
+3540.wav,0,Donald Trump,0.0811
+3541.wav,1,Christopher Hitchens,0.926
+3542.wav,0,Alec Guinness,0.1149
+3543.wav,0,Bill Burr,-0.6834
+3544.wav,1,Alan Watts,0.6946
+3545.wav,0,Boris Johnson,-0.9142
+3546.wav,0,Winston Churchill,-0.6034
+3547.wav,1,Ronald Reagan,0.5872
+3548.wav,0,Donald Trump,-0.2991
+3549.wav,1,Ayn Rand,0.8715
+3550.wav,1,Harry Truman,0.7512
+3551.wav,1,George W. Bush,0.6374
+3552.wav,0,Nelson Mandela,-0.5533
+3553.wav,1,Barack Obama,0.4586
+3554.wav,1,Bernie Sanders,0.9692
+3555.wav,0,Barack Obama,-1.338
+3556.wav,1,The Notorious B.I.G.,0.8204
+3557.wav,0,Alec Guinness,0.0619
+3558.wav,0,Nick Offerman,-1.2493
+3559.wav,0,Barack Obama,-1.3427
+3560.wav,0,Ayn Rand,-0.3604
+3561.wav,0,Nick Offerman,-0.9805
+3562.wav,0,Martin Luther King,-0.1767
+3563.wav,1,Norm MacDonald,0.6954
+3564.wav,0,Alec Guinness,-0.5816
+3565.wav,1,Winston Churchill,1.0934
+3566.wav,0,Alec Guinness,-0.9342
+3567.wav,0,Winston Churchill,-0.2664
+3568.wav,0,Barack Obama,-0.5375
+3569.wav,0,Donald Trump,-1.4269
+3570.wav,0,Barack Obama,-1.3058
+3571.wav,1,Ronald Reagan,0.5883
+3572.wav,0,Alec Guinness,-0.4259
+3573.wav,1,Alec Guinness,0.6776
+3574.wav,0,Jeff Goldblum,-1.5039
+3575.wav,0,Barack Obama,-1.3682
+3576.wav,0,Donald Trump,-0.1362
+3577.wav,0,Milton Friedman,-0.7641
+3578.wav,0,Boris Johnson,-0.865
+3579.wav,1,Winston Churchill,0.6103
+3580.wav,0,Donald Trump,-1.6079
+3581.wav,0,Louis Farrakhan,-0.9145
+3582.wav,0,Mark Zuckerberg,-0.9466
+3583.wav,0,Barack Obama,-0.5766
+3584.wav,0,Barack Obama,-0.2276
+3585.wav,0,Bill Clinton,-1.7572
+3586.wav,0,Bill Clinton,-1.4264
+3587.wav,1,Alec Guinness,0.7035
+3588.wav,0,Barack Obama,-0.5797
+3589.wav,0,Bill Clinton,-1.2212
+3590.wav,1,Alec Guinness,1.0337
+3591.wav,1,Queen Elizabeth II,0.6598
+3592.wav,1,Christopher Hitchens,0.8614
+3593.wav,1,Bernie Sanders,0.9957
+3594.wav,0,Bernie Sanders,-1.3793
+3595.wav,0,Jeff Goldblum,-0.4296
+3596.wav,1,Alec Guinness,0.6185
+3597.wav,1,Ayn Rand,0.5597
+3598.wav,0,Barack Obama,-1.6248
+3599.wav,0,Calvin Coolidge,0.1307
+3600.wav,0,Donald Trump,-1.431
+3601.wav,1,Christopher Hitchens,0.4915
+3602.wav,0,Barack Obama,-1.0153
+3603.wav,0,Barack Obama,-0.6592
+3604.wav,0,Barack Obama,-0.8585
+3605.wav,0,George Carlin,-0.2178
+3606.wav,0,Alec Guinness,-1.1036
+3607.wav,0,Ronald Reagan,-1.2663
+3608.wav,0,Ayn Rand,-0.4922
+3609.wav,0,Lyndon Johnson,-1.3627
+3610.wav,1,Bernie Sanders,0.9782
+3611.wav,0,Alec Guinness,-0.4921
+3612.wav,0,Bill Clinton,-1.5514
+3613.wav,0,Alan Watts,-0.4843
+3614.wav,1,Alec Guinness,0.8694
+3615.wav,0,Richard Nixon,-0.8995
+3616.wav,1,JFK,0.6985
+3617.wav,0,Nelson Mandela,-0.9349
+3618.wav,1,Gilbert Gottfried,0.542
+3619.wav,0,George Carlin,-0.3635
+3620.wav,0,Bernie Sanders,-0.8844
+3621.wav,1,Ayn Rand,0.8015
+3622.wav,0,Donald Trump,-0.6896
+3623.wav,0,Winston Churchill,-0.1272
+3624.wav,0,Malcolm X,0.0856
+3625.wav,1,Bernie Sanders,1.0732
+3626.wav,0,Bernie Sanders,-0.9503
+3627.wav,1,Martin Luther King,0.7562
+3628.wav,0,Alec Guinness,-0.7867
+3629.wav,1,Louis C.K.,0.5985
+3630.wav,0,Barack Obama,-0.6321
+3631.wav,0,Donald Trump,-1.4583
+3632.wav,1,Alec Guinness,0.8227
+3633.wav,1,JFK,1.0944
+3634.wav,0,Richard Nixon,-1.0916
+3635.wav,0,Alec Guinness,-0.3375
+3636.wav,0,Donald Trump,-1.3481
+3637.wav,1,Barack Obama,0.025
+3638.wav,1,Alec Guinness,0.6739
+3639.wav,1,The Notorious B.I.G.,0.3992
+3640.wav,1,Winston Churchill,1.1395
+3641.wav,0,Ayn Rand,-0.4582
+3642.wav,0,Alexandria Ocasio-Cortez,-0.6512
+3643.wav,1,Ronald Reagan,0.5666
+3644.wav,0,Martin Luther King,-0.3159
+3645.wav,0,JFK,-0.4725
+3646.wav,1,Ronald Reagan,0.4104
+3647.wav,0,Gilbert Gottfried,-0.1724
+3648.wav,1,Milton Friedman,0.4374
+3649.wav,0,Boris Johnson,-1.0845
+3650.wav,0,Bernie Sanders,-0.5132
+3651.wav,0,Louis Farrakhan,-0.7302
+3652.wav,0,Barack Obama,-0.1505
+3653.wav,0,Barack Obama,0.4193
+3654.wav,1,Bill Clinton,0.1979
+3655.wav,1,Ronald Reagan,0.5814
+3656.wav,0,Alec Guinness,0.0115
+3657.wav,0,Alec Guinness,-0.7005
+3658.wav,1,Bill Clinton,0.5519
+3659.wav,0,Bernie Sanders,-0.8733
+3660.wav,0,Donald Trump,-0.9275
+3661.wav,0,Bernie Sanders,-1.3901
+3662.wav,0,Lyndon Johnson,-0.4699
+3663.wav,1,Nelson Mandela,0.2965
+3664.wav,0,Donald Trump,-0.6398
+3665.wav,0,JFK,-0.5695
+3666.wav,0,Bernie Sanders,-1.2893
+3667.wav,0,Ayn Rand,-0.5535
+3668.wav,1,JFK,0.6056
+3669.wav,0,George W. Bush,-1.3072
+3670.wav,0,Bill Clinton,-1.3392
+3671.wav,1,Arnold Schwarzenegger,1.0112
+3672.wav,1,Bob Ross,0.9539
+3673.wav,0,Martin Luther King,-0.8241
+3674.wav,0,Alexandria Ocasio-Cortez,-1.4503
+3675.wav,1,George W. Bush,1.1734
+3676.wav,1,Ayn Rand,0.8067
+3677.wav,0,Martin Luther King,-0.7753
+3678.wav,0,Barack Obama,-1.324
+3679.wav,1,Alec Guinness,0.7689
+3680.wav,1,Bill Clinton,0.3387
+3681.wav,0,George Carlin,-0.6445
+3682.wav,1,Bernie Sanders,0.9385
+3683.wav,0,Barack Obama,-0.9415
+3684.wav,1,Martin Luther King,0.4631
+3685.wav,0,Donald Trump,-1.2228
+3686.wav,0,Mark Zuckerberg,0.3343
+3687.wav,0,Bill Clinton,-1.4616
+3688.wav,0,Donald Trump,-1.3167
+3689.wav,1,Barack Obama,0.5519
+3690.wav,1,Bernie Sanders,0.7975
+3691.wav,0,Alexandria Ocasio-Cortez,-0.9926
+3692.wav,0,Martin Luther King,-0.3305
+3693.wav,1,Adam Driver,0.1393
+3694.wav,1,Alan Watts,0.5769
+3695.wav,1,Alec Guinness,0.433
+3696.wav,0,Adam Driver,-1.3631
+3697.wav,0,Ayn Rand,0.0371
+3698.wav,1,Ayn Rand,0.573
+3699.wav,0,Barack Obama,-0.807
+3700.wav,0,Donald Trump,-0.6505
+3701.wav,0,Barack Obama,-1.0355
+3702.wav,1,Ronald Reagan,0.7639
+3703.wav,1,The Notorious B.I.G.,0.763
+3704.wav,0,Winston Churchill,-0.1365
+3705.wav,1,Alec Guinness,0.6812
+3706.wav,1,Louis Farrakhan,0.7854
+3707.wav,1,Bernie Sanders,1.2114
+3708.wav,0,Orson Welles,-0.1771
+3709.wav,0,Bernie Sanders,-0.7387
+3710.wav,0,Alec Guinness,-0.5324
+3711.wav,0,Christopher Hitchens,-0.9581
+3712.wav,1,Bill Clinton,0.4406
+3713.wav,1,Milton Friedman,0.8123
+3714.wav,0,Bernie Sanders,-1.0316
+3715.wav,0,Donald Trump,-1.709
+3716.wav,1,Ayn Rand,0.6765
+3717.wav,0,Gilbert Gottfried,-0.7219
+3718.wav,0,Nelson Mandela,-1.2439
+3719.wav,0,Alec Guinness,-0.184
+3720.wav,1,Milton Friedman,0.5433
+3721.wav,0,Donald Trump,-0.6464
+3722.wav,0,Barack Obama,-0.6111
+3723.wav,1,Louis C.K.,1.0127
+3724.wav,0,Alec Guinness,-0.647
+3725.wav,0,Bill Clinton,-1.3162
+3726.wav,0,Arnold Schwarzenegger,-0.559
+3727.wav,0,Arnold Schwarzenegger,-0.6302
+3728.wav,0,Ayn Rand,-0.8425
+3729.wav,1,Frank Sinatra,0.7346
+3730.wav,1,Alec Guinness,0.815
+3731.wav,0,Christopher Hitchens,-0.1209
+3732.wav,1,Alec Guinness,0.6084
+3733.wav,0,Alec Guinness,-0.3364
+3734.wav,1,John Cleese,1.1272
+3735.wav,0,Winston Churchill,-0.7833
+3736.wav,1,Ronald Reagan,0.5593
+3737.wav,0,FDR,-0.5362
+3738.wav,0,Donald Trump,-0.5735
+3739.wav,0,Ayn Rand,-0.1998
+3740.wav,0,Queen Elizabeth II,0.296
+3741.wav,0,Donald Trump,-1.3026
+3742.wav,0,Bill Clinton,-1.8375
+3743.wav,0,Christopher Hitchens,-0.2265
+3744.wav,0,Bill Burr,-0.7155
+3745.wav,0,JFK,-0.7795
+3746.wav,1,Alec Guinness,1.0551
+3747.wav,1,Richard Nixon,0.1948
+3748.wav,1,Bernie Sanders,0.8838
+3749.wav,0,Adam Driver,-1.4236
+3750.wav,0,FDR,0.0215
+3751.wav,0,Barack Obama,-0.5488
+3752.wav,1,Bernie Sanders,0.7757
+3753.wav,0,Scarlett Johansson,-0.3215
+3754.wav,0,Bernie Sanders,-0.8077
+3755.wav,0,Harry Truman,-0.3719
+3756.wav,0,Donald Trump,-0.3696
+3757.wav,1,The Notorious B.I.G.,0.7825
+3758.wav,0,Barack Obama,-1.3569
+3759.wav,0,Ronald Reagan,0.0156
+3760.wav,1,Mark Zuckerberg,1.0448
+3761.wav,0,Donald Trump,-1.069
+3762.wav,0,Bernie Sanders,-0.1935
+3763.wav,0,Christopher Hitchens,-0.0533
+3764.wav,1,Nelson Mandela,0.5287
+3765.wav,1,Ayn Rand,0.9293
+3766.wav,0,Alec Guinness,-0.1365
+3767.wav,1,Alec Guinness,1.3037
+3768.wav,1,Alec Guinness,0.6172
+3769.wav,0,Bernie Sanders,-1.2507
+3770.wav,1,Nelson Mandela,0.8373
+3771.wav,0,Barack Obama,-1.6314
+3772.wav,0,Donald Trump,-1.6613
+3773.wav,0,Alec Guinness,-0.3736
+3774.wav,0,Boris Johnson,-0.7584
+3775.wav,1,George Carlin,1.3725
+3776.wav,0,Barack Obama,-0.9282
+3777.wav,0,Alec Guinness,-0.6309
+3778.wav,0,Barack Obama,-1.1016
+3779.wav,0,Barack Obama,-0.6348
+3780.wav,0,Boris Johnson,-0.8689
+3781.wav,0,Alec Guinness,-0.4753
+3782.wav,0,Barack Obama,-1.3031
+3783.wav,0,Barack Obama,-1.359
+3784.wav,1,Barack Obama,0.5682
+3785.wav,0,Bernie Sanders,-1.2736
+3786.wav,1,Alan Watts,1.1091
+3787.wav,1,Ayn Rand,0.7893
+3788.wav,0,Bill Clinton,-1.6471
+3789.wav,0,Alec Guinness,-0.9493
+3790.wav,0,Alec Guinness,-0.6367
+3791.wav,0,JFK,-0.7205
+3792.wav,1,Mark Zuckerberg,1.1568
+3793.wav,0,Bernie Sanders,-0.9078
+3794.wav,1,Ronald Reagan,1.0321
+3795.wav,0,Ayn Rand,-0.5732
+3796.wav,0,Barack Obama,-0.3463
+3797.wav,1,Gilbert Gottfried,0.7075
+3798.wav,0,Ayn Rand,-0.6208
+3799.wav,0,Donald Trump,-1.1484
+3800.wav,0,Bob Ross,-0.4579
+3801.wav,0,Barack Obama,0.0254
+3802.wav,1,Ayn Rand,0.6968
+3803.wav,0,Adam Driver,-1.1088
+3804.wav,1,JFK,0.686
+3805.wav,0,Donald Trump,-1.7214
+3806.wav,0,Barack Obama,-1.2357
+3807.wav,0,Barack Obama,-1.2834
+3808.wav,0,Donald Trump,-1.2125
+3809.wav,0,Alexandria Ocasio-Cortez,-1.036
+3810.wav,0,Bill Clinton,-1.3987
+3811.wav,0,Donald Trump,-0.6015
+3812.wav,1,Bernie Sanders,0.9592
+3813.wav,0,Donald Trump,-1.6674
+3814.wav,0,Donald Trump,-0.2173
+3815.wav,1,Winston Churchill,0.9853
+3816.wav,0,Donald Trump,-0.3575
+3817.wav,1,Martin Luther King,0.6951
+3818.wav,1,Alec Guinness,0.7045
+3819.wav,1,Boris Johnson,0.4112
+3820.wav,0,JFK,-0.5799
+3821.wav,0,Bill Clinton,-1.7349
+3822.wav,0,Ayn Rand,-0.3911
+3823.wav,0,Barack Obama,-0.51
+3824.wav,1,Alec Guinness,0.9638
+3825.wav,0,Bill Burr,-0.5404
+3826.wav,1,Ronald Reagan,1.0088
+3827.wav,1,Christopher Hitchens,0.8072
+3828.wav,1,Christopher Hitchens,0.8768
+3829.wav,0,Donald Trump,-0.8192
+3830.wav,0,Donald Trump,-0.8561
+3831.wav,0,Ayn Rand,-0.4489
+3832.wav,0,Barack Obama,-1.1011
+3833.wav,1,Alexandria Ocasio-Cortez,0.9046
+3834.wav,0,Ayn Rand,-0.669
+3835.wav,1,Mark Zuckerberg,0.9957
+3836.wav,0,Christopher Hitchens,-0.8555
+3837.wav,0,Donald Trump,-1.5976
+3838.wav,0,FDR,0.628
+3839.wav,0,Donald Trump,-0.7539
+3840.wav,1,Dwight Eisenhower,1.2206
+3841.wav,0,Louis Farrakhan,-1.1257
+3842.wav,1,Orson Welles,1.1095
+3843.wav,0,Boris Johnson,-0.7685
+3844.wav,1,Ayn Rand,0.7685
+3845.wav,1,Christopher Hitchens,0.7056
+3846.wav,0,Bill Clinton,-0.6967
+3847.wav,0,Dwight Eisenhower,0.1386
+3848.wav,0,Donald Trump,-0.2105
+3849.wav,0,Richard Nixon,-0.3709
+3850.wav,1,Bernie Sanders,0.6846
+3851.wav,0,Ronald Reagan,-1.0396
+3852.wav,1,Ayn Rand,0.9461
+3853.wav,0,Ayn Rand,-0.519
+3854.wav,1,Ayn Rand,0.7039
+3855.wav,0,Bill Clinton,-1.643
+3856.wav,0,Donald Trump,-1.1954
+3857.wav,1,Bernie Sanders,1.0462
+3858.wav,1,The Notorious B.I.G.,0.5711
+3859.wav,0,Bill Clinton,-1.7059
+3860.wav,0,Donald Trump,-0.5212
+3861.wav,1,Christopher Hitchens,0.6994
+3862.wav,1,Adam Driver,0.2777
+3863.wav,0,Mark Zuckerberg,-1.2003
+3864.wav,0,Bill Burr,-0.6937
+3865.wav,1,Bernie Sanders,0.8606
+3866.wav,1,Bernie Sanders,1.2606
+3867.wav,0,Alec Guinness,-0.2865
+3868.wav,0,Barack Obama,-0.9186
+3869.wav,1,Bill Clinton,0.1285
+3870.wav,0,Donald Trump,-1.291
+3871.wav,1,Alec Guinness,0.7953
+3872.wav,0,Donald Trump,-0.6751
+3873.wav,0,Winston Churchill,-0.4631
+3874.wav,1,Bernie Sanders,0.7427
+3875.wav,0,Barack Obama,-0.9861
+3876.wav,0,Alec Guinness,-0.9601
+3877.wav,1,Martin Luther King,1.2131
+3878.wav,0,Donald Trump,0.1705
+3879.wav,1,Mark Zuckerberg,0.6134
+3880.wav,0,Mark Zuckerberg,-1.2513
+3881.wav,0,Ronald Reagan,-1.2594
+3882.wav,1,Nelson Mandela,0.8374
+3883.wav,0,Bernie Sanders,-1.1409
+3884.wav,0,Bill Clinton,-1.7729
+3885.wav,1,Alan Watts,0.5337
+3886.wav,0,Barack Obama,-0.6903
+3887.wav,0,Lyndon Johnson,-1.0076
+3888.wav,0,Donald Trump,-0.06
+3889.wav,1,Ronald Reagan,0.8661
+3890.wav,0,FDR,-0.9262
+3891.wav,0,Bill Burr,-0.5139
+3892.wav,0,Robert Kardashian,-1.1686
+3893.wav,0,Norm MacDonald,-1.0638
+3894.wav,1,Barack Obama,0.8712
+3895.wav,0,Bill Clinton,-1.681
+3896.wav,0,Barack Obama,-1.3592
+3897.wav,1,Queen Elizabeth II,0.5705
+3898.wav,1,Winston Churchill,1.1756
+3899.wav,0,Christopher Hitchens,-1.0862
+3900.wav,0,Barack Obama,-1.1771
+3901.wav,0,Bernie Sanders,-1.1186
+3902.wav,0,Alan Watts,-0.1666
+3903.wav,0,Dwight Eisenhower,-0.6856
+3904.wav,1,Christopher Hitchens,0.5994
+3905.wav,0,Barack Obama,0.7486
+3906.wav,1,Bernie Sanders,0.6888
+3907.wav,1,FDR,0.671
+3908.wav,1,Mr. Rogers,1.0886
+3909.wav,0,Barack Obama,-0.7414
+3910.wav,0,Milton Friedman,-0.4951
+3911.wav,0,Bill Clinton,-1.7268
+3912.wav,0,Christopher Hitchens,0.3921
+3913.wav,1,Ayn Rand,0.9934
+3914.wav,0,Christopher Hitchens,-0.6414
+3915.wav,0,Ayn Rand,-0.1109
+3916.wav,1,Alec Guinness,0.8013
+3917.wav,0,Alec Guinness,-0.2554
+3918.wav,1,Louis Farrakhan,0.8941
+3919.wav,0,Donald Trump,-0.0371
+3920.wav,0,Martin Luther King,-0.8225
+3921.wav,0,Ayn Rand,-0.2955
+3922.wav,1,Martin Luther King,0.4236
+3923.wav,0,Barack Obama,-1.0006
+3924.wav,0,Donald Trump,-1.4781
+3925.wav,0,Donald Trump,-1.5086
+3926.wav,1,Bob Ross,0.7968
+3927.wav,1,Ronald Reagan,0.7428
+3928.wav,0,Donald Trump,-1.254
+3929.wav,0,Barack Obama,-0.7654
+3930.wav,0,Bill Burr,-0.8773
+3931.wav,1,Christopher Hitchens,0.8638
+3932.wav,0,Ayn Rand,-0.6829
+3933.wav,0,Bernie Sanders,-1.0823
+3934.wav,1,Milton Friedman,0.5977
+3935.wav,1,Alan Watts,0.5054
+3936.wav,1,Lyndon Johnson,0.9033
+3937.wav,0,Donald Trump,-1.5846
+3938.wav,1,Ayn Rand,1.1149
+3939.wav,1,Mark Zuckerberg,0.9893
+3940.wav,0,Bob Ross,-0.8293
+3941.wav,0,Bernie Sanders,-0.8084
+3942.wav,0,Barack Obama,-1.4127
+3943.wav,0,Alexandria Ocasio-Cortez,-0.8511
+3944.wav,1,Kanye West,1.1061
+3945.wav,1,Nelson Mandela,0.848
+3946.wav,0,Christopher Hitchens,-0.2361
+3947.wav,0,Christopher Hitchens,-0.2808
+3948.wav,0,Barack Obama,-0.6469
+3949.wav,0,Alec Guinness,-0.7449
+3950.wav,0,Mark Zuckerberg,-1.299
+3951.wav,0,Donald Trump,-0.6762
+3952.wav,0,Barack Obama,-1.1554
+3953.wav,0,Barack Obama,-1.3206
+3954.wav,0,Barack Obama,-0.294
+3955.wav,1,Mitch Hedberg,1.2179
+3956.wav,0,Donald Trump,-1.7893
+3957.wav,0,Barack Obama,-0.7323
+3958.wav,0,Mark Zuckerberg,-1.1118
+3959.wav,0,Nick Offerman,-1.024
+3960.wav,0,Boris Johnson,-0.7728
+3961.wav,1,The Notorious B.I.G.,0.5041
+3962.wav,0,FDR,-0.7516
+3963.wav,1,Bernie Sanders,0.9418
+3964.wav,0,Bernie Sanders,-0.981
+3965.wav,0,Alec Guinness,-0.4368
+3966.wav,0,Winston Churchill,-0.14
+3967.wav,0,Bill Clinton,-1.1746
+3968.wav,0,Boris Johnson,-1.2486
+3969.wav,0,Donald Trump,-0.5218
+3970.wav,0,Lyndon Johnson,-1.0929
+3971.wav,0,Gilbert Gottfried,-0.3984
+3972.wav,0,Ayn Rand,-1.1303
