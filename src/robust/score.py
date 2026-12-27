@@ -1,0 +1,120 @@
+"""Score the frozen detector on recordings it has never heard.
+
+    python -m src.robust.score second     Hemg/Deepfake-Audio-Dataset, 100 clips
+    python -m src.robust.score unseen     In-the-Wild, part 1 of 8
+
+Every run is written to results/robust/scored.csv, so it stays clear how often each dataset was looked at.
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+import sys
+from datetime import datetime, timezone
+
+import numpy as np
+import pandas as pd
+from sklearn.metrics import roc_auc_score
+
+from src.robust.clips import RAW, RESULTS, WORK, load, parquet_clips, save, decode_all
+from src.robust.exams import equal_error, right
+from src.robust.features import Encoder, encode_all, windows
+from src.robust.sound import level
+
+DETECTOR = RESULTS / "detector.npz"
+
+
+def read_second() -> tuple[list[bytes], pd.DataFrame]:
+    """This dataset stores 0 for fake and 1 for real, the opposite of the first one."""
+    blobs, names, labels = parquet_clips(RAW / "hemg")
+    return blobs, pd.DataFrame({"clip": names, "fake": 1 - np.array(labels), "recording": [re.sub(r"_\d+\.wav$", "", n) for n in names]})
+
+
+def read_unseen() -> tuple[list[bytes], pd.DataFrame]:
+    import pyarrow.parquet as pq
+
+    table = pq.read_table(RAW / "in-the-wild" / "test-00000-of-00008.parquet")
+    notes = [json.loads(n) for n in table.column("notes").to_pylist()]
+    return ([a["bytes"] for a in table.column("audio").to_pylist()],
+            pd.DataFrame({"clip": table.column("path").to_pylist(), "fake": table.column("label").to_pylist(),
+                          "recording": [n["speaker"] for n in notes]}))
+
+
+READERS = {"second": read_second, "unseen": read_unseen}
+
+
+def _window(job: tuple[str, int, int]) -> np.ndarray:
+    name, row, k = job
+    sound, table = load(name)
+    return windows(level(np.asarray(sound[table["start"][row]: table["end"][row]])))[k]
+
+
+def features(name: str, layers: int) -> tuple[np.ndarray, np.ndarray]:
+    """Features of every window, and the clip each window belongs to."""
+    file = WORK / f"windows_{name}_{layers}.npz"
+    if not file.exists():
+        sound, table = load(name)
+        jobs = [(name, i, k) for i in range(len(table))
+                for k in range(len(windows(level(np.asarray(sound[table["start"][i]: table["end"][i]])))))]
+        found = encode_all(jobs, _window, Encoder(layers), name)
+        np.savez(file, found=found, clip=np.array([j[1] for j in jobs]))
+    saved = np.load(file)
+    return saved["found"], saved["clip"]
+
+
+def judge(name: str) -> pd.DataFrame:
+    """One number per clip, the average over its windows. Above the cut means fake."""
+    d = np.load(DETECTOR)
+    if not (WORK / f"{name}.parquet").exists():
+        blobs, table = READERS[name]()
+        save(name, decode_all(blobs), table)
+    found, clip = features(name, int(d["layers"].max()))
+    s = np.zeros(len(found))
+    for layer, w, b in zip(d["layers"], d["weights"], d["offsets"]):
+        s += found[:, layer - 1, : len(w)].astype(np.float32) @ w + b
+    table = load(name)[1].drop(columns=["start", "end"])
+    return table.assign(score=pd.Series(s / len(d["layers"])).groupby(clip).mean().to_numpy() - float(d["cut"]))
+
+
+def spread(t: pd.DataFrame, rounds: int = 4000) -> list[float]:
+    """95% range of the share right, drawing whole recordings, because clips of one recording stand or fall together."""
+    rng = np.random.default_rng(0)
+    groups = {label: [g["score"].to_numpy() for _, g in part.groupby("recording")] for label, part in t.groupby("fake")}
+    out = []
+    for _ in range(rounds):
+        hit = []
+        for label, scores in groups.items():
+            s = np.concatenate([scores[i] for i in rng.integers(0, len(scores), len(scores))])
+            hit.append((s > 0).mean() if label == 1 else (s <= 0).mean())
+        out.append(50 * sum(hit))
+    return [round(float(v), 1) for v in np.percentile(out, [2.5, 97.5])]
+
+
+def report(name: str, t: pd.DataFrame) -> dict:
+    y, s = t["fake"].to_numpy(), t["score"].to_numpy()
+    return {"dataset": name, "clips": len(t), "recordings or speakers": int(t["recording"].nunique()),
+            "right": int(((s > 0) == (y == 1)).sum()), "right %": round(100 * float(((s > 0) == (y == 1)).mean()), 1),
+            "average of both kinds %": round(right(y, s), 1), "95% range": spread(t),
+            "fakes caught": f"{int((s[y == 1] > 0).sum())} of {int(y.sum())}",
+            "real clips called fake": f"{int((s[y == 0] > 0).sum())} of {int((y == 0).sum())}",
+            "equal error rate %": round(equal_error(y, s)[0], 1), "auroc": round(float(roc_auc_score(y, s)), 3)}
+
+
+def main(name: str) -> None:
+    t = judge(name)
+    out = report(name, t)
+    recipe = hashlib.sha256(DETECTOR.read_bytes()).hexdigest()[:12]
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    t.round(4).to_csv(RESULTS / f"{name}_clips.csv", index=False)
+    (RESULTS / f"{name}.json").write_text(json.dumps(out | {"detector": recipe}, indent=2) + "\n")
+    log = RESULTS / "scored.csv"
+    line = pd.DataFrame([{"when": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dataset": name, "detector": recipe,
+                          "right %": out["right %"], "average of both kinds %": out["average of both kinds %"]}])
+    line.to_csv(log, mode="a", header=not log.exists(), index=False)
+    print(json.dumps(out, indent=2))
+
+
+if __name__ == "__main__":
+    for dataset in sys.argv[1:]:
+        main(dataset)
