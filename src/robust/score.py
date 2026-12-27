@@ -93,6 +93,13 @@ def spread(t: pd.DataFrame, rounds: int = 4000) -> list[float]:
     return [round(float(v), 1) for v in np.percentile(out, [2.5, 97.5])]
 
 
+def by_recording(t: pd.DataFrame) -> pd.DataFrame:
+    """Clips of one recording are not independent, so each recording or speaker also gets its own line."""
+    t = t.assign(right=(t["score"] > 0) == (t["fake"] == 1))
+    out = t.groupby(["fake", "recording"]).agg(clips=("clip", "size"), right=("right", "sum"), middle_score=("score", "median"))
+    return out.assign(right_percent=(100 * out["right"] / out["clips"]).round(1)).round(3).reset_index()
+
+
 def report(name: str, t: pd.DataFrame) -> dict:
     y, s = t["fake"].to_numpy(), t["score"].to_numpy()
     return {"dataset": name, "clips": len(t), "recordings or speakers": int(t["recording"].nunique()),
@@ -109,6 +116,7 @@ def main(name: str) -> None:
     recipe = hashlib.sha256(DETECTOR.read_bytes()).hexdigest()[:12]
     RESULTS.mkdir(parents=True, exist_ok=True)
     t.round(4).to_csv(RESULTS / f"{name}_clips.csv", index=False)
+    by_recording(t).to_csv(RESULTS / f"{name}_recordings.csv", index=False)
     (RESULTS / f"{name}.json").write_text(json.dumps(out | {"detector": recipe}, indent=2) + "\n")
     log = RESULTS / "scored.csv"
     line = pd.DataFrame([{"when": datetime.now(timezone.utc).isoformat(timespec="seconds"), "dataset": name, "detector": recipe,

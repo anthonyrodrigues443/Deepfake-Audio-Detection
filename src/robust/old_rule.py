@@ -1,0 +1,54 @@
+"""The rule behind the old perfect score, tried on new recordings, with every file read the way the old code read it.
+
+    python -m src.robust.old_rule
+
+Files stored at 44.1 kHz go through the old shrinking step and get its mark. Files stored at 16 kHz do not. The rule
+calls a marked clip real and an unmarked clip fake, whatever is on the recording.
+"""
+from __future__ import annotations
+
+import io
+import json
+
+import av
+import numpy as np
+
+from src.robust.clips import RAW, RESULTS, parquet_clips
+from src.robust.exams import right
+from src.robust.score import READERS
+from src.robust.sound import RATE, decode
+from src.robust.why_perfect import shrink_like_soxr, top_band_contrast
+
+
+def stored_rate(blob: bytes) -> int:
+    with av.open(io.BytesIO(blob)) as box:
+        return box.streams.audio[0].rate
+
+
+def old_signal(blob: bytes) -> float:
+    rate = stored_rate(blob)
+    x = shrink_like_soxr(decode(blob, rate)) if rate == 44100 else decode(blob)
+    return top_band_contrast(np.pad(x, (0, max(0, 4 * RATE - len(x)))))
+
+
+def main() -> None:
+    blobs, _, labels = parquet_clips(RAW / "garystafford")
+    fake = np.array(labels)
+    signal = np.array([old_signal(b) for b in blobs[::4]])
+    fake = fake[::4]
+    cut = float((np.median(signal[fake == 0]) + np.median(signal[fake == 1])) / 2)
+    out = {"cut": round(cut, 2), "first dataset, every fourth clip, right %": round(right(fake, -signal, -cut), 1)}
+    for name in ("second", "unseen"):
+        blobs, table = READERS[name]()
+        signal, fake = np.array([old_signal(b) for b in blobs]), table["fake"].to_numpy()
+        out[name] = {"clips": len(fake), "stored at, Hz": sorted({stored_rate(b) for b in blobs}),
+                     "average of both kinds %": round(right(fake, -signal, -cut), 1),
+                     "real clips called fake %": round(100 * float((signal[fake == 0] < cut).mean()), 1),
+                     "fakes caught %": round(100 * float((signal[fake == 1] < cut).mean()), 1)}
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    (RESULTS / "old_rule.json").write_text(json.dumps(out, indent=2) + "\n")
+    print(json.dumps(out, indent=2))
+
+
+if __name__ == "__main__":
+    main()
