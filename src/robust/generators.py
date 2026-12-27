@@ -1,4 +1,4 @@
-"""Griffin-Lim and four small neural voice generators, the last step inside many voice-cloning and speech tools.
+"""Four small neural voice generators, the last step inside many voice-cloning and speech tools.
 
 Each one takes a real recording and returns the same words in the same voice, rebuilt by the network.
 """
@@ -11,11 +11,11 @@ import torch
 from torch import nn
 
 from src.robust.clips import RAW
-from src.robust.sound import RATE, resample
+from src.robust.sound import RATE, band_limit, mel_bank, resample, set_loudness
 
 DEVICE = "mps" if torch.backends.mps.is_available() else "cpu"
 if DEVICE == "mps":
-    torch.mps.set_per_process_memory_fraction(0.12)
+    torch.mps.set_per_process_memory_fraction(0.25)
 LONGEST = 13
 warnings.filterwarnings("ignore", message=".*was resized.*")
 
@@ -24,6 +24,10 @@ def _pad(x: np.ndarray, rate: int) -> torch.Tensor:
     """Whole seconds only, so the GPU sees a handful of sizes instead of thousands."""
     size = int(np.ceil(len(x) / rate)) * rate
     return torch.from_numpy(np.pad(x, (0, size - len(x))).astype(np.float32))
+
+
+def _finish(x: np.ndarray, y: np.ndarray) -> np.ndarray:
+    return set_loudness(band_limit(np.pad(y, (0, max(0, len(x) - len(y))))[: len(x)]))
 
 
 class Generator:
@@ -37,31 +41,6 @@ class Generator:
         return resample(np.asarray(y, dtype=np.float32)[: len(x)], self.rate, rate)
 
 
-class GriffinLim(Generator):
-    """No network: keep only a mel spectrogram, then guess the waveform back from it."""
-    rate = 16000
-
-    def __init__(self):
-        from src.robust.twins import mel_bank
-
-        self.window = torch.hann_window(1024).to(DEVICE)
-        self.banks = [torch.from_numpy(mel_bank(n, 1024, self.rate, 0, 8000)).float() for n in (80, 100, 128)]
-        self.backs = [torch.linalg.pinv(b).to(DEVICE) for b in self.banks]
-        self.banks = [b.to(DEVICE) for b in self.banks]
-
-    def rebuild(self, x: np.ndarray) -> np.ndarray:
-        pick, hop, rounds = int(self.rng.integers(3)), int(self.rng.choice([160, 200, 256])), int(self.rng.choice([24, 48]))
-        grid = dict(n_fft=1024, hop_length=hop, window=self.window)
-        sound = _pad(x, self.rate).to(DEVICE)
-        amount = (self.backs[pick] @ (self.banks[pick] @ torch.stft(sound, return_complex=True, **grid).abs())).clamp_min(0)
-        phase, before = torch.polar(torch.ones_like(amount), 6.2832 * torch.rand(amount.shape, generator=self.noise).to(DEVICE)), 0
-        for _ in range(rounds):
-            now = torch.stft(torch.istft(amount * phase, length=len(sound), **grid), return_complex=True, **grid)
-            guess = now + 0.9 * (now - before)
-            phase, before = guess / (guess.abs() + 1e-9), now
-        return torch.istft(amount * phase, length=len(sound), **grid).cpu().numpy()
-
-
 class HifiGan(Generator):
     rate = 16000
 
@@ -72,8 +51,21 @@ class HifiGan(Generator):
         self.model = SpeechT5HifiGan.from_pretrained(RAW / "speecht5_hifigan").to(DEVICE).eval()
 
     def rebuild(self, x: np.ndarray) -> np.ndarray:
-        mel = self.mel(audio_target=_pad(x, self.rate).numpy(), sampling_rate=self.rate, return_tensors="pt").input_values[0]
-        return self.model(mel.to(DEVICE)).cpu().numpy()
+        return self.model(self.picture(_pad(x, self.rate).numpy()).to(DEVICE)).cpu().numpy()
+
+    def picture(self, x: np.ndarray) -> torch.Tensor:
+        return self.mel(audio_target=x, sampling_rate=self.rate, return_tensors="pt").input_values[0]
+
+    def again(self, sounds: list[np.ndarray], group: int = 4) -> list[np.ndarray]:
+        """Re-make a batch of levelled 16 kHz clips and level the result the same way."""
+        mels = [self.picture(np.pad(x / (np.abs(x).max() + 1e-9) * 0.9, (0, 1024)).astype(np.float32)) for x in sounds]
+        size = int(np.ceil(max(map(len, mels)) / 32)) * 32
+        batch = torch.stack([nn.functional.pad(m, (0, 0, 0, size - len(m)), value=-10.0) for m in mels])
+        with torch.no_grad():
+            made = [self.model(part.to(DEVICE)).cpu().numpy() for part in batch.split(group)]
+        if DEVICE == "mps":
+            torch.mps.empty_cache()
+        return [_finish(x, y) for x, y in zip(sounds, np.concatenate(made))]
 
 
 class UnivNet(Generator):
@@ -135,8 +127,6 @@ class VocosNet(nn.Module):
 
 class Vocos(Generator):
     def __init__(self):
-        from src.robust.twins import mel_bank
-
         weights = torch.load(RAW / "vocos-mel-24khz" / "pytorch_model.bin", map_location="cpu", weights_only=True)
         self.model = VocosNet()
         self.model.load_state_dict({k: v for k, v in weights.items() if k.startswith(("backbone.", "head.out."))})
@@ -145,10 +135,21 @@ class Vocos(Generator):
         self.bank = torch.from_numpy(mel_bank(100, 1024, self.rate, 0, self.rate / 2)).float()
 
     def rebuild(self, x: np.ndarray) -> np.ndarray:
-        amount = torch.stft(_pad(x, self.rate), 1024, 256, window=self.window, return_complex=True).abs()
-        loud, phase = self.model(torch.log((self.bank @ amount).clamp_min(1e-7))[None].to(DEVICE))
+        return self.rebuild_all(_pad(x, self.rate)[None])[0].numpy()
+
+    def rebuild_all(self, sounds: torch.Tensor) -> torch.Tensor:
+        amount = torch.stft(sounds, 1024, 256, window=self.window, return_complex=True).abs()
+        with torch.no_grad():
+            loud, phase = self.model(torch.log((self.bank @ amount).clamp_min(1e-7)).to(DEVICE))
         spectrum = torch.polar(loud.exp().clamp_max(100).cpu(), phase.cpu())
-        return torch.istft(spectrum, 1024, 256, window=self.window)[0].numpy()
+        return torch.istft(spectrum, 1024, 256, window=self.window)
+
+    def again(self, sounds: list[np.ndarray]) -> list[np.ndarray]:
+        """Re-make a batch of levelled 16 kHz clips and level the result the same way."""
+        up = [resample(x / (np.abs(x).max() + 1e-9) * 0.9, RATE, self.rate) for x in sounds]
+        size = int(np.ceil(max(map(len, up)) / 12000)) * 12000
+        made = self.rebuild_all(torch.from_numpy(np.stack([np.pad(x, (0, size - len(x))) for x in up]))).numpy()
+        return [_finish(x, resample(y[: len(u)], self.rate, RATE)) for x, u, y in zip(sounds, up, made)]
 
 
-GENERATORS = {"griffin_lim": GriffinLim, "hifigan": HifiGan, "univnet": UnivNet, "encodec": Encodec, "vocos": Vocos}
+GENERATORS = {"hifigan": HifiGan, "univnet": UnivNet, "encodec": Encodec, "vocos": Vocos}

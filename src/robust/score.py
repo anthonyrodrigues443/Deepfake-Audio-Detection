@@ -17,9 +17,9 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from src.robust.clips import RAW, RESULTS, WORK, load, parquet_clips, save, decode_all
-from src.robust.exams import equal_error, right
-from src.robust.features import Encoder, encode_all, windows
+from src.robust.clips import RAW, RESULTS, WORK, decode_all, load, parquet_clips, save
+from src.robust.exams import equal_error, right, view
+from src.robust.features import Listener, listen_all, windows
 from src.robust.sound import level
 
 DETECTOR = RESULTS / "detector.npz"
@@ -50,31 +50,33 @@ def _window(job: tuple[str, int, int]) -> np.ndarray:
     return windows(level(np.asarray(sound[table["start"][row]: table["end"][row]])))[k]
 
 
-def features(name: str, layers: int) -> tuple[np.ndarray, np.ndarray]:
-    """Features of every window, and the clip each window belongs to."""
-    file = WORK / f"windows_{name}_{layers}.npz"
+def heard(name: str) -> tuple[np.ndarray, np.ndarray]:
+    """What the speech model heard in every window, and the clip each window belongs to."""
+    file = WORK / f"heard_{name}.npz"
     if not file.exists():
         sound, table = load(name)
         jobs = [(name, i, k) for i in range(len(table))
                 for k in range(len(windows(level(np.asarray(sound[table["start"][i]: table["end"][i]])))))]
-        found = encode_all(jobs, _window, Encoder(layers), name)
-        np.savez(file, found=found, clip=np.array([j[1] for j in jobs]))
-    saved = np.load(file)
-    return saved["found"], saved["clip"]
+        np.savez(file, heard=listen_all(jobs, _window, Listener(), name), clip=np.array([j[1] for j in jobs]))
+    with np.load(file) as saved:
+        return saved["heard"], saved["clip"]
+
+
+def rate(found: np.ndarray) -> np.ndarray:
+    """One number per window. Above 0 means fake."""
+    with np.load(DETECTOR) as d:
+        parts = [view(found, layer, how) @ w + b for how, layer, w, b in zip(d["views"], d["layers"], d["weights"], d["offsets"])]
+        return np.mean(parts, 0) - float(d["cut"])
 
 
 def judge(name: str) -> pd.DataFrame:
-    """One number per clip, the average over its windows. Above the cut means fake."""
-    d = np.load(DETECTOR)
+    """One number per clip, the average over its windows. Above 0 means fake."""
     if not (WORK / f"{name}.parquet").exists():
         blobs, table = READERS[name]()
         save(name, decode_all(blobs), table)
-    found, clip = features(name, int(d["layers"].max()))
-    s = np.zeros(len(found))
-    for layer, w, b in zip(d["layers"], d["weights"], d["offsets"]):
-        s += found[:, layer - 1, : len(w)].astype(np.float32) @ w + b
+    found, clip = heard(name)
     table = load(name)[1].drop(columns=["start", "end"])
-    return table.assign(score=pd.Series(s / len(d["layers"])).groupby(clip).mean().to_numpy() - float(d["cut"]))
+    return table.assign(score=pd.Series(rate(found)).groupby(clip).mean().to_numpy())
 
 
 def spread(t: pd.DataFrame, rounds: int = 4000) -> list[float]:

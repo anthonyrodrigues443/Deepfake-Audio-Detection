@@ -5,7 +5,8 @@ import pytest
 
 pytest.importorskip("av")
 
-from src.robust.exams import exams  # noqa: E402
+from src.robust import score  # noqa: E402
+from src.robust.exams import Cells, exams  # noqa: E402
 from src.robust.giveaways import best_cut  # noqa: E402
 from src.robust.sound import RATE, compress, frame_level_db, level, roughen  # noqa: E402
 
@@ -55,14 +56,38 @@ def test_best_cut():
     assert best_cut(np.array([4.0, 3.0, 2.0, 1.0]), np.array([0, 0, 1, 1])) == 1.0
 
 
+def clips_of_every_kind() -> pd.DataFrame:
+    real = [dict(fake=0, source=s, world=w, voice="", tool="", twin=False, recording=f"{w}{i}", fold=i % 3)
+            for s, w in (("YouTube", "youtube"), ("LibriSpeech", "studio")) for i in range(6)]
+    twins = [dict(c, fake=1, voice=v, twin=True) for c in real for v in ("one", "two", "three")]
+    tools = [dict(fake=1, source=s, world="youtube", voice="", tool=s, twin=False, recording=s, fold=-1) for s in ("Polly", "Kokoro")]
+    t = pd.DataFrame(real + twins + tools).assign(version=0)
+    return t.assign(kind=t["fake"].astype(str) + t["voice"] + t["tool"] + t["world"])
+
+
 def test_exams_never_train_on_what_they_test():
-    clips = [dict(fake=0, source=s, world=w, voice="", tool="", recording=f"{w}{i}", fold=i % 3)
-             for s, w in (("YouTube", "youtube"), ("LibriSpeech", "studio")) for i in range(6)]
-    clips += [dict(c, fake=1, voice=v) for c in clips for v in ("one", "two")]
-    clips += [dict(fake=1, source=s, world="youtube", voice="", tool=s, recording=s, fold=-1) for s in ("Polly", "Kokoro")]
-    t = pd.DataFrame(clips)
-    for family, left_out, train, test in exams(t, t):
+    t = clips_of_every_kind()
+    for family, left_out, train, test in exams(t, t, learn=["one", "two"]):
         a, b = t[train], t[test]
-        assert not set(a["recording"]) & set(b["recording"]), (family, left_out)
-        assert not (set(a["voice"]) - {""}) & (set(b["voice"]) - {""}) or family == "new studio", (family, left_out)
         assert set(b["fake"]) == {0, 1}, (family, left_out)
+        assert not set(a["recording"]) & set(b["recording"]), (family, left_out)
+        assert not set(a["voice"]) & set(b["voice"]) - {""}, (family, left_out)
+        assert "three" not in set(a["voice"]), (family, left_out)
+
+
+def test_leaving_cells_out_equals_training_without_them():
+    t = clips_of_every_kind()
+    X = np.random.default_rng(0).standard_normal((len(t), 5)).astype(np.float32)
+    cells = Cells.of(X, t)
+    keep = (cells.keys["voice"] != "one").to_numpy()
+    less = t[t["voice"] != "one"].reset_index(drop=True)
+    alone = Cells.of(X[(t["voice"] != "one").to_numpy()], less)
+    a, b = cells.fit(keep, 0.1), alone.fit(np.ones(len(alone.keys), dtype=bool), 0.1)
+    assert np.allclose(a(X), b(X), atol=1e-4)
+
+
+def test_second_dataset_is_read_the_right_way_round(monkeypatch):
+    monkeypatch.setattr(score, "parquet_clips", lambda folder: ([b"", b""], ["fake1_1.wav", "speaker1_1.wav"], [0, 1]))
+    table = score.read_second()[1]
+    assert table["fake"].tolist() == [1, 0]
+    assert table["recording"].tolist() == ["fake1", "speaker1"]

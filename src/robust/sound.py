@@ -42,6 +42,14 @@ def band_limit(x: np.ndarray, low: float = LOW_HZ, high: float = HIGH_HZ) -> np.
     return oaconvolve(x, taps, mode="same").astype(np.float32)
 
 
+def mel_bank(bands: int, size: int, rate: int, low: float, high: float) -> np.ndarray:
+    hz = 700 * (10 ** (np.linspace(2595 * np.log10(1 + low / 700), 2595 * np.log10(1 + high / 700), bands + 2) / 2595) - 1)
+    f = np.fft.rfftfreq(size, 1 / rate)
+    up = (f - hz[:-2, None]) / np.diff(hz)[:-1, None]
+    down = (hz[2:, None] - f) / np.diff(hz)[1:, None]
+    return np.maximum(0, np.minimum(up, down))
+
+
 def frame_level_db(x: np.ndarray, size: int = 400, hop: int = 160) -> np.ndarray:
     if len(x) < size:
         x = np.pad(x, (0, size - len(x)))
@@ -130,7 +138,7 @@ def add_room(x: np.ndarray, seconds: float, wetness_db: float, rng: np.random.Ge
     return oaconvolve(x, tail)[: len(x)].astype(np.float32)
 
 
-def tilt(x: np.ndarray, rng: np.random.Generator, most_db: float = 8) -> np.ndarray:
+def tilt(x: np.ndarray, rng: np.random.Generator, most_db: float = 6) -> np.ndarray:
     """A gentle random tone control, like a different microphone."""
     f = np.array([0, 150, 400, 1000, 2500, 5000, 8000])
     gain = np.interp(np.fft.rfftfreq(len(x), 1 / RATE), f, rng.uniform(-most_db, most_db, len(f)))
@@ -138,18 +146,18 @@ def tilt(x: np.ndarray, rng: np.random.Generator, most_db: float = 8) -> np.ndar
 
 
 def roughen(x: np.ndarray, seed: int) -> np.ndarray:
-    """One random mix of microphone, room, noise, band limit and compression. Same seed, same mix."""
+    """What the web does to a recording: microphone, room, noise, band limit and compression. Same seed, same mix."""
     rng = np.random.default_rng(seed)
     use = rng.random(5)
     if use[0] < 0.5:
         x = tilt(x, rng)
-    if use[1] < 0.35:
-        x = add_room(x, rng.uniform(0.1, 0.7), rng.uniform(-15, 0), rng)
-    if use[2] < 0.6:
-        x = add_noise(x, rng.uniform(8, 35), rng.uniform(0, 2), rng)
-    if use[3] < 0.3:
+    if use[1] < 0.3:
+        x = add_room(x, rng.uniform(0.1, 0.5), rng.uniform(-20, -6), rng)
+    if use[2] < 0.5:
+        x = add_noise(x, rng.uniform(15, 40), rng.uniform(0, 2), rng)
+    if use[3] < 0.2:
         x = band_limit(x, LOW_HZ, rng.uniform(3400, HIGH_HZ))
-    if use[4] < 0.6:
+    if use[4] < 0.7:
         codec = str(rng.choice(list(CODECS)))
         x = compress(x, codec, int(rng.choice(CODECS[codec][-1])))
     return x

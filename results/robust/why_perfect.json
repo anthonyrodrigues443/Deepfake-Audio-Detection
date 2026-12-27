@@ -1,0 +1,33 @@
+{
+  "real, shrunk the old way": {
+    "middle": 41.1,
+    "95% range": [
+      38.3,
+      46.2
+    ]
+  },
+  "real, read with ffmpeg": {
+    "middle": 16.7,
+    "95% range": [
+      15.0,
+      33.5
+    ]
+  },
+  "fake, as stored": {
+    "middle": 19.5,
+    "95% range": [
+      15.2,
+      26.0
+    ]
+  },
+  "fake, blown up to 44.1 kHz and shrunk the old way": {
+    "middle": 43.5,
+    "95% range": [
+      40.3,
+      45.1
+    ]
+  },
+  "one cut, right % in the old code": 100.0,
+  "one cut, right % when both are read with ffmpeg": 66.5,
+  "fakes the old rule calls real after the shrink": "100 of 100"
+}

@@ -11,9 +11,10 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
+from src.robust.choose import VOICES
 from src.robust.clips import RESULTS, WORKERS, load
-from src.robust.sound import RATE, frame_level_db, level, roughen
-from src.robust.twins import mel_bank, sound_of
+from src.robust.sound import RATE, frame_level_db, level, mel_bank, roughen
+from src.robust.twins import sound_of
 
 BANDS = [0, 200, 400, 800, 1600, 3200, 6400, 8000]
 
@@ -92,4 +93,4 @@ def main(voices: list[str], most: int = 700) -> None:
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or ["griffin_lim", "voice_changer"])
+    main(sys.argv[1:] or VOICES)
