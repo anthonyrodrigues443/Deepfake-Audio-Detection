@@ -22,7 +22,7 @@ TRAINING = {
 }
 
 
-def main(datasets: tuple[str, ...] = ("second", "unseen")) -> None:
+def main(datasets: tuple[str, ...] = ("second", "unseen", "third")) -> None:
     sound, t = read(names(VOICES), VERSIONS)
     new = {name: heard(name) for name in datasets}
     totals: dict[tuple, list] = {}

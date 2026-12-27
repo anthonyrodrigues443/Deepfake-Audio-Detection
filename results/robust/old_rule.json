@@ -18,5 +18,14 @@
     "average of both kinds %": 56.7,
     "real clips called fake %": 76.4,
     "fakes caught %": 89.7
+  },
+  "third": {
+    "clips": 5053,
+    "stored at, Hz": [
+      16000
+    ],
+    "average of both kinds %": 39.4,
+    "real clips called fake %": 32.3,
+    "fakes caught %": 11.2
   }
 }

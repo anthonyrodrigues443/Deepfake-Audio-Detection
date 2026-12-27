@@ -36,7 +36,7 @@ def main() -> None:
     signal, fake = np.array([old_signal(b) for b in blobs[::2]]), np.array(labels[::2])
     cut = float(max(np.unique(signal), key=lambda c: right(fake, -signal, -c)))
     out = {"best cut on the first dataset": round(cut, 2), "first dataset, every second clip, right %": round(right(fake, -signal, -cut), 1)}
-    for name in ("second", "unseen"):
+    for name in ("second", "unseen", "third"):
         blobs, table = READERS[name]()
         signal, fake = np.array([old_signal(b) for b in blobs]), table["fake"].to_numpy()
         out[name] = {"clips": len(fake), "stored at, Hz": sorted({stored_rate(b) for b in blobs}),

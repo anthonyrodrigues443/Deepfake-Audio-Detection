@@ -1,9 +1,9 @@
 """Rebuild the numbers on new recordings.
 
-    python -m src.robust.downloads garystafford hemg in-the-wild librispeech xls-r-300m \\
+    python -m src.robust.downloads garystafford hemg in-the-wild deep-voice librispeech xls-r-300m \\
         speecht5_hifigan univnet-dev vocos-mel-24khz encodec_24khz
 
-    python -m src.robust.rebuild            score both datasets with the saved detector
+    python -m src.robust.rebuild            score the test datasets with the saved detector
     python -m src.robust.rebuild --train    first make the twins, the features and the detector again
 
 Needs numpy, scipy, pandas, pyarrow, scikit-learn, torch, transformers, safetensors and av.
@@ -36,4 +36,4 @@ def train() -> None:
 if __name__ == "__main__":
     if "--train" in sys.argv:
         train()
-    step("src.robust.score", "second", "unseen")
+    step("src.robust.score", "second", "unseen", "third")

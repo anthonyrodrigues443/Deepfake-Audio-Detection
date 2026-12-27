@@ -1,0 +1,17 @@
+{
+  "dataset": "third",
+  "clips": 5053,
+  "recordings or speakers": 8,
+  "right": 3862,
+  "right %": 76.4,
+  "average of both kinds %": 85.8,
+  "95% range": [
+    80.4,
+    90.2
+  ],
+  "fakes caught": "3245 of 4425",
+  "real clips called fake": "11 of 628",
+  "equal error rate %": 5.4,
+  "auroc": 0.987,
+  "detector": "b3309343717d"
+}
