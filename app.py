@@ -1,338 +1,97 @@
-"""Streamlit UI for the older deepfake audio model (Phase 6 production demo).
+"""A small page around the detector: give it a clip, and it says person or machine.
 
-The new detector does not run here. It runs from the command line:
-
-    python -m src.robust.check clip.wav
-
-Usage:
     streamlit run app.py
 
-Shows: file upload + record, REAL/FAKE verdict with calibrated probability,
-11 of the 12 signals the Phase 5 LLMs were given,
-threshold slider, latency breakdown, and the older model's scores on its own dataset.
+It runs the same code as the command line, so both give the same verdict:
+
+    python -m src.robust.check clip.wav
 """
 from __future__ import annotations
 
-import io
-import json
-import time
-from pathlib import Path
+from collections.abc import Callable
+from functools import partial
 
-import joblib
 import numpy as np
-import pandas as pd
 import streamlit as st
+from av.error import FFmpegError
 
-PROJ = Path(__file__).resolve().parent
-RESULTS = PROJ / "results"
-MODELS = PROJ / "models"
+from src.robust.downloads import FILES, place, whole
+from src.robust.sound import RATE, decode, level
 
-st.set_page_config(
-    page_title="Deepfake Audio Detector — Phase 6 demo",
-    page_icon=None,
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
+MODELS = ("xls-r-300m", "speecht5_hifigan", "vocos-mel-24khz")
+KINDS = ["wav", "mp3", "m4a", "aac", "flac", "ogg", "opus", "webm", "mp4"]
 
 
-@st.cache_resource(show_spinner="Loading wav2vec2-base + LogReg head…")
-def _load_pipeline():
-    from src.predict import load_bundle
-    from src.w2v2_encoder import get_encoder
+@st.cache_resource(show_spinner="Loading the speech model. This takes a moment, once.")
+def detector() -> Callable[[np.ndarray], float]:
+    """The imports are in here because they are slow, and the page should show before they are done."""
+    from src.robust.check import score
+    from src.robust.features import Listener
 
-    bundle = load_bundle()
-    feat_ext, model, device = get_encoder()
-    return bundle, feat_ext, model, device
-
-
-@st.cache_resource(show_spinner="Pre-warming wav2vec2 + MPS shader graph (one-time, ~6 s)…")
-def _prewarm() -> dict:
-    """Pre-warm the encoder + first forward-pass shader compile at app boot.
-
-    Loading the model is only half of the cold-start cost — the other half is
-    the first MPS shader compile, which only happens on a real forward pass.
-    Running a dummy ``predict_array`` over 1.5 s of silence at boot pays both
-    costs once, so the first real user request gets the warm ~15 ms path
-    instead of the ~6 s cold start.
-
-    Cached as a resource so it runs once per Streamlit process, not per user
-    session.
-    """
-    from src.data_pipeline import AudioConfig
-    from src.predict import predict_array
-
-    _load_pipeline()  # ensure encoder + bundle are in memory before the dummy call
-
-    cfg = AudioConfig()
-    dummy = np.zeros(cfg.target_len, dtype=np.float32)
-    t0 = time.perf_counter()
-    predict_array(dummy, sr=cfg.target_sr, threshold=0.5)
-    cold_ms = (time.perf_counter() - t0) * 1000.0
-    return {"cold_ms_observed": cold_ms}
+    return partial(score, Listener())
 
 
-@st.cache_data(show_spinner=False)
-def _load_scores() -> pd.DataFrame:
-    """Every model from May 2026 on its own dataset, as written by src.clean_eval."""
-    return pd.read_csv(RESULTS / "clean_eval.csv", index_col="model")
+@st.cache_data(show_spinner="Listening...", max_entries=20)
+def listen(clip: bytes) -> tuple[float, float] | None:
+    """The score, and the seconds of speech without the pauses. None if there is nothing to hear."""
+    try:
+        sound = decode(clip)
+    except (FFmpegError, IndexError, ValueError):  # not a sound file, a video without sound, an empty recording
+        return None
+    seconds = len(level(sound)) / RATE
+    if np.abs(sound).max() < 1e-4 or seconds < 0.1:
+        return None
+    return detector()(sound), seconds
 
 
-@st.cache_data(show_spinner=False)
-def _load_latency_bench():
-    p = RESULTS / "phase6_latency_bench.json"
-    if p.exists():
-        return json.loads(p.read_text())
-    return None
+def judge(clip: bytes) -> None:
+    heard = listen(clip)
+    if heard is None:
+        st.warning("I hear no speech in this file, so there is no verdict.")
+        return
+    score, seconds = heard
+    st.header(f"This sounds like a {'machine' if score > 0 else 'person'}")
+    st.markdown(f"Score **{score:+.2f}**. Above 0 means machine. It is not a percentage or a chance. "
+                "The closer it is to 0, the more often the detector is wrong.")
+    if seconds < 2:
+        st.warning(f"This clip has only {seconds:.1f} seconds of speech without the pauses. Do not rely on this verdict.")
 
 
-def run_inference(audio_bytes: bytes, threshold: float) -> dict:
-    from src.data_pipeline import AudioConfig, to_fixed_mono
-    from src.predict import predict_array
-    import soundfile as sf
+st.set_page_config(page_title="Person or machine?")
+st.title("Is this voice a person or a machine?")
 
-    cfg = AudioConfig()
-    bio = io.BytesIO(audio_bytes)
-    y, sr = sf.read(bio, dtype="float32", always_2d=False)
-    yfix = to_fixed_mono(y, sr, cfg)
+missing = [name for name in MODELS if not all(whole(place(name, file), size, None) for file, size, _ in FILES[name][2])]
+if missing:
+    gigabytes = sum(size for name in missing for _, size, _ in FILES[name][2]) / 1e9
+    st.error(f"The detector needs its model files first ({gigabytes:.1f} GB, once). Run this, then reload the page.")
+    st.code(f"python -m src.robust.downloads {' '.join(missing)}", language="bash")
+    st.stop()
+detector()
 
-    t0 = time.perf_counter()
-    res = predict_array(yfix, sr=cfg.target_sr, threshold=threshold)
-    total_ms = (time.perf_counter() - t0) * 1000
-    return {
-        "label": res.label,
-        "fake_prob": res.fake_probability,
-        "encode_ms": res.encode_ms,
-        "classify_ms": res.classify_ms,
-        "total_ms": total_ms,
-        "duration_input_s": float(len(y) / max(sr, 1)),
-        "sr_input": int(sr),
-    }
+upload, record = st.tabs(["Upload a clip", "Record yourself"])
+with upload:
+    if file := st.file_uploader("Give it at least two seconds of speech", type=KINDS):
+        st.audio(file, format=file.type)
+        judge(file.getvalue())
+with record:
+    if recording := st.audio_input("Speak for at least two seconds"):
+        judge(recording.getvalue())
 
+st.subheader("Before you trust it")
+st.markdown("""
+- It needs at least two seconds of speech, and it listens to 15 seconds at most.
+- It still misses about 1 in 4 AI voice swaps in one outside test.
+- In the other one, it was wrong on 15% of the real clips of two seconds or less.
+- I have not tested it on phone calls or on any language but English. Neither test has voice tools from 2024 or later.
+- A verdict is not proof against anyone.
+""")
 
-def compute_forensic_digest(audio_bytes: bytes) -> dict:
-    """The signals the Phase 5 LLMs were given, all but spectral contrast."""
-    import io as _io
-
-    import soundfile as sf
-
-    from src.audio_features import (
-        FeatureConfig,
-        feature_names,
-        prosody_features,
-        spectral_features,
-    )
-    from src.data_pipeline import AudioConfig, to_fixed_mono
-
-    cfg_a = AudioConfig()
-    bio = _io.BytesIO(audio_bytes)
-    y, sr = sf.read(bio, dtype="float32", always_2d=False)
-    yfix = to_fixed_mono(y, sr, cfg_a)
-
-    cfg_f = FeatureConfig(target_sr=cfg_a.target_sr, max_duration_s=cfg_a.duration_s)
-    spec = spectral_features(yfix, cfg_f)
-    pros = prosody_features(yfix, cfg_f)
-
-    names = feature_names(cfg_f)
-    spec_idx = {n: i for i, n in enumerate(names) if n.startswith("spec_")}
-    spec_offset = next(i for i, n in enumerate(names) if n.startswith("spec_"))
-
-    def get_spec(name: str) -> float:
-        return float(spec[spec_idx[name] - spec_offset])
-
-    return {
-        "f0_mean_hz": float(pros[0]),
-        "f0_std_hz": float(pros[1]),
-        "jitter_local": float(pros[7]),
-        "shimmer_local": float(pros[8]),
-        "voicing_ratio": float(pros[9]),
-        "spec_centroid_mean": get_spec("spec_centroid_mean"),
-        "spec_bandwidth_mean": get_spec("spec_bandwidth_mean"),
-        "spec_rolloff_mean": get_spec("spec_rolloff_mean"),
-        "spec_flatness_mean": get_spec("spec_flatness_mean"),
-        "spec_zcr_mean": get_spec("spec_zcr_mean"),
-        "spec_rms_mean": get_spec("spec_rms_mean"),
-    }
-
-
-def main() -> None:
-    # Pre-warm encoder + MPS shader graph at app boot so the first real user
-    # request gets the warm path (~15 ms) rather than the 6 s cold start.
-    prewarm_info = _prewarm()
-
-    st.title("Deepfake Audio Detector")
-    st.caption(
-        "Wav2Vec2-base (frozen 768-d) + Logistic Regression head — Phase 6 production demo."
-    )
-    st.info(
-        "This app runs my older model from May 2026. The new detector runs from the command line: "
-        "`python -m src.robust.check clip.wav`"
-    )
-
-    bundle, *_ = _load_pipeline()
-    scores = _load_scores()
-    shuffled = scores.loc["Frozen wav2vec2 + logistic head"]
-    whole = scores.loc["Frozen wav2vec2, recordings kept whole"]
-    bench = _load_latency_bench()
-
-    with st.sidebar:
-        st.header("Model")
-        st.markdown(f"**Encoder:** `{bundle['encoder_id']}`")
-        st.markdown(f"**Head:** Logistic Regression (C=1.0, 768→1)")
-        st.markdown(f"**Version:** `{bundle['version']}`")
-        st.markdown("**Input contract:** mono · 16 kHz · 1.5 s window")
-
-        st.header("Threshold")
-        threshold = st.slider(
-            "FAKE if p ≥",
-            min_value=0.05,
-            max_value=0.95,
-            value=0.50,
-            step=0.05,
-            help="Higher = stricter (fewer false alarms, more missed fakes).",
-        )
-
-        st.header("Error rate (EER)")
-        st.markdown(
-            "| Tested on | EER |\n|---|---:|\n"
-            f"| Its own dataset, {shuffled['clips']:.0f} clips | {shuffled['eer']:.1f}% |\n"
-            f"| The same, recordings kept whole | {whole['eer']:.1f}% |"
-        )
-        st.caption(
-            "Lower is better, and 50% is guessing. I have no valid score for this model on other recordings, so do not "
-            "trust its verdict on your own clip."
-        )
-
-        if bench:
-            st.header("Inference latency")
-            st.metric("Warm p50", f"{bench['warm_total_ms_p50']:.1f} ms")
-            st.metric("Warm p95", f"{bench['warm_total_ms_p95']:.1f} ms")
-            cold_observed = prewarm_info.get("cold_ms_observed", bench["cold_total_ms_observed"]) / 1000.0
-            st.caption(
-                f"Cold start: {cold_observed:.1f} s — paid once at app boot (pre-warm). "
-                "First user request gets the warm path."
-            )
-
-    tab_predict, tab_research, tab_about = st.tabs(["Predict", "Research", "About / Limitations"])
-
-    def predict_tab() -> None:
-        st.subheader("Upload audio")
-        up = st.file_uploader(
-            "Drop a .wav, .flac, or .mp3 (mono or stereo, any sample rate)",
-            type=["wav", "flac", "mp3", "ogg"],
-        )
-        if up is None:
-            st.info("Upload a clip to get a prediction. Real human speech vs AI-generated. The model uses the first 1.5 seconds.")
-            return
-
-        audio_bytes = up.read()
-        st.audio(audio_bytes)
-
-        with st.spinner("Encoding + classifying…"):
-            try:
-                result = run_inference(audio_bytes, threshold)
-                digest = compute_forensic_digest(audio_bytes)
-            except Exception as e:
-                st.error(f"Inference failed: {e}")
-                return
-
-        col_verdict, col_prob, col_lat = st.columns([1, 1, 1])
-        verdict = result["label"].upper()
-        col_verdict.metric("Verdict", verdict)
-        col_prob.metric("p(FAKE)", f"{result['fake_prob']:.3f}", help=f"Threshold = {threshold:.2f}")
-        col_lat.metric(
-            "Latency",
-            f"{result['total_ms']:.1f} ms",
-            help=f"Encode {result['encode_ms']:.1f} + classify {result['classify_ms']:.1f}",
-        )
-
-        st.markdown("---")
-
-        c_left, c_right = st.columns([3, 2])
-        with c_left:
-            st.subheader("Forensic-feature digest")
-            st.caption(
-                "11 of the 12 signals the Phase 5 LLMs were given (jitter, shimmer, F0, "
-                "spectral centroid/bandwidth/rolloff/flatness, ZCR, RMS, voicing ratio). "
-                "These do **not** drive this model's prediction — the 768-d Wav2Vec2 embedding does — "
-                "but they're useful context for understanding what's in the clip."
-            )
-            df = pd.DataFrame(
-                [{"feature": k, "value": v} for k, v in digest.items()]
-            )
-            st.dataframe(df, hide_index=True, use_container_width=True)
-
-        with c_right:
-            st.subheader("Probability bar")
-            st.progress(min(max(result["fake_prob"], 0.0), 1.0), text=f"FAKE probability = {result['fake_prob']:.3f}")
-            st.markdown(
-                f"- **Input duration:** {result['duration_input_s']:.2f} s "
-                f"(model uses first 1.5 s)\n"
-                f"- **Input sample rate:** {result['sr_input']} Hz "
-                f"(resampled to 16 kHz)"
-            )
-
-    with tab_predict:
-        predict_tab()
-
-    with tab_research:
-        st.subheader("The models from May 2026 on their own dataset")
-        st.dataframe(scores[["clips", "eer", "lowest", "highest", "accuracy", "roc_auc"]])
-        st.caption(
-            "Every clip here is different, and each one is scored by a model that did not train on it. "
-            "EER and accuracy are in percent, averaged over 10 shuffles. The last three rows keep each recording "
-            "whole, all in training or all in the test."
-        )
-
-        st.subheader("Why my first model was perfect")
-        st.image(str(RESULTS / "clean_eval.png"))
-        st.markdown(
-            "One of my first models, a random forest, got all 374 of its test clips right. It leaned on the sample rate "
-            "of the files. Every real clip is a 44.1 kHz file and every AI clip is a 16 kHz file. My code turns "
-            "everything into 16 kHz, so only the real clips get converted. That step empties a thin slice of sound just "
-            "below 8 kHz. When I turn the AI clips into 44.1 kHz first, they land on the real side too.\n\n"
-            "That is why I built the new detector. The README shows how it does on clips it had never heard."
-        )
-
-        st.subheader("Scores that are void")
-        st.markdown(
-            "In May 2026 I also tested on a second dataset, and I said this model beats Claude Opus there. That dataset "
-            "has no AI clips in it. Its 50 \"fakes\" are its own 50 real clips, most of them louder. So every score "
-            "from there means nothing."
-        )
-
-    with tab_about:
-        st.subheader("Intended use")
-        st.markdown(
-            "Research demo for binary deepfake-vs-real classification of short speech clips. "
-            "Trained and tested on the `garystafford/deepfake-audio-detection` dataset."
-        )
-        st.subheader("Limitations")
-        st.markdown(
-            "- **Other recordings**: I have no valid score for this model outside its own dataset. Do not use it to "
-            "  judge a real recording.\n"
-            "- **Sample rate**: in the training data every real clip is a 44.1 kHz file and every AI clip is a 16 kHz "
-            "  file. My first models leaned on that difference. I have not tested if this one does too.\n"
-            "- **Window length**: only the first 1.5 seconds of the input drive the prediction. Long "
-            "  clips need to be chunked (the Phase 4 protocol matched).\n"
-            "- **Voice signals**: jitter and shimmer hardly differ between the real and AI clips in this dataset, "
-            "  so do not read anything into them.\n"
-            "- **Adversarial robustness**: not tested. Modern TTS likely adapts to detectors quickly "
-            "  (the deepfake arms race)."
-        )
-        st.subheader("Inputs the model was *not* trained on")
-        st.markdown(
-            "- Background music, multi-speaker mixtures, languages other than English\n"
-            "- Audio shorter than ~1 s (model still emits a probability — interpret skeptically)\n"
-            "- Compressed/streamed audio (MP3 at low bitrates) outside the training-set distribution"
-        )
-        st.subheader("Reproducibility")
-        st.markdown(
-            "- All Phase 1-5 notebooks live under `notebooks/` with cell outputs preserved.\n"
-            "- Training: `python -m src.train`\n"
-            "- Evaluation: `python -m src.evaluate`\n"
-            "- Single-file inference: `python -m src.predict --audio path/to/file.wav`"
-        )
-
-
-if __name__ == "__main__":
-    main()
+st.subheader("How it did on clips it had never heard")
+st.markdown("""
+| Outside test | Clips | Fakes caught | Real voices left alone | Balanced accuracy |
+|---|---:|---:|---:|---:|
+| In-the-Wild, internet clips | 3,973 | 98.2% | 95.2% | 96.7% |
+| DEEP-VOICE, AI voice swaps | 5,053 | 73.3% | 98.2% | 85.8% |
+""")
+st.caption("Balanced accuracy is the average of the two columns before it, and 50% is guessing. I froze the detector before I ran "
+           "either test. The [README](https://github.com/anthonyrodrigues443/Deepfake-Audio-Detection#readme) has the rest.")

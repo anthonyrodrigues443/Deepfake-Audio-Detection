@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
 from sklearn.metrics import roc_auc_score
 
 from src.build_headline_dashboard import build_experiment_log, load_all
@@ -21,7 +22,7 @@ def saved(name: str) -> pd.DataFrame:
     return pd.read_csv(PROJ / "results" / f"{name}.csv")
 
 
-README, CARD, APP, LOG = map(page, ("README.md", "models/model_card.md", "app.py", "results/EXPERIMENT_LOG.md"))
+README, CARD, LOG = map(page, ("README.md", "models/model_card.md", "results/EXPERIMENT_LOG.md"))
 FIRST = saved("clean_eval_first_models").set_index(["model", "scored_on"])
 SAME, STEP = saved("clean_eval").set_index("model"), saved("clean_eval_same_step")
 FINAL, FINAL_WHOLE = SAME.loc["Frozen wav2vec2 + logistic head"], SAME.loc["Frozen wav2vec2, recordings kept whole"]
@@ -127,6 +128,25 @@ def test_model_card_gives_the_saved_scores():
     assert f"a random forest still gets {left.accuracy:.0f}% right" in CARD
 
 
+def test_model_card_gives_the_scores_on_the_outside_tests():
+    pytest.importorskip("av")
+    from src.robust.score import spread
+
+    clips, caught = saved("older_model_outside"), []
+    for dataset, name in (("In-the-Wild", "unseen"), ("DEEP-VOICE", "third")):
+        old, new = clips[clips["dataset"] == dataset].reset_index(drop=True), saved(f"robust/{name}_clips")
+        assert old["clip"].equals(new["clip"]) and old["fake"].equals(new["fake"])
+        fake = new["fake"] == 1
+        (hit, left_alone, balanced), (_, _, balanced_now) = [
+            (100 * called[fake].mean(), 100 * (~called)[~fake].mean(), 50 * (called[fake].mean() + (~called)[~fake].mean()))
+            for called in (old["fake_probability"] >= 0.5, new["score"] > 0)]
+        low, high = spread(new.assign(score=old["fake_probability"] - 0.5))
+        assert (f"| {dataset} | {len(old):,} | {hit:.1f}% | {left_alone:.1f}% | {balanced:.1f}% | {low}% to {high}% | "
+                f"{balanced_now:.1f}% |") in CARD
+        caught.append(hit)
+    assert "It catches {:.0f}% of the fakes in one outside test and {:.0f}% in another.".format(*caught) in CARD
+
+
 def test_model_card_says_where_the_clips_come_from():
     clips, source = files(), recordings()
     real, different = clips["label"] == "real", clips["copy"] == "no"
@@ -135,13 +155,6 @@ def test_model_card_says_where_the_clips_come_from():
     tool = clips["file"].str[:2]
     assert set(tool[~real & different]) == {"po", "el", "hg", "hu", "lv"}
     assert f"all {(tool == 'sp').sum()} of those clips are copies" in CARD
-
-
-def test_app_shows_the_saved_scores_of_the_older_model():
-    assert 'scores.loc["Frozen wav2vec2 + logistic head"]' in APP
-    assert 'scores.loc["Frozen wav2vec2, recordings kept whole"]' in APP
-    assert f"got all {BEFORE.right:.0f} of its test clips right" in APP
-    assert "python -m src.robust.check" in APP
 
 
 def test_reports_give_the_corrected_scores():

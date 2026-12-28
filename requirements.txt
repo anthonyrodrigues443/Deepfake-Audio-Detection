@@ -19,7 +19,7 @@ nbconvert>=7.0
 ipykernel>=6.29
 pyyaml>=6.0
 pytest>=8.0
-streamlit>=1.30
+streamlit>=1.66  # the first one whose tests can record a clip
 torch==2.11.0
 transformers==5.8.0  # src/robust calls its layers directly, and 5.27 returns something else
 safetensors==0.7.0

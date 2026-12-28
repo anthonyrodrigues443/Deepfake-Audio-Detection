@@ -3,11 +3,11 @@
 Runs two scenarios in fresh Python subprocesses (so module-level caches
 don't leak between runs):
 
-  Scenario A — no pre-warm (the demo's behaviour before commit 2a52de7):
+  Scenario A: no pre-warm (the demo's behaviour before commit 2a52de7):
       Fresh process. The first user request pays the full cold start
       (model load + first MPS shader compile). Subsequent requests are warm.
 
-  Scenario B — with pre-warm (current behaviour):
+  Scenario B: with pre-warm (the demo's behaviour until December 2026):
       Fresh process. App boot runs a dummy ``predict_array`` over 1.5 s of
       silence. The pre-warm cost is paid once, before any user request
       arrives; the first real user request lands on the warm path.

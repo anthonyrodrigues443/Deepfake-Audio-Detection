@@ -1,0 +1,5 @@
+[server]
+# The watcher opens every transformers module and fills the terminal with errors. With it off, restart the app after a change.
+fileWatcherType = "none"
+# Without this, the first start on a new computer waits for an email address.
+showEmailPrompt = false
