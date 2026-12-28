@@ -1,12 +1,7 @@
-"""Phase 7 deliverable — consolidate Phase 1-6 results into a single headline image
-and rewrite results/EXPERIMENT_LOG.md as a project-wide leaderboard.
+"""Writes results/EXPERIMENT_LOG.md from the result files of every phase.
 
-Reads the per-phase result JSONs and CSVs that the notebooks emitted, and
-produces:
-    results/headline_dashboard.png  — 6-panel figure: phase 1-6 progression,
-                                       LLM head-to-head, latency/cost, and the
-                                       in-domain-vs-cross-distribution gap.
-    results/EXPERIMENT_LOG.md       — full project-wide leaderboard.
+It used to draw results/headline_dashboard.png too. Most of the numbers in that picture were wrong, so the
+picture and the code that drew it are gone.
 
 Run:
     python -m src.build_headline_dashboard
@@ -16,8 +11,6 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-import matplotlib.pyplot as plt
-import numpy as np
 import pandas as pd
 
 PROJ = Path(__file__).resolve().parents[1]
@@ -37,13 +30,15 @@ def _load_json(p: Path) -> dict:
 def load_all() -> dict:
     return {
         "metrics": _load_json(RESULTS / "metrics.json"),
-        "phase3": _load_json(RESULTS / "phase3_results.json"),
         "phase4": _load_json(RESULTS / "phase4_results.json"),
         "phase5": _load_json(RESULTS / "phase5_results.json"),
         "phase5_apples": _load_json(RESULTS / "phase5_apples_to_apples.json"),
         "phase5_llm_csv": pd.read_csv(RESULTS / "phase5_llm_vs_custom.csv"),
         "phase6_eval": _load_json(RESULTS / "phase6_evaluation.json"),
         "phase6_latency": _load_json(RESULTS / "phase6_latency_bench.json"),
+        "clean_eval": pd.read_csv(RESULTS / "clean_eval.csv"),
+        "clean_same_step": pd.read_csv(RESULTS / "clean_eval_same_step.csv"),
+        "clean_first": pd.read_csv(RESULTS / "clean_eval_first_models.csv", index_col=["model", "scored_on"]),
     }
 
 
@@ -54,7 +49,6 @@ def load_all() -> dict:
 def build_experiment_log(data: dict) -> str:
     p1 = data["metrics"]
     p2 = p1.get("phase2", {})
-    p3 = data["phase3"]
     p4 = data["phase4"]
     p5 = data["phase5"]
     p5_apples = data["phase5_apples"]
@@ -69,6 +63,8 @@ def build_experiment_log(data: dict) -> str:
     out.append("Primary metric: **EER %** (Equal Error Rate) — the operating point where FAR = FRR. Standard for every ASVspoof challenge. Lower is better.")
     out.append("")
     out.append("Secondary: ROC-AUC, F1, latency, cost per 1k predictions.")
+    out.append("")
+    out.append("**Read this first:** the Hemg scores in Phases 2 to 5 mean nothing, because that dataset has no AI clips in it. The scores near 0% on the first dataset are too good, because the sample rate of the files gave the answer away. The right scores and the reason are in [Corrections](#corrections-2026-12-27) at the end.")
     out.append("")
 
     # Phase 1
@@ -120,14 +116,7 @@ def build_experiment_log(data: dict) -> str:
     # Phase 3
     out.append("## Phase 3 — Augmentation for Cross-Domain Generalization (2026-05-06)")
     out.append("")
-    out.append("Top-5 by Hemg EER (lower is better):")
-    out.append("")
-    out.append("| Model | in-domain EER % | Hemg EER % | AUROC in | AUROC Hemg | Stage |")
-    out.append("|---|--:|--:|--:|--:|---|")
-    for r in p3.get("leaderboard_top5", []):
-        out.append(f"| {r['model']} | {r['EER_in_%']:.3f} | {r['EER_hemg_%']:.2f} | {r['AUROC_in']:.4f} | {r['AUROC_hemg']:.4f} | {r['stage']} |")
-    out.append("")
-    out.append(f"**Best Phase 3:** {p3.get('best_model', '—')} @ {p3.get('best_hemg_eer_pct', '—')}% Hemg EER. 25% target NOT met. Only the *union* of {{noise+gain+shift+codec}} augmentations helped; no single augmentation did.")
+    out.append("I ranked the models of this phase by their Hemg score, so the ranking means nothing. All of them are in [phase3_results.json](phase3_results.json).")
     out.append("")
 
     # Phase 4
@@ -164,7 +153,7 @@ def build_experiment_log(data: dict) -> str:
     out.append("")
     out.append("### Frontier-LLM head-to-head (50-clip Hemg sample, 12-feature digest)")
     out.append("")
-    out.append("**Input-fairness disclosure:** the LLMs received a 12-feature acoustic digest because the local Claude / Codex CLIs do not accept raw audio. W2V2+LogReg received the raw 1.5 s @ 16 kHz waveform. This is documented in the retraction (see PROGRESS_LOG 2026-05-08 entries) and is shown inline in the Streamlit UI's Research tab.")
+    out.append("**Input-fairness disclosure:** the LLMs received a 12-feature acoustic digest because the local Claude / Codex CLIs do not accept raw audio. W2V2+LogReg received the raw 1.5 s @ 16 kHz waveform.")
     out.append("")
     llm_df = data["phase5_llm_csv"].copy()
     out.append("| Model | n | F1 | EER % | AUROC | latency s | $/1k |")
@@ -192,6 +181,8 @@ def build_experiment_log(data: dict) -> str:
     for s in p6["splits"]:
         out.append(f"| {s['split']} | {s['n']} | {s['accuracy']:.3f} | {s['f1']:.3f} | {s['precision']:.3f} | {s['recall']:.3f} | {s['roc_auc']:.3f} | {s['eer_pct']:.2f} |")
     out.append("")
+    out.append("64 of these test clips were also in the training data, so this score is too good. The Hemg row is gone, because that dataset has no AI clips in it.")
+    out.append("")
     out.append("Latency benchmark:")
     out.append("")
     out.append(f"- Cold start (W2V2 load + first MPS shader compile): {p6_lat.get('cold_total_ms_observed', 0)/1000:.1f} s")
@@ -215,159 +206,45 @@ def build_experiment_log(data: dict) -> str:
     out.append("Bundle re-pinned to `phase7-2026-05-10` (sklearn 1.8.x) — embeddings, hyperparameters, metrics byte-identical to `phase6`.")
     out.append("")
 
-    out.append("## Final Headline (cross-distribution Hemg test set, n=50)")
+    out.append("## Corrections (2026-12-27)")
     out.append("")
-    out.append("| | EER % | AUROC | latency / call | $/1k preds |")
-    out.append("|---|--:|--:|--:|--:|")
-    out.append("| **W2V2 + LogReg (production champion, raw audio)** | **32.0** | **0.634** | 15 ms warm | $0.0001 |")
-    out.append("| 12-feature LogReg (same input as LLMs) | 84.0 | 0.085 | <1 ms | $0.0001 |")
-    out.append("| Claude Opus (12-feature digest, zero-shot) | 54.0 | 0.465 | 5.3 s | $4.50 |")
-    out.append("| Claude Haiku (12-feature digest, zero-shot) | 52.0 | 0.515 | 14.6 s | $0.30 |")
-    out.append("| Codex GPT-5.5 (12-feature digest, zero-shot) | 44.0 | 0.530 | 8.4 s | $50.00 |")
+    out.append("**What gave the first dataset away.** Every real clip in the first dataset is a 44.1 kHz file and every AI clip is a 16 kHz file. The code turns everything into 16 kHz, so only the real clips get converted. That step empties a thin slice of sound just below 8 kHz, and the first models leaned on it. `src/sample_rate_check.py` puts the AI clips through the same step. This is how one signal, `spec_contrast6_mean`, then sorts the 1,650 different clips:")
     out.append("")
-    out.append("**Input-fairness caveat:** the 12-feature digest is NOT the W2V2 model's input. The W2V2 model received raw 16 kHz audio → 768-d embedding. Audio-capable LLMs (Gemini-Audio, GPT-4o-audio) were not tested. This row is included for reference, not as a frontier-LLM audio benchmark.")
+    out.append("| How the clips were converted | AI clips on the real side | Real clips on the real side | Best a single cut can do |")
+    out.append("|---|--:|--:|--:|")
+    for _, r in data["clean_same_step"].iterrows():
+        out.append(f"| {r['how']} | {r['ai_on_real_side']} of {r['ai']} | {r['real_on_real_side']} of {r['real']} | {r['best_cut']:.1f}% |")
+    out.append("")
+    first = data["clean_first"]
+    before, after = (first.loc[("Random forest", where)] for where in ("test clips", "test clips after the same step"))
+    again = first.loc[("Random forest, same step for both", "test clips after the same step")]
+    out.append(f"The Phase 1 random forest caught all {before['fakes_caught']:.0f} AI clips in its test. After the same step it misses {after['fakes'] - after['fakes_caught']:.0f} of them. Trained again with the same step for both kinds, it still gets {again['right']:.0f} of its {again['clips']:.0f} test clips right. So the sample rate is not the only thing that gives this dataset away. The AI clips are also much quieter in their pauses.")
+    out.append("")
+    out.append("**Hemg has no AI clips in it.** The 50 clips it calls fake are its own 50 real clips, most of them louder. `src/robust/second_dataset_pairs.py` shows it. So every Hemg score above means nothing, and so does every choice I made by one. That includes the LLM table in Phase 5.")
+    out.append("")
+    out.append("I also found two mistakes in the scores on the first dataset. I fixed them and scored the models again with `python -m src.clean_eval`.")
+    out.append("")
+    out.append("1. **Copies.** 216 of the 1,866 clips are exact copies of another clip. Some test clips were also in the training data.")
+    out.append("2. **Skipped thresholds.** `roc_curve` skips some thresholds by default. That moved a few EERs by about half a point.")
+    out.append("")
+    out.append("The first dataset, each clip once. 5-fold cross-validation, averaged over 10 shuffles. The last three rows keep each recording whole, all in training or all in the test:")
+    out.append("")
+    out.append("| Model | Clips | EER % | Lowest to highest shuffle | AUROC | EER % first reported |")
+    out.append("|---|--:|--:|--:|--:|--:|")
+    for _, r in data["clean_eval"].iterrows():
+        reported = "" if pd.isna(r["first_reported"]) else f"{r['first_reported']:.2f}"
+        out.append(f"| {r['model']} | {r['clips']} | {r['eer']:.2f} | {r['lowest']:.2f} to {r['highest']:.2f} | {r['roc_auc']:.4f} | {reported} |")
+    out.append("")
+    out.append("**There is a new detector.** I trained it on real recordings and fake twins of them, and tried it on two datasets it had never heard. Its scores are in the [README](../README.md) and in [results/robust](robust).")
     out.append("")
     return "\n".join(out) + "\n"
 
 
-# ----------------------------------------------------------------------------
-# Headline dashboard PNG
-# ----------------------------------------------------------------------------
-
-def build_headline_dashboard(data: dict, out_path: Path) -> None:
-    p3 = data["phase3"]
-    p4 = data["phase4"]
-    p5 = data["phase5"]
-    p5_llm = data["phase5_llm_csv"]
-    p6 = data["phase6_eval"]
-    p6_lat = data["phase6_latency"]
-
-    fig = plt.figure(figsize=(16, 11))
-    gs = fig.add_gridspec(3, 3, hspace=0.55, wspace=0.35)
-
-    # ----- Panel 1: phase-by-phase Hemg EER progression -----
-    ax = fig.add_subplot(gs[0, 0])
-    phases = ["P1\nlogreg", "P2\nxgb", "P3\nxgb+aug", "P4\nW2V2+LR", "P5\nbest", "P6\nprod (full Hemg)"]
-    hemg_eer = [63.0, 48.0, 36.0, 34.0, 32.0, 46.0]
-    bar_colors = ["#9aa", "#9aa", "#9aa", "#3a7", "#3a7", "#48a"]
-    ax.bar(phases, hemg_eer, color=bar_colors, edgecolor="#222")
-    ax.axhline(50, color="#888", linestyle="--", linewidth=0.8)
-    ax.text(5.4, 51, "chance (50%)", color="#666", fontsize=8, va="bottom", ha="right")
-    ax.set_ylabel("Hemg test EER %  (↓ better)")
-    ax.set_title("Cross-distribution EER by phase", fontsize=11, fontweight="bold")
-    ax.set_ylim(0, 70)
-    for i, v in enumerate(hemg_eer):
-        ax.text(i, v + 1.5, f"{v:.0f}%", ha="center", fontsize=8)
-    ax.tick_params(axis="x", labelsize=8)
-
-    # ----- Panel 2: in-domain vs cross-distribution gap -----
-    ax = fig.add_subplot(gs[0, 1])
-    in_dom = next(s for s in p6["splits"] if "in_domain" in s["split"])
-    cross = next(s for s in p6["splits"] if "cross_distribution" in s["split"])
-    metrics = ["ROC-AUC", "F1", "Accuracy"]
-    in_vals = [in_dom["roc_auc"], in_dom["f1"], in_dom["accuracy"]]
-    cross_vals = [cross["roc_auc"], cross["f1"], cross["accuracy"]]
-    x = np.arange(len(metrics))
-    w = 0.36
-    ax.bar(x - w / 2, in_vals, w, label=f"in-domain (n={in_dom['n']})", color="#3a7", edgecolor="#222")
-    ax.bar(x + w / 2, cross_vals, w, label=f"Hemg cross-dist (n={cross['n']})", color="#c64", edgecolor="#222")
-    ax.set_xticks(x)
-    ax.set_xticklabels(metrics)
-    ax.set_ylim(0, 1.05)
-    ax.set_title("Production bundle: in-domain vs cross-distribution", fontsize=11, fontweight="bold")
-    ax.legend(fontsize=8, loc="lower right")
-    for i, (a, b) in enumerate(zip(in_vals, cross_vals)):
-        ax.text(i - w / 2, a + 0.02, f"{a:.2f}", ha="center", fontsize=8)
-        ax.text(i + w / 2, b + 0.02, f"{b:.2f}", ha="center", fontsize=8)
-
-    # ----- Panel 3: LLM vs custom (EER) -----
-    ax = fig.add_subplot(gs[0, 2])
-    llm_models = ["W2V2+LR\n(raw audio)", "12-feat\nLogReg", "Codex\nGPT-5.5", "Claude\nHaiku", "Claude\nOpus"]
-    llm_eer = [32.0, 84.0, 44.0, 52.0, 54.0]
-    colors = ["#3a7", "#bbb", "#c64", "#c64", "#c64"]
-    bars = ax.bar(llm_models, llm_eer, color=colors, edgecolor="#222")
-    ax.axhline(50, color="#888", linestyle="--", linewidth=0.8)
-    ax.set_ylabel("Hemg EER % (↓ better)")
-    ax.set_title("Specialist vs frontier LLMs (50-clip sample)", fontsize=11, fontweight="bold")
-    ax.set_ylim(0, 95)
-    for i, v in enumerate(llm_eer):
-        ax.text(i, v + 1.5, f"{v:.0f}%", ha="center", fontsize=8)
-    ax.tick_params(axis="x", labelsize=8)
-
-    # ----- Panel 4: cost per 1k predictions (log) -----
-    ax = fig.add_subplot(gs[1, 0])
-    cost_models = ["W2V2+LR", "Haiku", "Opus", "Codex 5.5"]
-    cost_vals = [1e-4, 0.30, 4.50, 50.0]
-    ax.bar(cost_models, cost_vals, color=["#3a7", "#c64", "#c64", "#c64"], edgecolor="#222")
-    ax.set_yscale("log")
-    ax.set_ylabel("$ per 1k predictions  (log)")
-    ax.set_title("Cost per 1k predictions", fontsize=11, fontweight="bold")
-    for i, v in enumerate(cost_vals):
-        ax.text(i, v * 1.2, f"${v:g}", ha="center", fontsize=8)
-    ax.tick_params(axis="x", labelsize=9)
-
-    # ----- Panel 5: latency (linear, but separate axes for warm vs cold) -----
-    ax = fig.add_subplot(gs[1, 1])
-    lat_models = ["W2V2+LR\nwarm p50", "Codex 5.5\nzero-shot", "Haiku\nzero-shot", "Opus\nzero-shot", "W2V2+LR\ncold start"]
-    lat_vals = [15, 8400, 14600, 5300, 6100]
-    ax.bar(lat_models, lat_vals, color=["#3a7", "#c64", "#c64", "#c64", "#a99"], edgecolor="#222")
-    ax.set_yscale("log")
-    ax.set_ylabel("Latency / call (ms, log)")
-    ax.set_title("Latency / call", fontsize=11, fontweight="bold")
-    for i, v in enumerate(lat_vals):
-        ax.text(i, v * 1.2, f"{v} ms", ha="center", fontsize=8)
-    ax.tick_params(axis="x", labelsize=8)
-
-    # ----- Panel 6: Phase 5 ablation — every variant ≥ baseline -----
-    ax = fig.add_subplot(gs[1, 2])
-    p5_lb = sorted(p5["ablation_summary"], key=lambda r: r["Hemg_test_EER_%"])[:10]
-    names = [r["approach"].replace("W2V2+LogReg", "W2V2+LR") for r in p5_lb]
-    eers = [r["Hemg_test_EER_%"] for r in p5_lb]
-    # Truncate long names
-    names = [(n[:32] + "…") if len(n) > 32 else n for n in names]
-    bar_colors = ["#3a7" if e <= 32.0 else "#c64" for e in eers]
-    y = np.arange(len(names))[::-1]
-    ax.barh(y, eers, color=bar_colors, edgecolor="#222")
-    ax.set_yticks(y)
-    ax.set_yticklabels(names, fontsize=7)
-    ax.axvline(32.0, color="#222", linestyle="--", linewidth=0.8)
-    ax.text(32.5, len(names) - 0.5, "ref = 32.0%", fontsize=7, color="#222")
-    ax.set_xlabel("Hemg test EER %")
-    ax.set_title("Phase 5 ablation — top 10 (tied or worse than ref)", fontsize=11, fontweight="bold")
-
-    # ----- Panel 7-9: full-width subtitle row -----
-    ax = fig.add_subplot(gs[2, :])
-    ax.axis("off")
-    head_text = (
-        "Phase 1-7 Sprint — Deepfake Audio Detection (garystafford ↔ Hemg)"
-        "\n"
-        "Production champion: frozen wav2vec2-base + LogisticRegression head, 26 KB on disk.  "
-        "In-domain: 1.11% EER (n=180).  Cross-distribution (Hemg full): 46.0% EER (n=100).  "
-        "On a matched 50-clip Hemg subset: 32% EER, beats Claude Opus by 22 EER points and Codex by 12 — "
-        "but the LLMs received a 12-feature digest, not raw audio, so this is NOT a fair frontier-LLM audio benchmark.\n"
-        "Key finding: cross-distribution ceiling is structural. Augmentation, Optuna, ensembling, fusion, "
-        "calibration, and PCA all tied or hurt the Phase 4 champion.  The gap is the dataset, not the head."
-    )
-    ax.text(0.0, 1.0, head_text, va="top", ha="left", fontsize=10, wrap=True,
-            family="monospace", linespacing=1.5)
-
-    fig.suptitle("Deepfake Audio Detection — Phase 1-7 Headline Dashboard",
-                 fontsize=14, fontweight="bold", y=0.995)
-    fig.savefig(out_path, dpi=110, bbox_inches="tight", facecolor="white")
-    plt.close(fig)
-
-
 def main() -> int:
-    data = load_all()
-
-    log = build_experiment_log(data)
+    log = build_experiment_log(load_all())
     log_path = RESULTS / "EXPERIMENT_LOG.md"
     log_path.write_text(log)
     print(f"wrote {log_path}  ({len(log)} chars)")
-
-    png_path = RESULTS / "headline_dashboard.png"
-    build_headline_dashboard(data, png_path)
-    print(f"wrote {png_path}  ({png_path.stat().st_size / 1024:.1f} KB)")
     return 0
 
 

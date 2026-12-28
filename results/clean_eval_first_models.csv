@@ -1,0 +1,7 @@
+model,scored_on,trained_on,clips,right,fakes_caught,fakes,real_called_fake,eer,roc_auc,right_low,right_high,fakes_caught_low,fakes_caught_high,real_called_fake_low,real_called_fake_high
+Random forest,test clips,1119,374,374,187,187,0,0.0,1.0,373,374,186,187,0,0
+Random forest,test clips after the same step,1119,374,254,67,187,0,2.4064,0.9955,229,270,42,83,0,0
+"Random forest, same step for both",test clips after the same step,1119,374,366,183,187,4,2.139,0.9962,366,367,183,183,3,4
+Logistic regression,test clips,1119,374,374,187,187,0,0.0,1.0,374,374,187,187,0,0
+Logistic regression,test clips after the same step,1119,374,333,146,187,0,3.2086,0.9957,333,333,146,146,0,0
+"Logistic regression, same step for both",test clips after the same step,1119,374,366,184,187,5,2.6738,0.9979,366,366,184,184,5,5

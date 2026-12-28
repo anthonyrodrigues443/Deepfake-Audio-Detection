@@ -1,4 +1,7 @@
 # Phase 2: Multi-model Experiment — Breaking the Codec Shortcut
+
+> **Correction (December 2026):** Every Hemg score in this report is void. That dataset has no AI clips in it. Its 50 "fakes" are its own 50 real clips, most of them louder. So nothing here shows how a model does on new recordings. 51 of the 374 test clips also have an exact copy in the training data. The main shortcut is not a codec. It is [the sample rate of the files](../README.md#how-i-found-the-false-score). See [what I corrected](../README.md#what-i-corrected-from-may).
+
 **Date:** 2026-05-05 (Tue)
 **Session:** 2 of 7
 **Author:** Anthony
@@ -44,7 +47,7 @@ F1 / precision / recall at the EER threshold (chosen on val).
 | Source                  | `garystafford/deepfake-audio-detection`   | `Hemg/Deepfake-Audio-Dataset`  |
 | Total samples           | 1,866                                     | 100                            |
 | Class balance           | 933 / 933                                 | 50 / 50                        |
-| Sample rate             | 44.1 kHz                                  | 44.1 kHz                       |
+| Sample rate             | 44.1 kHz real, 16 kHz AI (corrected December 2026) | 44.1 kHz              |
 | Mean clip duration      | ~5 s                                      | 10 s                           |
 | Used for                | Phase 1+2 train/val/test (60/20/20, seed=42) | Phase 2.5 cross-domain test only |
 

@@ -32,6 +32,14 @@ def test_eer_known_case():
     assert thr is not None
 
 
+def test_eer_looks_at_every_threshold():
+    # roc_curve skips some thresholds by default. Here that would give 12.5% instead of 25%.
+    y = np.array([0, 1, 1, 1, 1, 0, 0, 0])
+    s = np.array([0.9, 0.8, 0.7, 0.6, 0.5, 0.4, 0.3, 0.2])
+    eer, _ = compute_eer(y, s)
+    assert eer == 0.25
+
+
 def test_metrics_at_threshold():
     y = np.array([0, 0, 1, 1])
     s = np.array([0.1, 0.4, 0.6, 0.9])

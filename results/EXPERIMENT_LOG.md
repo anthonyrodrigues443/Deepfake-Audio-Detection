@@ -6,6 +6,8 @@ Primary metric: **EER %** (Equal Error Rate) — the operating point where FAR =
 
 Secondary: ROC-AUC, F1, latency, cost per 1k predictions.
 
+**Read this first:** the Hemg scores in Phases 2 to 5 mean nothing, because that dataset has no AI clips in it. The scores near 0% on the first dataset are too good, because the sample rate of the files gave the answer away. The right scores and the reason are in [Corrections](#corrections-2026-12-27) at the end.
+
 ## Phase 1 — Handcrafted Baselines on garystafford (2026-05-04)
 
 303-dim feature vector (MFCC + spectral + prosody). In-domain test set, n=374.
@@ -60,12 +62,7 @@ Secondary: ROC-AUC, F1, latency, cost per 1k predictions.
 
 ## Phase 3 — Augmentation for Cross-Domain Generalization (2026-05-06)
 
-Top-5 by Hemg EER (lower is better):
-
-| Model | in-domain EER % | Hemg EER % | AUROC in | AUROC Hemg | Stage |
-|---|--:|--:|--:|--:|---|
-
-**Best Phase 3:** — @ —% Hemg EER. 25% target NOT met. Only the *union* of {noise+gain+shift+codec} augmentations helped; no single augmentation did.
+I ranked the models of this phase by their Hemg score, so the ranking means nothing. All of them are in [phase3_results.json](phase3_results.json).
 
 ## Phase 4 — Tuning + Stacking + Frozen W2V2 (2026-05-07)
 
@@ -112,7 +109,7 @@ Leaderboard:
 
 ### Frontier-LLM head-to-head (50-clip Hemg sample, 12-feature digest)
 
-**Input-fairness disclosure:** the LLMs received a 12-feature acoustic digest because the local Claude / Codex CLIs do not accept raw audio. W2V2+LogReg received the raw 1.5 s @ 16 kHz waveform. This is documented in the retraction (see PROGRESS_LOG 2026-05-08 entries) and is shown inline in the Streamlit UI's Research tab.
+**Input-fairness disclosure:** the LLMs received a 12-feature acoustic digest because the local Claude / Codex CLIs do not accept raw audio. W2V2+LogReg received the raw 1.5 s @ 16 kHz waveform.
 
 | Model | n | F1 | EER % | AUROC | latency s | $/1k |
 |---|--:|--:|--:|--:|--:|--:|
@@ -137,7 +134,8 @@ Production evaluation (threshold = 0.5):
 | Split | n | accuracy | F1 | precision | recall | ROC-AUC | EER % |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | garystafford_test_in_domain | 180 | 0.989 | 0.989 | 0.989 | 0.989 | 0.999 | 1.11 |
-| hemg_full_cross_distribution | 100 | 0.520 | 0.652 | 0.511 | 0.900 | 0.559 | 46.00 |
+
+64 of these test clips were also in the training data, so this score is too good. The Hemg row is gone, because that dataset has no AI clips in it.
 
 Latency benchmark:
 
@@ -159,15 +157,37 @@ Pytest suite expanded to **33 passing tests** (1 optional skipped):
 
 Bundle re-pinned to `phase7-2026-05-10` (sklearn 1.8.x) — embeddings, hyperparameters, metrics byte-identical to `phase6`.
 
-## Final Headline (cross-distribution Hemg test set, n=50)
+## Corrections (2026-12-27)
 
-| | EER % | AUROC | latency / call | $/1k preds |
-|---|--:|--:|--:|--:|
-| **W2V2 + LogReg (production champion, raw audio)** | **32.0** | **0.634** | 15 ms warm | $0.0001 |
-| 12-feature LogReg (same input as LLMs) | 84.0 | 0.085 | <1 ms | $0.0001 |
-| Claude Opus (12-feature digest, zero-shot) | 54.0 | 0.465 | 5.3 s | $4.50 |
-| Claude Haiku (12-feature digest, zero-shot) | 52.0 | 0.515 | 14.6 s | $0.30 |
-| Codex GPT-5.5 (12-feature digest, zero-shot) | 44.0 | 0.530 | 8.4 s | $50.00 |
+**What gave the first dataset away.** Every real clip in the first dataset is a 44.1 kHz file and every AI clip is a 16 kHz file. The code turns everything into 16 kHz, so only the real clips get converted. That step empties a thin slice of sound just below 8 kHz, and the first models leaned on it. `src/sample_rate_check.py` puts the AI clips through the same step. This is how one signal, `spec_contrast6_mean`, then sorts the 1,650 different clips:
 
-**Input-fairness caveat:** the 12-feature digest is NOT the W2V2 model's input. The W2V2 model received raw 16 kHz audio → 768-d embedding. Audio-capable LLMs (Gemini-Audio, GPT-4o-audio) were not tested. This row is included for reference, not as a frontier-LLM audio benchmark.
+| How the clips were converted | AI clips on the real side | Real clips on the real side | Best a single cut can do |
+|---|--:|--:|--:|
+| As my project does it | 3 of 720 | 929 of 930 | 99.8% |
+| AI clips turned into 44.1 kHz first | 716 of 720 | 929 of 930 | 62.1% |
+| Real clips converted by ffmpeg | 3 of 720 | 120 of 930 | 59.8% |
+
+The Phase 1 random forest caught all 187 AI clips in its test. After the same step it misses 120 of them. Trained again with the same step for both kinds, it still gets 366 of its 374 test clips right. So the sample rate is not the only thing that gives this dataset away. The AI clips are also much quieter in their pauses.
+
+**Hemg has no AI clips in it.** The 50 clips it calls fake are its own 50 real clips, most of them louder. `src/robust/second_dataset_pairs.py` shows it. So every Hemg score above means nothing, and so does every choice I made by one. That includes the LLM table in Phase 5.
+
+I also found two mistakes in the scores on the first dataset. I fixed them and scored the models again with `python -m src.clean_eval`.
+
+1. **Copies.** 216 of the 1,866 clips are exact copies of another clip. Some test clips were also in the training data.
+2. **Skipped thresholds.** `roc_curve` skips some thresholds by default. That moved a few EERs by about half a point.
+
+The first dataset, each clip once. 5-fold cross-validation, averaged over 10 shuffles. The last three rows keep each recording whole, all in training or all in the test:
+
+| Model | Clips | EER % | Lowest to highest shuffle | AUROC | EER % first reported |
+|---|--:|--:|--:|--:|--:|
+| Frozen wav2vec2 + logistic head | 606 | 2.21 | 1.65 to 2.97 | 0.9948 | 1.11 |
+| Random forest, all 303 signals | 1650 | 0.07 | 0.00 to 0.12 | 1.0000 | 0.00 |
+| XGBoost, all but spectral contrast | 1650 | 1.71 | 1.39 to 1.82 | 0.9984 | 1.07 |
+| XGBoost, spectral contrast only | 1650 | 0.21 | 0.00 to 0.42 | 0.9999 | 0.00 |
+| XGBoost, prosody only | 1650 | 28.79 | 27.88 to 29.58 | 0.7893 | 22.73 |
+| Frozen wav2vec2, recordings kept whole | 606 | 4.19 | 3.63 to 4.95 | 0.9888 |  |
+| Random forest, recordings kept whole | 1650 | 0.39 | 0.25 to 0.55 | 0.9999 |  |
+| Random forest, recordings kept whole, same step for both | 1650 | 5.83 | 5.10 to 6.37 | 0.9769 |  |
+
+**There is a new detector.** I trained it on real recordings and fake twins of them, and tried it on two datasets it had never heard. Its scores are in the [README](../README.md) and in [results/robust](robust).
 

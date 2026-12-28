@@ -1,0 +1,5 @@
+dataset,remade_by,real_middle,fake_middle,real_changes_more_in_pairs_percent
+In-the-Wild,Vocos,9.9,8.95,67.09
+In-the-Wild,HiFi-GAN,10.27,8.2,85.71
+DEEP-VOICE,Vocos,8.96,8.15,65.18
+DEEP-VOICE,HiFi-GAN,9.49,8.26,80.2

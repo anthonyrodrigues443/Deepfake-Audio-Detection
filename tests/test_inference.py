@@ -65,27 +65,6 @@ def test_inference_reproduces_in_domain_phase6_numbers():
     assert eer * 100 < 2.0, f"in-domain EER drifted: {eer*100:.2f}%"
 
 
-def test_inference_reproduces_cross_distribution_phase6_numbers():
-    """Hemg full-100 cross-distribution. Phase 6 reference: ROC 0.559, EER 46%.
-    The narrow band catches both 'leak' regressions (ROC jumps) and 'broken'
-    regressions (ROC collapses to anti-predictive)."""
-    bundle = _requires_bundle()
-    Xhg_p = RESULTS / "phase4_w2v2_hemg.npy"
-    yhg_p = RESULTS / "phase4_y_hemg.npy"
-    _requires_phase4_arrays(Xhg_p, yhg_p)
-
-    head = bundle["head"]
-    Xhg, yhg = np.load(Xhg_p), np.load(yhg_p)
-    assert Xhg.shape == (100, 768)
-    proba = head.predict_proba(Xhg)[:, 1]
-    auc = roc_auc_score(yhg, proba)
-    eer, _ = compute_eer(yhg, proba)
-
-    # Reference Phase 6: ROC=0.559, EER=46%. Tolerance ±0.05 ROC, ±5 EER points.
-    assert 0.45 <= auc <= 0.70, f"Hemg ROC out of band: {auc:.4f}"
-    assert 35.0 <= eer * 100 <= 55.0, f"Hemg EER out of band: {eer*100:.2f}%"
-
-
 # ----------------------------------------------------------------------------
 # evaluate.py contract
 # ----------------------------------------------------------------------------

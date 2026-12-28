@@ -1,77 +1,80 @@
-# Model Card — Deepfake Audio Detection (Phase 6 production)
+# Model card: the older model (May 2026)
 
-**Status:** Phase 6 production artifact (2026-05-09). Champion selected from a 5-phase research sprint. Supersedes the Phase 1 baseline card.
+This card is about my older model. The app (`streamlit run app.py`) and `python -m src.predict` run it, after `python -m src.train` has made its file. To check a clip, use the new detector instead: `python -m src.robust.check clip.wav`. The [README](../README.md) says how well that one does and where it fails.
 
-## Model details
-- **Architecture:** frozen `facebook/wav2vec2-base` encoder → mean-pooled 768-d → `StandardScaler` → `LogisticRegression(C=1.0, max_iter=1000)`.
-- **Total trainable params:** 769 (768 weights + 1 bias on the LogReg head). The encoder is frozen.
-- **Artifact:** `models/w2v2_logreg_champion.joblib` (~26 KB — head only; encoder downloaded at first use from Hugging Face).
-- **Input contract:** mono float32 PCM, 16 kHz, 1.5 s window. Longer clips are truncated to first 1.5 s; shorter clips are zero-padded.
-- **Output:** scalar probability `p(fake) ∈ [0, 1]`.
+The older model tries to tell if the voice in a short clip is real or AI. It does well on the dataset it was trained on. I have no valid score for it on any other recordings.
 
-## How it was selected
-Phases 1-5 compared 14 distinct approaches (LogReg, RF, XGBoost, LightGBM, TinyMelCNN, single + combo audio augmentation, Optuna-tuned XGB, frozen W2V2 + LogReg, stacking, late fusion with handcrafted features, PCA at 5 dimensionalities, isotonic, Platt, temperature, hybrid blends with frontier LLMs).
+## What it is
 
-**The W2V2+LogReg combination won by 14 EER points cross-distribution** over the next-best handcrafted-feature pipeline. No advanced post-hoc trick (Phase 5) moved the cross-distribution number — every variant tied or hurt. That is the structural ceiling for this dataset / encoder pair.
+- `facebook/wav2vec2-base`, a speech model that I did not retrain. Its output is averaged into 768 numbers per clip.
+- A `StandardScaler` and a logistic regression (`C=1.0`) read those numbers. That is the only part I trained. It has 768 weights and one bias.
+- The trained part is saved as `models/w2v2_logreg_champion.joblib`, about 26 KB. The file is not in the repo. `python -m src.train` makes it from the saved features.
+- It takes mono sound at 16 kHz and only uses the first 1.5 seconds. Shorter clips are filled up with silence.
+- It gives a number from 0 to 1. Higher means more likely AI.
 
-## Intended use
-- **Research demo** of frozen self-supervised speech encoders for synthetic-speech detection.
-- **Educational reference** for an end-to-end audio deepfake pipeline (training data quality investigation → multiple models → augmentation → tuning → ablation → production).
-- **Not** intended for forensic or legal-evidence use. **Not** intended for any decision with material consequences for an individual whose voice is the input.
+I picked this model in May 2026 by its error on a second dataset. That dataset has no AI clips in it, so the choice means nothing. I kept the model because the app is built on it.
+
+## Scores
+
+| Tested on | Clips | EER | ROC-AUC | Right |
+|---|---:|---:|---:|---:|
+| Its own dataset, each clip once | 606 | 2.2% | 0.995 | 97.8% |
+| Its own dataset, recordings kept whole | 606 | 4.2% | 0.989 | 95.6% |
+
+EER is the error rate at the cut-off where the model misses AI clips as often as it blames real ones. Lower is better, and 50% is guessing.
+
+Both rows use 5-fold cross-validation, averaged over 10 shuffles. Many clips are cut from the same recording. The second row keeps each recording whole, all in training or all in the test, so it is the fairer number. `python -m src.clean_eval` makes both.
+
+The saved file is a little different. It is trained on the 500 clips I picked in May, and some of those are copies.
 
 ## Training data
-- **Source:** `garystafford/deepfake-audio-detection` (Hugging Face), 1,866 clips, balanced 933 real / 933 fake.
-- **Subset for the production head:** the same Phase 4 stratified subset (500 train / 180 in-domain test, seed=42).
-- **Cross-distribution evaluation:** 100-clip Hemg/Deepfake-Audio-Dataset hold-out (50 clips reserved for headline LLM head-to-head in Phase 5).
-- **License:** see the dataset cards on Hugging Face.
 
-## Evaluation results (production bundle, threshold = 0.5)
+- The clips come from [garystafford/deepfake-audio-detection](https://huggingface.co/datasets/garystafford/deepfake-audio-detection). It has 1,866 clips in English, 933 real and 933 AI.
+- 216 of them are exact copies of another clip. Without copies there are 930 real clips and 720 AI clips.
+- All the real clips were cut from 14 YouTube recordings. The AI clips came from Amazon Polly, ElevenLabs, Kokoro, Hume and Luvvoice. The dataset names Speechify too, but all 211 of those clips are copies of other AI clips.
+- Every real clip is a 44.1 kHz file and every AI clip is a 16 kHz file. I turn everything into 16 kHz, so only the real clips get converted. That step empties a thin slice of sound just below 8 kHz. My first models leaned on it, and the [README](../README.md#how-i-found-the-false-score) shows the test.
+- In May I picked 500 training clips and 180 test clips from the same rows. 57 test clips were the very same rows, and 7 more were exact copies. So the model had trained on 64 of its 180 test clips. The 1.11% EER I first reported comes from that test.
 
-| split | n | accuracy | F1 | precision | recall | ROC-AUC | EER % |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| garystafford in-domain test | 180 | 0.989 | 0.989 | 0.989 | 0.989 | 0.999 | 1.11 |
-| Hemg cross-distribution (full) | 100 | 0.520 | 0.652 | 0.510 | 0.900 | 0.559 | 46.00 |
+In May I also tested on [Hemg/Deepfake-Audio-Dataset](https://huggingface.co/datasets/Hemg/Deepfake-Audio-Dataset). Every score from there is void. Its 50 "fakes" are its own 50 real clips, most of them louder. `src/robust/second_dataset_pairs.py` shows it.
 
-The headline Phase 5 cross-distribution number (32% Hemg test EER on a 50-clip subset) is reproduced separately on the same subset; the full 100-clip Hemg set shown here is closer to the operational reality.
+## What it must not be used for
 
-## Inference performance
+- Do not use it to decide if a real recording is fake.
+- Do not use it as evidence, in court or anywhere else.
+- Do not use it for any decision about a person, such as blocking a caller or checking who someone is.
 
-| metric | value |
+It is fine for learning. It shows how easy a good score on one dataset can be.
+
+## Limits
+
+- I do not know what this model listens for. It was trained on the same files as my first models, and I have not tested if it leans on the sample rate too.
+- The sample rate is not the only thing that gives this dataset away. With the same step for both kinds and each recording kept whole, a random forest still gets 94% right. One part of it is the loudness. The AI clips are much quieter in their pauses, and one cut on that alone gets 88% balanced accuracy.
+- It only hears the first 1.5 seconds. For longer clips you would have to cut them up and score each part.
+- It was only trained on English.
+- I have not tested what happens when someone tries to fool it on purpose.
+- The app also shows voice signals such as jitter and shimmer. They hardly differ between the real and AI clips in this dataset, so do not read anything into them.
+
+## The LLM comparison
+
+In May I said this model beats Claude Opus. That claim is void, because all the clips I compared them on came from the second dataset.
+
+## Speed
+
+I measured this in May 2026 on a Mac with Apple Silicon.
+
+| | |
 |---|--:|
-| Cold start (first call, includes W2V2 model load + first MPS shader compile) | ~6.1 s |
-| Warm latency p50 / p95 (encode + classify) | 15.2 ms / 17.1 ms |
-| Classify-only latency (LogReg head over 768-d embedding) | < 1 ms |
-| Bundle size on disk (head only) | 26 KB |
-| Encoder model size (downloaded on first use) | ~360 MB |
+| First clip, with loading wav2vec2 | about 6.1 s |
+| Every clip after that, middle value | 15.2 ms |
+| Every clip after that, 95th percentile | 17.1 ms |
+| wav2vec2 download, first time only | about 360 MB |
 
-Measured on Apple Silicon (MPS), Python 3.11, transformers 4.x, sklearn 1.x.
+## Versions
 
-## Limitations
-
-- **Distribution shift dominates:** in-domain (codec, recording chain, TTS family matching the training set) is 1.1% EER. Held-out distribution is 46% EER, close to chance. Phases 1-5 extensively documented this — much of the in-domain signal is a codec / recording-chain shortcut, not synthetic-speech detection. **Do not deploy this model on audio whose distribution differs from the training set without re-evaluating cross-distribution metrics.**
-- **Window length:** prediction is computed only over the first 1.5 s of input. The Phase 4 protocol fixed this for direct comparability; production deployment over longer clips needs the chunk-with-stride pattern from the Hugging Face Wav2Vec2 ASR blog.
-- **No adversarial robustness testing.** TTS and vocoder developers iterate quickly (the deepfake "arms race"); a model trained on 2024-2026 vocoders may degrade silently against newer ones.
-- **English only** in training data; not validated on other languages.
-- **Forensic-feature claims:** the literature claim that synthetic voices have unnaturally *low* shimmer was **not** supported by Phase 4 error analysis — missed fakes had *lower* shimmer than caught fakes, opposite the published direction. Treat individual feature values shown in the UI as descriptive context, not diagnostic.
-
-## Frontier-LLM comparison — input fairness disclosure
-
-A Phase 5 side-test compared this model's score against zero-shot Claude Opus, Claude Haiku, and Codex GPT-5.5. **The LLMs were given a 12-feature acoustic digest, not raw audio**, because the local Claude CLI and Codex CLI do not accept audio input. The W2V2 model received the raw waveform (1.5 s @ 16 kHz → 768-d embedding). **This is not a fair audio-task benchmark** and is not framed as one in this card or in the Streamlit app.
-
-When matched on the same 12-feature input, an apples-to-apples LogReg specialist scored 84% Hemg test EER (anti-predictive, AUROC 0.085). The frontier LLMs partially ignored the codec shortcut and landed at 44-54% Hemg test EER. The W2V2+LogReg model — given a richer representation than the LLMs — landed at 32% on the same 50 clips. The interesting finding is that the LLMs *outperform a same-input specialist by 30-40 EER points cross-distribution by ignoring spurious correlations*, not that any specialist beats any frontier model.
-
-## Reproducibility
-
-- All Phase 1-5 notebooks live under `notebooks/` with cell outputs preserved.
-- All daily reports under `reports/dayN_phaseN_report.md`.
-- Train: `python -m src.train` (~0.1 s; uses cached Phase 4 W2V2 embeddings).
-- Evaluate: `python -m src.evaluate` (writes `results/phase6_evaluation.json`).
-- Single-file inference: `python -m src.predict --audio path/to/file.wav --json`.
-- UI: `streamlit run app.py`.
-
-## Model versioning
-- `phase6-2026-05-09` — initial production bundle. Frozen W2V2-base encoder, LogReg head, threshold = 0.5 default.
-- `phase7-2026-05-10` — re-trained head with the current sklearn version (1.8.x) to silence the unpickle InconsistentVersionWarning. Embeddings, hyperparameters, and metrics are byte-identical to `phase6` (in-domain ROC=0.9994, EER=1.11%; Hemg full-100 ROC=0.559, EER=46%). No behavior change — version bump only.
+- `phase6-2026-05-09`: the first saved model.
+- `phase7-2026-05-10`: the same model, saved again with a newer scikit-learn.
+- December 2026: the model did not change, but its scores did. I took the copies out, used every threshold and dropped the second dataset.
 
 ## Contact
-Repo issues: <https://github.com/anthonyrodrigues443/Deepfake-Audio-Detection/issues>.
+
+Open an issue at <https://github.com/anthonyrodrigues443/Deepfake-Audio-Detection/issues>.

@@ -102,19 +102,15 @@ def test_bundle_size_is_tiny(bundle):
 
 def test_bundle_metrics_present(bundle):
     m = bundle["metrics"]
-    for key in ("cv_train_roc_auc_mean", "in_domain_test_roc_auc", "cross_domain_hemg_roc_auc"):
+    for key in ("cv_train_roc_auc_mean", "in_domain_test_roc_auc"):
         assert key in m, f"missing metric: {key}"
         assert 0.0 <= m[key] <= 1.0
 
 
 def test_bundle_reference_metrics(bundle):
-    """Pin the Phase 6 reference numbers within tolerance. If train.py drifts,
-    the in-domain or cross-domain ROC-AUC will move and this test catches it."""
+    """Pin the Phase 6 reference number within tolerance. If train.py drifts,
+    the in-domain ROC-AUC will move and this test catches it."""
     m = bundle["metrics"]
     # In-domain Phase 4/6 reference: ROC ~0.999, EER 1.11%
     assert m["in_domain_test_roc_auc"] > 0.99, \
         f"in-domain ROC dropped: {m['in_domain_test_roc_auc']:.4f}"
-    # Cross-domain Phase 6 reference: full-100 Hemg ROC 0.559 (close to chance, as expected)
-    # If this jumps above 0.8, something is leaking; if it drops below 0.4 the model is anti-pred.
-    assert 0.40 <= m["cross_domain_hemg_roc_auc"] <= 0.80, \
-        f"Hemg ROC out of expected band: {m['cross_domain_hemg_roc_auc']:.4f}"

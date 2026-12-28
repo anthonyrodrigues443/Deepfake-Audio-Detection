@@ -1,4 +1,7 @@
 # Phase 3: Augmentation for Cross-Domain Generalization — Deepfake Audio Detection
+
+> **Correction (December 2026):** Every Hemg score in this report is void. That dataset has no AI clips in it. Its 50 "fakes" are its own 50 real clips, most of them louder. I picked the winner by that score, so it did not win. 8 of the 180 test clips have an exact copy in the training data. See [what I corrected](../README.md#what-i-corrected-from-may).
+
 **Date:** 2026-05-06 (Wed)
 **Session:** 3 of 7
 **Author:** Anthony
