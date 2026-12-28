@@ -1,0 +1,17 @@
+{
+  "dataset": "second",
+  "clips": 100,
+  "recordings or speakers": 10,
+  "right": 50,
+  "right %": 50.0,
+  "balanced accuracy %": 50.0,
+  "95% range of balanced accuracy": [
+    50.0,
+    50.0
+  ],
+  "fakes caught": "0 of 50",
+  "real clips called fake": "0 of 50",
+  "equal error rate %": 28.0,
+  "auroc": 0.783,
+  "detector": "b3309343717d"
+}

@@ -1,0 +1,26 @@
+{
+  "fakes checked": 4425,
+  "plain copies of a real clip (0.9 or more)": 14,
+  "partly the same (0.6 to 0.9)": 43,
+  "where the copies are": {
+    "obama-to-margot": 4,
+    "obama-to-linus": 3,
+    "trump-to-ryan": 1,
+    "Obama-to-Trump": 1,
+    "Obama-to-Biden": 1,
+    "trump-to-taylor": 1,
+    "trump-to-margot": 1,
+    "trump-to-linus": 1
+  },
+  "copies the detector called fake": 12,
+  "without the copies": {
+    "right %": 76.4,
+    "balanced accuracy %": 85.8,
+    "95% range of balanced accuracy": [
+      80.4,
+      90.2
+    ],
+    "fakes caught": "3233 of 4411",
+    "real clips called fake": "11 of 628"
+  }
+}

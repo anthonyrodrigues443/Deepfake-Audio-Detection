@@ -2,13 +2,16 @@
 
 Default dataset: garystafford/deepfake-audio-detection
 - 1866 samples, balanced 933 real / 933 fake
-- ~5 second clips at 44.1 kHz
+- ~5 second FLAC clips. Every real one is a 44.1 kHz stereo file, every fake one a 16 kHz mono file.
+  Turning them all into 16 kHz marks the real ones, see src/sample_rate_check.py
 - Labels: 0 = real, 1 = fake
+
+The notebooks also use Hemg/Deepfake-Audio-Dataset. Do not test on it. It has no AI clips in it: its 50 "fakes" are
+its own 50 real clips, most of them louder. See src/robust/second_dataset_pairs.py.
 """
 from __future__ import annotations
 
 import os
-from pathlib import Path
 
 import numpy as np
 

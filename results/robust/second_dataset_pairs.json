@@ -1,0 +1,113 @@
+{
+  "second dataset, its fakes against their real source (50 pairs)": {
+    "wave match": {
+      "middle": 0.99,
+      "lowest": 0.95,
+      "highest": 1.0
+    },
+    "shared part of the speech band": {
+      "middle": 0.96,
+      "lowest": 0.89,
+      "highest": 0.99
+    },
+    "left over after undoing the volume, dB": {
+      "middle": -20.4,
+      "lowest": -27.9,
+      "highest": -11.56
+    },
+    "louder by, dB": {
+      "middle": 10.2,
+      "lowest": -3.75,
+      "highest": 15.8
+    }
+  },
+  "second dataset, its fakes against other real clips, highest wave match": 0.03,
+  "real clips against copies made by hifigan (50 pairs)": {
+    "wave match": {
+      "middle": 0.01,
+      "lowest": -0.2,
+      "highest": 0.3
+    },
+    "shared part of the speech band": {
+      "middle": 0.09,
+      "lowest": 0.03,
+      "highest": 0.17
+    },
+    "left over after undoing the volume, dB": {
+      "middle": -0.94,
+      "lowest": -2.35,
+      "highest": -0.25
+    },
+    "louder by, dB": {
+      "middle": -3.25,
+      "lowest": -11.51,
+      "highest": 9.37
+    }
+  },
+  "real clips against copies made by univnet (50 pairs)": {
+    "wave match": {
+      "middle": 0.05,
+      "lowest": -0.2,
+      "highest": 0.29
+    },
+    "shared part of the speech band": {
+      "middle": 0.09,
+      "lowest": 0.03,
+      "highest": 0.2
+    },
+    "left over after undoing the volume, dB": {
+      "middle": -1.2,
+      "lowest": -2.01,
+      "highest": -0.23
+    },
+    "louder by, dB": {
+      "middle": -3.33,
+      "lowest": -11.5,
+      "highest": 9.13
+    }
+  },
+  "real clips against copies made by vocos (50 pairs)": {
+    "wave match": {
+      "middle": -0.01,
+      "lowest": -0.37,
+      "highest": 0.18
+    },
+    "shared part of the speech band": {
+      "middle": 0.09,
+      "lowest": 0.04,
+      "highest": 0.16
+    },
+    "left over after undoing the volume, dB": {
+      "middle": -0.88,
+      "lowest": -1.92,
+      "highest": -0.24
+    },
+    "louder by, dB": {
+      "middle": -3.23,
+      "lowest": -11.41,
+      "highest": 9.06
+    }
+  },
+  "real clips against copies made by encodec (50 pairs)": {
+    "wave match": {
+      "middle": 0.92,
+      "lowest": 0.57,
+      "highest": 0.99
+    },
+    "shared part of the speech band": {
+      "middle": 0.22,
+      "lowest": 0.12,
+      "highest": 0.29
+    },
+    "left over after undoing the volume, dB": {
+      "middle": -8.49,
+      "lowest": -15.79,
+      "highest": -2.13
+    },
+    "louder by, dB": {
+      "middle": -3.35,
+      "lowest": -11.52,
+      "highest": 8.88
+    }
+  }
+}

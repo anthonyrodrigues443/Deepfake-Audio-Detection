@@ -1,5 +1,6 @@
-"""Evaluation suite — runs the production bundle on the cached Phase 4 splits
-and emits both in-domain and cross-distribution metrics.
+"""Evaluation suite: runs the older model's saved bundle on the cached Phase 4 test clips.
+
+The Hemg split is gone, because that dataset has no AI clips in it. See src/robust/second_dataset_pairs.py.
 
 This is the gate: if metrics differ from the Phase 4/5 reference numbers by
 more than tolerance, the bundle is broken (wrong head, wrong encoder, etc).
@@ -28,7 +29,7 @@ MODELS = PROJ / "models"
 
 
 def compute_eer(y_true, y_score):
-    fpr, tpr, thr = roc_curve(y_true, y_score)
+    fpr, tpr, thr = roc_curve(y_true, y_score, drop_intermediate=False)
     fnr = 1 - tpr
     diffs = np.abs(fpr - fnr)
     idx = int(np.argmin(diffs))
@@ -67,17 +68,12 @@ def main() -> int:
 
     Xte = np.load(RESULTS / "phase4_w2v2_test.npy")
     yte = np.load(RESULTS / "phase4_y_test.npy")
-    Xhg = np.load(RESULTS / "phase4_w2v2_hemg.npy")
-    yhg = np.load(RESULTS / "phase4_y_hemg.npy")
 
     results = {
         "model_version": bundle["version"],
         "encoder_id": bundle["encoder_id"],
         "threshold": args.threshold,
-        "splits": [
-            evaluate_split("garystafford_test_in_domain", head, Xte, yte, args.threshold),
-            evaluate_split("hemg_full_cross_distribution", head, Xhg, yhg, args.threshold),
-        ],
+        "splits": [evaluate_split("garystafford_test_in_domain", head, Xte, yte, args.threshold)],
     }
 
     print(f"{'split':<32}  {'n':>4}  {'acc':>6}  {'f1':>6}  {'roc':>6}  {'eer%':>6}")
@@ -86,6 +82,9 @@ def main() -> int:
             f"{s['split']:<32}  {s['n']:>4}  {s['accuracy']:>6.3f}  "
             f"{s['f1']:>6.3f}  {s['roc_auc']:>6.3f}  {s['eer_pct']:>6.2f}"
         )
+    seen = sum((np.load(RESULTS / "phase4_w2v2_train.npy") == clip).all(axis=1).any() for clip in Xte)
+    print(f"\n{seen} of the {len(Xte)} clips were also in the training data, so this score is too good.")
+    print("The clean scores are in results/clean_eval.csv, made by src.clean_eval.")
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(results, indent=2))

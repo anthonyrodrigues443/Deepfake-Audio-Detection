@@ -1,0 +1,9 @@
+model,clips,eer,lowest,highest,roc_auc,accuracy,first_reported
+Frozen wav2vec2 + logistic head,606,2.2112,1.6502,2.9703,0.9948,97.7723,1.11
+"Random forest, all 303 signals",1650,0.0739,0.0,0.1232,1.0,99.903,0.0
+"XGBoost, all but spectral contrast",1650,1.7074,1.3934,1.8168,0.9984,98.2121,1.07
+"XGBoost, spectral contrast only",1650,0.2117,0.0,0.4234,0.9999,99.8424,0.0
+"XGBoost, prosody only",1650,28.7883,27.8831,29.5766,0.7893,71.6,22.73
+"Frozen wav2vec2, recordings kept whole",606,4.1915,3.6304,4.9505,0.9888,95.5941,
+"Random forest, recordings kept whole",1650,0.3934,0.2464,0.5466,0.9999,99.5879,
+"Random forest, recordings kept whole, same step for both",1650,5.8306,5.0963,6.3665,0.9769,94.1636,

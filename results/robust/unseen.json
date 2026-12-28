@@ -1,0 +1,17 @@
+{
+  "dataset": "unseen",
+  "clips": 3973,
+  "recordings or speakers": 53,
+  "right": 3825,
+  "right %": 96.3,
+  "balanced accuracy %": 96.7,
+  "95% range of balanced accuracy": [
+    95.2,
+    97.7
+  ],
+  "fakes caught": "1433 of 1460",
+  "real clips called fake": "121 of 2513",
+  "equal error rate %": 3.1,
+  "auroc": 0.991,
+  "detector": "b3309343717d"
+}

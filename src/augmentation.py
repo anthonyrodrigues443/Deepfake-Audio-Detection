@@ -1,9 +1,8 @@
 """Audio augmentations for cross-domain robustness.
 
-Phase 2 finding: handcrafted models hit ~0% in-domain EER on garystafford but
-collapse to 48-64% on the Hemg deepfake dataset (4/5 with AUROC<0.5 — anti-
-predictive). The codec/source-mismatch fingerprint that says "fake" on the
-training distribution says "real" on the held-out one.
+The hand-built models get ~0% EER on the first dataset, because they lean on a
+mark that only the real clips have. Only those were converted from 44.1 to
+16 kHz. See src/sample_rate_check.py.
 
 Augmentations here perturb the surface acoustic conditions during training so
 the classifier can't rely on the fixed fingerprint:

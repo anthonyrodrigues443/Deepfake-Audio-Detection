@@ -1,0 +1,39 @@
+{
+  "best cut on the first dataset": 25.38,
+  "first dataset, every second clip": {
+    "right %": 99.7,
+    "balanced accuracy %": 99.7,
+    "fakes caught %": 99.8,
+    "real clips called fake %": 0.4
+  },
+  "second": {
+    "clips": 100,
+    "stored at, Hz": [
+      44100
+    ],
+    "right %": 50.0,
+    "balanced accuracy %": 50.0,
+    "fakes caught %": 0.0,
+    "real clips called fake %": 0.0
+  },
+  "unseen": {
+    "clips": 3973,
+    "stored at, Hz": [
+      16000
+    ],
+    "right %": 47.9,
+    "balanced accuracy %": 56.7,
+    "fakes caught %": 89.7,
+    "real clips called fake %": 76.4
+  },
+  "third": {
+    "clips": 5053,
+    "stored at, Hz": [
+      16000
+    ],
+    "right %": 18.2,
+    "balanced accuracy %": 39.4,
+    "fakes caught %": 11.2,
+    "real clips called fake %": 32.3
+  }
+}

@@ -1,4 +1,7 @@
 # Phase 1: Domain Research, Dataset, EDA, Baseline — Deepfake Audio Detection
+
+> **Correction (December 2026):** 60 of the 374 test clips have an exact copy in the training data. Without any copies the random forest still gets 99.9% right. It leaned on the sample rate of the files. Every real clip is a 44.1 kHz file and every AI clip is a 16 kHz file, and turning them all into 16 kHz leaves a mark on the real ones. That is not all of it. Trained again with the same step for both kinds, the forest still gets 366 of the 374 right. See [how I found it](../README.md#how-i-found-the-false-score).
+
 **Date:** 2026-05-04 (Mon)
 **Session:** 1 of 7
 **Author:** Anthony
@@ -96,7 +99,7 @@ tracked: AUROC, F1 @ EER threshold, balanced accuracy, precision, recall, traini
 | Source | `garystafford/deepfake-audio-detection` (HuggingFace) |
 | Total samples | 1,866 |
 | Class balance | 933 real / 933 fake (perfect) |
-| Sample rate (raw) | 44.1 kHz |
+| Sample rate (raw) | 44.1 kHz for the real clips, 16 kHz for the AI clips (corrected December 2026) |
 | Mean duration | ~5 s |
 | Resampled to | 16 kHz mono, 4-s clips (fixed-length) |
 | Train / val / test | 60 / 20 / 20 stratified, seed 42 |

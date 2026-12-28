@@ -32,10 +32,8 @@ def load_phase4_embeddings():
     paths = {
         "X_train": RESULTS / "phase4_w2v2_train.npy",
         "X_test": RESULTS / "phase4_w2v2_test.npy",
-        "X_hemg": RESULTS / "phase4_w2v2_hemg.npy",
         "y_train": RESULTS / "phase4_y_train.npy",
         "y_test": RESULTS / "phase4_y_test.npy",
-        "y_hemg": RESULTS / "phase4_y_hemg.npy",
     }
     missing = [k for k, p in paths.items() if not p.exists()]
     if missing:
@@ -69,8 +67,7 @@ def main() -> int:
     arrays = load_phase4_embeddings()
     Xtr, ytr = arrays["X_train"], arrays["y_train"]
     Xte, yte = arrays["X_test"], arrays["y_test"]
-    Xhg, yhg = arrays["X_hemg"], arrays["y_hemg"]
-    print(f"loaded embeddings: train={Xtr.shape}  test={Xte.shape}  hemg={Xhg.shape}")
+    print(f"loaded embeddings: train={Xtr.shape}  test={Xte.shape}")
 
     pipe = Pipeline(
         [("sc", StandardScaler()), ("lr", LogisticRegression(max_iter=1000, C=1.0, random_state=42))]
@@ -80,11 +77,8 @@ def main() -> int:
 
     head = fit_head(Xtr, ytr)
     p_test = head.predict_proba(Xte)[:, 1]
-    p_hemg = head.predict_proba(Xhg)[:, 1]
     auc_test = roc_auc_score(yte, p_test)
-    auc_hemg = roc_auc_score(yhg, p_hemg)
     print(f"holdout in-domain test ROC-AUC: {auc_test:.4f}")
-    print(f"holdout cross-domain Hemg ROC-AUC: {auc_hemg:.4f}")
 
     bundle = {
         "version": "phase7-2026-05-10",
@@ -97,7 +91,6 @@ def main() -> int:
             "cv_train_roc_auc_mean": float(cv_scores.mean()),
             "cv_train_roc_auc_std": float(cv_scores.std()),
             "in_domain_test_roc_auc": float(auc_test),
-            "cross_domain_hemg_roc_auc": float(auc_hemg),
         },
         "label_schema": {0: "real", 1: "fake"},
     }

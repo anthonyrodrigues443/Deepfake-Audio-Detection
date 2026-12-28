@@ -1,12 +1,15 @@
-"""Streamlit UI for the deepfake audio detector — Phase 6 production demo.
+"""Streamlit UI for the older deepfake audio model (Phase 6 production demo).
+
+The new detector does not run here. It runs from the command line:
+
+    python -m src.robust.check clip.wav
 
 Usage:
     streamlit run app.py
 
 Shows: file upload + record, REAL/FAKE verdict with calibrated probability,
-forensic-feature breakdown (the interpretable 12-feature digest from Phase 5),
-threshold slider, latency breakdown, and the cross-distribution + LLM-vs-specialist
-context the Phase 5 retraction made non-negotiable.
+11 of the 12 signals the Phase 5 LLMs were given,
+threshold slider, latency breakdown, and the older model's scores on its own dataset.
 """
 from __future__ import annotations
 
@@ -69,24 +72,14 @@ def _prewarm() -> dict:
 
 
 @st.cache_data(show_spinner=False)
-def _load_eval_results():
-    p = RESULTS / "phase6_evaluation.json"
-    if p.exists():
-        return json.loads(p.read_text())
-    return None
+def _load_scores() -> pd.DataFrame:
+    """Every model from May 2026 on its own dataset, as written by src.clean_eval."""
+    return pd.read_csv(RESULTS / "clean_eval.csv", index_col="model")
 
 
 @st.cache_data(show_spinner=False)
 def _load_latency_bench():
     p = RESULTS / "phase6_latency_bench.json"
-    if p.exists():
-        return json.loads(p.read_text())
-    return None
-
-
-@st.cache_data(show_spinner=False)
-def _load_phase5_apples():
-    p = RESULTS / "phase5_apples_to_apples.json"
     if p.exists():
         return json.loads(p.read_text())
     return None
@@ -117,7 +110,7 @@ def run_inference(audio_bytes: bytes, threshold: float) -> dict:
 
 
 def compute_forensic_digest(audio_bytes: bytes) -> dict:
-    """Compute the 12-feature interpretable digest used in Phase 5 LLM head-to-head."""
+    """The signals the Phase 5 LLMs were given, all but spectral contrast."""
     import io as _io
 
     import soundfile as sf
@@ -170,11 +163,16 @@ def main() -> None:
     st.caption(
         "Wav2Vec2-base (frozen 768-d) + Logistic Regression head — Phase 6 production demo."
     )
+    st.info(
+        "This app runs my older model from May 2026. The new detector runs from the command line: "
+        "`python -m src.robust.check clip.wav`"
+    )
 
     bundle, *_ = _load_pipeline()
-    eval_results = _load_eval_results()
+    scores = _load_scores()
+    shuffled = scores.loc["Frozen wav2vec2 + logistic head"]
+    whole = scores.loc["Frozen wav2vec2, recordings kept whole"]
     bench = _load_latency_bench()
-    apples = _load_phase5_apples()
 
     with st.sidebar:
         st.header("Model")
@@ -193,23 +191,16 @@ def main() -> None:
             help="Higher = stricter (fewer false alarms, more missed fakes).",
         )
 
-        st.header("In-domain test set")
-        if eval_results:
-            in_dom = next(
-                (s for s in eval_results["splits"] if "in_domain" in s["split"]), None
-            )
-            cross = next(
-                (s for s in eval_results["splits"] if "cross_distribution" in s["split"]), None
-            )
-            if in_dom:
-                c1, c2 = st.columns(2)
-                c1.metric("ROC-AUC", f"{in_dom['roc_auc']:.3f}")
-                c2.metric("EER", f"{in_dom['eer_pct']:.2f}%")
-            if cross:
-                st.markdown("**Cross-distribution (Hemg):**")
-                c1, c2 = st.columns(2)
-                c1.metric("ROC-AUC", f"{cross['roc_auc']:.3f}")
-                c2.metric("EER", f"{cross['eer_pct']:.2f}%")
+        st.header("Error rate (EER)")
+        st.markdown(
+            "| Tested on | EER |\n|---|---:|\n"
+            f"| Its own dataset, {shuffled['clips']:.0f} clips | {shuffled['eer']:.1f}% |\n"
+            f"| The same, recordings kept whole | {whole['eer']:.1f}% |"
+        )
+        st.caption(
+            "Lower is better, and 50% is guessing. I have no valid score for this model on other recordings, so do not "
+            "trust its verdict on your own clip."
+        )
 
         if bench:
             st.header("Inference latency")
@@ -223,7 +214,7 @@ def main() -> None:
 
     tab_predict, tab_research, tab_about = st.tabs(["Predict", "Research", "About / Limitations"])
 
-    with tab_predict:
+    def predict_tab() -> None:
         st.subheader("Upload audio")
         up = st.file_uploader(
             "Drop a .wav, .flac, or .mp3 (mono or stereo, any sample rate)",
@@ -260,7 +251,7 @@ def main() -> None:
         with c_left:
             st.subheader("Forensic-feature digest")
             st.caption(
-                "The 12 interpretable features the Phase 5 LLMs were given (jitter, shimmer, F0, "
+                "11 of the 12 signals the Phase 5 LLMs were given (jitter, shimmer, F0, "
                 "spectral centroid/bandwidth/rolloff/flatness, ZCR, RMS, voicing ratio). "
                 "These do **not** drive this model's prediction — the 768-d Wav2Vec2 embedding does — "
                 "but they're useful context for understanding what's in the clip."
@@ -280,75 +271,51 @@ def main() -> None:
                 f"(resampled to 16 kHz)"
             )
 
+    with tab_predict:
+        predict_tab()
+
     with tab_research:
-        st.subheader("In-domain vs cross-distribution")
-        if eval_results:
-            df = pd.DataFrame(eval_results["splits"])[
-                ["split", "n", "accuracy", "f1", "precision", "recall", "roc_auc", "eer_pct"]
-            ]
-            st.dataframe(df, hide_index=True, use_container_width=True)
-            st.caption(
-                "**The honest story:** in-domain (garystafford test) gives 1.1% EER. "
-                "On a held-out distribution (Hemg), full-set EER is in the 40-50% range — "
-                "consistent with the Phase 1-5 finding that codec/recording-condition shortcuts "
-                "drive most of the in-domain signal. This is the structural ceiling for "
-                "this dataset/architecture pair without more diverse training data."
-            )
-
-        st.subheader("LLM head-to-head — fairness disclosure")
-        st.markdown(
-            "Phase 5 ran a side-test against Claude Opus, Claude Haiku, and Codex GPT-5.5 "
-            "on a 50-clip Hemg sample. **The LLMs received only a 12-feature acoustic digest** "
-            "(this app's forensic table) because the local Claude/Codex CLIs do not accept "
-            "audio input. The W2V2+LogReg model received the raw waveform → 768-d embedding. "
-            "**This is not an apples-to-apples benchmark** and is not framed as one."
+        st.subheader("The models from May 2026 on their own dataset")
+        st.dataframe(scores[["clips", "eer", "lowest", "highest", "accuracy", "roc_auc"]])
+        st.caption(
+            "Every clip here is different, and each one is scored by a model that did not train on it. "
+            "EER and accuracy are in percent, averaged over 10 shuffles. The last three rows keep each recording "
+            "whole, all in training or all in the test."
         )
-        if apples:
-            st.markdown("**Apples-to-apples (12 features → both sides):**")
-            ap_df = pd.DataFrame(
-                [
-                    {"model": "12-feat LogReg (specialist)", "input": "12 features", "Hemg test EER %": apples.get("hemg_EER_pct", "—"), "ROC-AUC": apples.get("hemg_AUROC", "—")},
-                    {"model": "Codex GPT-5.5 (zero-shot)", "input": "12 features", "Hemg test EER %": 44.0, "ROC-AUC": 0.530},
-                    {"model": "Claude Haiku (zero-shot)", "input": "12 features", "Hemg test EER %": 52.0, "ROC-AUC": 0.515},
-                    {"model": "Claude Opus (zero-shot)", "input": "12 features", "Hemg test EER %": 54.0, "ROC-AUC": 0.465},
-                    {"model": "W2V2 + LogReg (this app)", "input": "raw 16 kHz audio", "Hemg test EER %": 32.0, "ROC-AUC": 0.634},
-                ]
-            )
-            st.dataframe(ap_df, hide_index=True, use_container_width=True)
-            st.caption(
-                "On the same 12-feature digest, the matched specialist LogReg collapses cross-domain "
-                "(it overfits the codec shortcut). The frontier LLMs partially ignore that shortcut "
-                "but still trail the 768-d W2V2 representation by ~12-22 EER points. Posture: "
-                "specialist > LLM **only when input parity is broken in the specialist's favor**."
-            )
 
-        st.subheader("Phase 1-5 highlights")
+        st.subheader("Why my first model was perfect")
+        st.image(str(RESULTS / "clean_eval.png"))
         st.markdown(
-            "- **Phase 1**: a single MFCC dim does 66% of the work — codec shortcut, not a deepfake feature.\n"
-            "- **Phase 2**: every model hits 0% in-domain EER and 48-64% on Hemg — the shortcut doesn't transfer.\n"
-            "- **Phase 3**: random per-sample augmentation lifts Hemg AUROC 0.524 → 0.670 (no single aug helps).\n"
-            "- **Phase 4**: 50 Optuna trials produce zero improvement; frozen W2V2 + LogReg jumps 14 EER points.\n"
-            "- **Phase 5**: every advanced trick (PCA, isotonic, Platt, late fusion, hybrid) ties or hurts."
+            "One of my first models, a random forest, got all 374 of its test clips right. It leaned on the sample rate "
+            "of the files. Every real clip is a 44.1 kHz file and every AI clip is a 16 kHz file. My code turns "
+            "everything into 16 kHz, so only the real clips get converted. That step empties a thin slice of sound just "
+            "below 8 kHz. When I turn the AI clips into 44.1 kHz first, they land on the real side too.\n\n"
+            "That is why I built the new detector. The README shows how it does on clips it had never heard."
+        )
+
+        st.subheader("Scores that are void")
+        st.markdown(
+            "In May 2026 I also tested on a second dataset, and I said this model beats Claude Opus there. That dataset "
+            "has no AI clips in it. Its 50 \"fakes\" are its own 50 real clips, most of them louder. So every score "
+            "from there means nothing."
         )
 
     with tab_about:
         st.subheader("Intended use")
         st.markdown(
             "Research demo for binary deepfake-vs-real classification of short speech clips. "
-            "Trained on the `garystafford/deepfake-audio-detection` dataset; evaluated cross-distribution "
-            "on `Hemg/Deepfake-Audio-Dataset`."
+            "Trained and tested on the `garystafford/deepfake-audio-detection` dataset."
         )
         st.subheader("Limitations")
         st.markdown(
-            "- **Distribution shift**: the model is far less reliable on audio whose codec, recording "
-            "  device, or TTS generator differs from the training set. Cross-distribution Hemg EER is "
-            "  46% on the full 100-clip test set (close to chance) — this is the production reality.\n"
+            "- **Other recordings**: I have no valid score for this model outside its own dataset. Do not use it to "
+            "  judge a real recording.\n"
+            "- **Sample rate**: in the training data every real clip is a 44.1 kHz file and every AI clip is a 16 kHz "
+            "  file. My first models leaned on that difference. I have not tested if this one does too.\n"
             "- **Window length**: only the first 1.5 seconds of the input drive the prediction. Long "
             "  clips need to be chunked (the Phase 4 protocol matched).\n"
-            "- **Forensic-audio claims**: the literature claim that synthetic voices have unnaturally "
-            "  *low* shimmer was **not** supported by the Phase 4 error analysis — missed fakes had "
-            "  *lower* shimmer than caught fakes. Treat individual feature values as descriptive, not "
-            "  diagnostic.\n"
+            "- **Voice signals**: jitter and shimmer hardly differ between the real and AI clips in this dataset, "
+            "  so do not read anything into them.\n"
             "- **Adversarial robustness**: not tested. Modern TTS likely adapts to detectors quickly "
             "  (the deepfake arms race)."
         )

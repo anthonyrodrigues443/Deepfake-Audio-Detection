@@ -1,0 +1,96 @@
+{
+  "speech model": "facebook/wav2vec2-xls-r-300m, frozen, averaged over time",
+  "views": [
+    "alone",
+    "against Vocos",
+    "against HiFi-GAN"
+  ],
+  "layers": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "ridge": 0.1,
+  "twin_share": 0.8,
+  "rough_weight": 0.3,
+  "cut": 0.005,
+  "generators trained on": [
+    "hifigan",
+    "univnet"
+  ],
+  "generators only used as exams": [
+    "vocos",
+    "encodec"
+  ],
+  "exams, right %": {
+    "new dataset": {
+      "clean": 67.6,
+      "rough": 59.4
+    },
+    "new generator": {
+      "clean": 95.6,
+      "rough": 90.8
+    },
+    "new studio": {
+      "clean": 81.8,
+      "rough": 80.0
+    },
+    "new tool": {
+      "clean": 93.5,
+      "rough": 83.6
+    },
+    "new world": {
+      "clean": 88.3,
+      "rough": 85.4
+    }
+  },
+  "training clips": {
+    "real studio": {
+      "clips": 400,
+      "recordings": 40
+    },
+    "real youtube": {
+      "clips": 434,
+      "recordings": 14
+    },
+    "tool Amazon Polly": {
+      "clips": 100,
+      "recordings": 19
+    },
+    "tool ElevenLabs": {
+      "clips": 100,
+      "recordings": 13
+    },
+    "tool Hume": {
+      "clips": 100,
+      "recordings": 8
+    },
+    "tool Kokoro": {
+      "clips": 68,
+      "recordings": 13
+    },
+    "tool Luvvoice": {
+      "clips": 100,
+      "recordings": 4
+    },
+    "twin hifigan studio": {
+      "clips": 400,
+      "recordings": 40
+    },
+    "twin hifigan youtube": {
+      "clips": 434,
+      "recordings": 14
+    },
+    "twin univnet studio": {
+      "clips": 400,
+      "recordings": 40
+    },
+    "twin univnet youtube": {
+      "clips": 434,
+      "recordings": 14
+    }
+  }
+}

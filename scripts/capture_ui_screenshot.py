@@ -20,10 +20,9 @@ from playwright.sync_api import sync_playwright
 PROJ = Path(__file__).resolve().parents[1]
 DEMO_CLIP = PROJ / "results" / "_demo_clip.wav"
 OUT_PATH = PROJ / "results" / "ui_screenshot.png"
-TAB_OUT = PROJ / "results" / "ui_screenshot_research.png"
 
 
-def capture(url: str, demo_clip: Path, out_path: Path, tab_out: Path) -> int:
+def capture(url: str, demo_clip: Path, out_path: Path) -> int:
     if not demo_clip.exists():
         print(f"missing demo clip: {demo_clip}", file=sys.stderr)
         return 2
@@ -58,17 +57,6 @@ def capture(url: str, demo_clip: Path, out_path: Path, tab_out: Path) -> int:
         page.screenshot(path=str(out_path), full_page=True)
         print(f"wrote {out_path}  ({out_path.stat().st_size / 1024:.1f} KB)")
 
-        # Now click the Research tab and capture a second view
-        try:
-            research_tab = page.locator('button[role="tab"]:has-text("Research")').first
-            research_tab.click()
-            page.wait_for_selector('text=In-domain vs cross-distribution', timeout=15000)
-            time.sleep(1.0)
-            page.screenshot(path=str(tab_out), full_page=True)
-            print(f"wrote {tab_out}  ({tab_out.stat().st_size / 1024:.1f} KB)")
-        except Exception as e:
-            print(f"research tab capture skipped: {e}", file=sys.stderr)
-
         browser.close()
     return 0
 
@@ -78,9 +66,8 @@ def main() -> int:
     ap.add_argument("--url", default="http://localhost:8501")
     ap.add_argument("--clip", type=Path, default=DEMO_CLIP)
     ap.add_argument("--out", type=Path, default=OUT_PATH)
-    ap.add_argument("--tab-out", type=Path, default=TAB_OUT)
     args = ap.parse_args()
-    return capture(args.url, args.clip, args.out, args.tab_out)
+    return capture(args.url, args.clip, args.out)
 
 
 if __name__ == "__main__":

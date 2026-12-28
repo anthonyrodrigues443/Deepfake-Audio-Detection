@@ -7,8 +7,7 @@
   "metrics": {
     "cv_train_roc_auc_mean": 0.9916782392957183,
     "cv_train_roc_auc_std": 0.006598868451420795,
-    "in_domain_test_roc_auc": 0.9993820294153999,
-    "cross_domain_hemg_roc_auc": 0.5588
+    "in_domain_test_roc_auc": 0.9993820294153999
   },
   "label_schema": {
     "0": "real",

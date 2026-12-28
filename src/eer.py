@@ -16,7 +16,7 @@ def compute_eer(y_true: np.ndarray, y_score: np.ndarray, pos_label: int = 1) -> 
     y_score: probability of the positive class (fake)
     pos_label: which label is "positive" (=fake = the spoof we're trying to catch)
     """
-    fpr, tpr, thresholds = roc_curve(y_true, y_score, pos_label=pos_label)
+    fpr, tpr, thresholds = roc_curve(y_true, y_score, pos_label=pos_label, drop_intermediate=False)
     fnr = 1 - tpr
     diffs = fpr - fnr
     # The crossing point where fpr - fnr changes sign

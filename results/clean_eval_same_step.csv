@@ -1,0 +1,4 @@
+how,cut,ai_on_real_side,ai,real_on_real_side,real,best_cut
+As my project does it,27.0,3,720,929,930,99.7576
+AI clips turned into 44.1 kHz first,27.0,716,720,929,930,62.0606
+Real clips converted by ffmpeg,27.0,3,720,120,930,59.7576

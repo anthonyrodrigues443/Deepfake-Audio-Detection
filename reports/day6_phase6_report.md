@@ -1,4 +1,7 @@
 # Phase 6: Production pipeline + Streamlit UI — Deepfake Audio Detection
+
+> **Correction (December 2026):** Every Hemg score in this report is void. That dataset has no AI clips in it. Its 50 "fakes" are its own 50 real clips, most of them louder. 64 of the 180 test clips were also in the training data. The wav2vec2 model's clean EER on the first dataset is 2.2%, not 1.11%, and 4.2% when each recording is kept whole. I never scored the model on the leaderboard named below, so the two cannot be compared. See [what I corrected](../README.md#what-i-corrected-from-may).
+
 **Date:** 2026-05-09
 **Session:** 6 of 7
 
