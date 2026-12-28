@@ -2,7 +2,7 @@
 
 This card is about my older model. `python -m src.predict` runs it, after `python -m src.train` has made its file. To check a clip, use the new detector instead, with `python -m src.robust.check clip.wav` or the app (`streamlit run app.py`). The [README](../README.md) says how well that one does and where it fails.
 
-The older model tries to tell if the voice in a short clip is real or AI. It does well on the dataset it was trained on. I have no valid score for it on any other recordings.
+The older model tries to tell if the voice in a short clip is real or AI. It does well on the dataset it was trained on, but not on other recordings. It catches 44% of the fakes in one outside test and 12% in another.
 
 ## What it is
 
@@ -26,6 +26,15 @@ EER is the error rate at the cut-off where the model misses AI clips as often as
 Both rows use 5-fold cross-validation, averaged over 10 shuffles. Many clips are cut from the same recording. The second row keeps each recording whole, all in training or all in the test, so it is the fairer number. `python -m src.clean_eval` makes both.
 
 The saved file is a little different. It is trained on the 500 clips I picked in May, and some of those are copies.
+
+In December 2026 I also ran that file on the two outside tests of the new detector, the way the app ran it:
+
+| Outside test | Clips | Fakes caught | Real voices left alone | Balanced accuracy | 95% range | New detector |
+|---|---:|---:|---:|---:|---:|---:|
+| In-the-Wild | 3,973 | 44.0% | 89.3% | 66.7% | 57.6% to 75.2% | 96.7% |
+| DEEP-VOICE | 5,053 | 11.5% | 96.3% | 53.9% | 51.4% to 56.8% | 85.8% |
+
+Balanced accuracy is the average of the two columns before it, and 50% is guessing. The last column is the balanced accuracy of the new detector on the same clips. `python -m scripts.older_model_outside` makes this table.
 
 ## Training data
 

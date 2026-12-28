@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import pytest
 from sklearn.metrics import roc_auc_score
 
 from src.build_headline_dashboard import build_experiment_log, load_all
@@ -125,6 +126,25 @@ def test_model_card_gives_the_saved_scores():
         assert f"| Its own dataset, {where} | {r.clips:.0f} | {r.eer:.1f}% | {r.roc_auc:.3f} | {r.accuracy:.1f}% |" in CARD
     left = SAME.loc["Random forest, recordings kept whole, same step for both"]
     assert f"a random forest still gets {left.accuracy:.0f}% right" in CARD
+
+
+def test_model_card_gives_the_scores_on_the_outside_tests():
+    pytest.importorskip("av")
+    from src.robust.score import spread
+
+    clips, caught = saved("older_model_outside"), []
+    for dataset, name in (("In-the-Wild", "unseen"), ("DEEP-VOICE", "third")):
+        old, new = clips[clips["dataset"] == dataset].reset_index(drop=True), saved(f"robust/{name}_clips")
+        assert old["clip"].equals(new["clip"]) and old["fake"].equals(new["fake"])
+        fake = new["fake"] == 1
+        (hit, left_alone, balanced), (_, _, balanced_now) = [
+            (100 * called[fake].mean(), 100 * (~called)[~fake].mean(), 50 * (called[fake].mean() + (~called)[~fake].mean()))
+            for called in (old["fake_probability"] >= 0.5, new["score"] > 0)]
+        low, high = spread(new.assign(score=old["fake_probability"] - 0.5))
+        assert (f"| {dataset} | {len(old):,} | {hit:.1f}% | {left_alone:.1f}% | {balanced:.1f}% | {low}% to {high}% | "
+                f"{balanced_now:.1f}% |") in CARD
+        caught.append(hit)
+    assert "It catches {:.0f}% of the fakes in one outside test and {:.0f}% in another.".format(*caught) in CARD
 
 
 def test_model_card_says_where_the_clips_come_from():
