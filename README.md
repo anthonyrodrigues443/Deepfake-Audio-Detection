@@ -22,6 +22,7 @@ uv venv --python 3.11 .venv && source .venv/bin/activate
 uv pip install -r requirements.txt
 python -m src.robust.downloads xls-r-300m speecht5_hifigan vocos-mel-24khz   # 1.4 GB, once
 python -m src.robust.check clip.wav
+streamlit run app.py   # the same check in your browser
 ```
 
 Above 0 means machine. These are clips 2121 and 990 of In-the-Wild, both Barack Obama:
@@ -31,7 +32,7 @@ person   -1.02  real.flac
 machine  +0.55  fake.flac
 ```
 
-Give it at least two seconds of speech. It listens to 15 seconds at most, and calls a silent file `machine`.
+Give it at least two seconds of speech. It listens to 15 seconds at most. A silent file comes out as `machine` on the command line, and the app gives it no verdict.
 
 ## How it works
 
@@ -100,8 +101,8 @@ python -m src.robust.downloads garystafford in-the-wild deep-voice   # 1.4 GB
 python -m src.robust.score unseen third        # both tests, under an hour on an M5 Mac
 python -m src.robust.old_rule                  # the old shortcut
 python -m src.clean_eval                       # the older models
-python -m src.train && streamlit run app.py    # a small app, still with my older model
-pytest tests/                                  # checks this page too
+python -m src.train                            # makes the older model, which its tests need
+pytest tests/                                  # checks this page and the app too
 ```
 
 `python -m src.robust.rebuild --train` trains the detector again (3.4 GB, about 2 hours). The file lists its downloads. I only ran it step by step. The scripts for the other numbers are in `src/robust/` and `scripts/`.

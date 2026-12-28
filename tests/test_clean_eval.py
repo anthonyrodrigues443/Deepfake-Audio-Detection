@@ -21,7 +21,7 @@ def saved(name: str) -> pd.DataFrame:
     return pd.read_csv(PROJ / "results" / f"{name}.csv")
 
 
-README, CARD, APP, LOG = map(page, ("README.md", "models/model_card.md", "app.py", "results/EXPERIMENT_LOG.md"))
+README, CARD, LOG = map(page, ("README.md", "models/model_card.md", "results/EXPERIMENT_LOG.md"))
 FIRST = saved("clean_eval_first_models").set_index(["model", "scored_on"])
 SAME, STEP = saved("clean_eval").set_index("model"), saved("clean_eval_same_step")
 FINAL, FINAL_WHOLE = SAME.loc["Frozen wav2vec2 + logistic head"], SAME.loc["Frozen wav2vec2, recordings kept whole"]
@@ -135,13 +135,6 @@ def test_model_card_says_where_the_clips_come_from():
     tool = clips["file"].str[:2]
     assert set(tool[~real & different]) == {"po", "el", "hg", "hu", "lv"}
     assert f"all {(tool == 'sp').sum()} of those clips are copies" in CARD
-
-
-def test_app_shows_the_saved_scores_of_the_older_model():
-    assert 'scores.loc["Frozen wav2vec2 + logistic head"]' in APP
-    assert 'scores.loc["Frozen wav2vec2, recordings kept whole"]' in APP
-    assert f"got all {BEFORE.right:.0f} of its test clips right" in APP
-    assert "python -m src.robust.check" in APP
 
 
 def test_reports_give_the_corrected_scores():
